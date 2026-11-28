@@ -1,48 +1,43 @@
 {
   "schema_version": 1,
-  "generated_utc": "2026-11-28T22:22:18.859116+00:00",
-  "run_id": "46183311291",
+  "generated_utc": "2026-11-28T22:44:37.280164+00:00",
+  "run_id": "46193031983",
   "attempt": "1",
   "source_commit": "19e02a2aa0e95addb304c0e474410360209540a6",
   "status": "complete",
   "checkpoint_saved": true,
   "python": "3.12.16",
-  "elapsed_seconds": 8947.8,
+  "elapsed_seconds": 3545.7,
   "stores": [
     {
-      "name": "Bela",
+      "name": "Gul Ahmed",
+      "status": "done",
+      "review_required": true,
+      "issue_codes": [
+        "WEBSITE_ORDER_UNVERIFIED"
+      ],
+      "software_revision": "6ad29d707cf6535f",
+      "products": 7117,
+      "variants": 29213,
+      "http_statuses": {
+        "200": 6
+      },
+      "network_seconds": 13.8,
+      "max_response_seconds": 2.4,
+      "cache_events": 28773
+    },
+    {
+      "name": "Sapphire",
       "status": "done",
       "review_required": true,
       "issue_codes": [],
       "software_revision": "6ad29d707cf6535f",
-      "products": 107,
-      "variants": 127,
+      "products": 728,
+      "variants": 2187,
       "http_statuses": {},
       "network_seconds": 0,
       "max_response_seconds": 0,
       "cache_events": 0
-    },
-    {
-      "name": "Taminzo",
-      "status": "done",
-      "review_required": true,
-      "issue_codes": [
-        "HTTP_404",
-        "HTTP_429",
-        "RATE_LIMIT",
-        "WEBSITE_ORDER_UNVERIFIED"
-      ],
-      "software_revision": "6ad29d707cf6535f",
-      "products": 3465,
-      "variants": 12797,
-      "http_statuses": {
-        "404": 680,
-        "200": 1680,
-        "429": 2
-      },
-      "network_seconds": 5522.4,
-      "max_response_seconds": 2.7,
-      "cache_events": 45861
     }
   ]
 }
