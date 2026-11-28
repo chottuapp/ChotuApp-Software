@@ -1,49 +1,41 @@
 {
   "schema_version": 1,
-  "generated_utc": "2026-11-28T21:39:32.122259+00:00",
-  "run_id": "46166446210",
+  "generated_utc": "2026-11-28T21:43:03.043642+00:00",
+  "run_id": "46166406895",
   "attempt": "1",
   "source_commit": "19e02a2aa0e95addb304c0e474410360209540a6",
   "status": "incomplete",
   "checkpoint_saved": true,
   "python": "3.12.16",
-  "elapsed_seconds": 17701.3,
+  "elapsed_seconds": 18000.6,
   "stores": [
     {
-      "name": "Bonanza Satrangi",
-      "status": "done",
-      "review_required": true,
-      "issue_codes": [
-        "HTTP_503",
-        "WEBSITE_ORDER_UNVERIFIED"
-      ],
-      "software_revision": "6ad29d707cf6535f",
-      "products": 1453,
-      "variants": 4663,
-      "http_statuses": {
-        "200": 4770
-      },
-      "network_seconds": 11920.4,
-      "max_response_seconds": 2.9,
-      "cache_events": 19146
-    },
-    {
-      "name": "Zellbury",
-      "status": "source_paused",
+      "name": "Gul Ahmed",
+      "status": "pending",
       "review_required": false,
       "issue_codes": [
-        "HTTP_404",
-        "RATE_LIMIT",
         "WEBSITE_ORDER_UNVERIFIED"
       ],
       "software_revision": "6ad29d707cf6535f",
       "http_statuses": {
-        "404": 18,
-        "200": 9383
+        "200": 3611
       },
-      "network_seconds": 27746.8,
-      "max_response_seconds": 36.0,
-      "cache_events": 134331
+      "network_seconds": 8398.5,
+      "max_response_seconds": 2.7,
+      "cache_events": 7198
+    },
+    {
+      "name": "Sapphire",
+      "status": "done",
+      "review_required": true,
+      "issue_codes": [],
+      "software_revision": "6ad29d707cf6535f",
+      "products": 728,
+      "variants": 2187,
+      "http_statuses": {},
+      "network_seconds": 0,
+      "max_response_seconds": 0,
+      "cache_events": 0
     }
   ]
 }
