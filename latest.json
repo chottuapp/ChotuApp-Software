@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "generated_utc": "2026-11-29T05:53:44.825266+00:00",
-  "run_id": "46208288783",
+  "generated_utc": "2026-11-29T08:48:55.580182+00:00",
+  "run_id": "46231135221",
   "attempt": "1",
   "source_commit": "19e02a2aa0e95addb304c0e474410360209540a6",
-  "status": "incomplete",
+  "status": "complete",
   "checkpoint_saved": true,
   "python": "3.12.16",
-  "elapsed_seconds": 18000.6,
+  "elapsed_seconds": 10265.7,
   "stores": [
     {
       "name": "Tawakkal Fabrics",
@@ -24,19 +24,21 @@
     },
     {
       "name": "Stylo",
-      "status": "pending",
-      "review_required": false,
+      "status": "done",
+      "review_required": true,
       "issue_codes": [
         "WEBSITE_CATEGORY_UNVERIFIED",
         "WEBSITE_ORDER_UNVERIFIED"
       ],
       "software_revision": "6ad29d707cf6535f",
+      "products": 9503,
+      "variants": 50239,
       "http_statuses": {
-        "200": 10650
+        "200": 3354
       },
-      "network_seconds": 31806.5,
-      "max_response_seconds": 39.0,
-      "cache_events": 25059
+      "network_seconds": 10050.5,
+      "max_response_seconds": 33.0,
+      "cache_events": 75528
     }
   ]
 }
