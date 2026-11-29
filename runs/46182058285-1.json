@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "generated_utc": "2026-11-29T00:39:08.994219+00:00",
+  "run_id": "46182058285",
+  "attempt": "1",
+  "source_commit": "19e02a2aa0e95addb304c0e474410360209540a6",
+  "status": "incomplete",
+  "checkpoint_saved": true,
+  "python": "3.12.16",
+  "elapsed_seconds": 18002.7,
+  "stores": [
+    {
+      "name": "Lulusar",
+      "status": "done",
+      "review_required": true,
+      "issue_codes": [],
+      "software_revision": "6ad29d707cf6535f",
+      "products": 2027,
+      "variants": 8672,
+      "http_statuses": {},
+      "network_seconds": 0,
+      "max_response_seconds": 0,
+      "cache_events": 0
+    },
+    {
+      "name": "OrderNation",
+      "status": "pending",
+      "review_required": false,
+      "issue_codes": [
+        "WEBSITE_CATEGORY_UNVERIFIED",
+        "WEBSITE_ORDER_UNVERIFIED"
+      ],
+      "software_revision": "6ad29d707cf6535f",
+      "http_statuses": {
+        "200": 3805
+      },
+      "network_seconds": 10756.4,
+      "max_response_seconds": 12.3,
+      "cache_events": 3778
+    }
+  ]
+}
