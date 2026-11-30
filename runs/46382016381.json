@@ -1,0 +1,266 @@
+{
+  "run_id": "46382016381",
+  "checked_utc": "2026-11-30T08:29:02.340053+00:00",
+  "targets": [
+    {
+      "target": "46379403303",
+      "state": {
+        "conclusion": "failure",
+        "displayTitle": "ChotuApp Rule 804 Google Drive Sync",
+        "headSha": "19e02a2aa0e95addb304c0e474410360209540a6",
+        "jobs": [
+          {
+            "completedAt": "2026-11-30T08:14:58Z",
+            "conclusion": "failure",
+            "databaseId": 141714611683,
+            "name": "upload",
+            "startedAt": "2026-11-30T08:10:26Z",
+            "status": "completed",
+            "steps": [
+              {
+                "completedAt": "2026-11-30T08:10:28Z",
+                "conclusion": "success",
+                "name": "Set up job",
+                "number": 1,
+                "startedAt": "2026-11-30T08:10:26Z",
+                "status": "completed"
+              },
+              {
+                "completedAt": "2026-11-30T08:10:33Z",
+                "conclusion": "success",
+                "name": "Run actions/checkout@v4",
+                "number": 2,
+                "startedAt": "2026-11-30T08:10:28Z",
+                "status": "completed"
+              },
+              {
+                "completedAt": "2026-11-30T08:10:33Z",
+                "conclusion": "success",
+                "name": "Run actions/setup-python@v5",
+                "number": 3,
+                "startedAt": "2026-11-30T08:10:33Z",
+                "status": "completed"
+              },
+              {
+                "completedAt": "2026-11-30T08:10:39Z",
+                "conclusion": "success",
+                "name": "Run python -m pip install -r requirements.txt",
+                "number": 4,
+                "startedAt": "2026-11-30T08:10:33Z",
+                "status": "completed"
+              },
+              {
+                "completedAt": "2026-11-30T08:10:40Z",
+                "conclusion": "success",
+                "name": "Verify description-repair dependencies before touching Drive",
+                "number": 5,
+                "startedAt": "2026-11-30T08:10:39Z",
+                "status": "completed"
+              },
+              {
+                "completedAt": "2026-11-30T08:10:46Z",
+                "conclusion": "success",
+                "name": "Verify source repair safeguards before touching Drive",
+                "number": 6,
+                "startedAt": "2026-11-30T08:10:40Z",
+                "status": "completed"
+              },
+              {
+                "completedAt": "2026-11-30T08:10:47Z",
+                "conclusion": "success",
+                "name": "Install checksum-verified rclone with ID-preserving duplicate archival",
+                "number": 7,
+                "startedAt": "2026-11-30T08:10:46Z",
+                "status": "completed"
+              },
+              {
+                "completedAt": "2026-11-30T08:14:57Z",
+                "conclusion": "failure",
+                "name": "Rule 804 checked files only, then checksum verification",
+                "number": 8,
+                "startedAt": "2026-11-30T08:10:47Z",
+                "status": "completed"
+              },
+              {
+                "completedAt": "2026-11-30T08:14:57Z",
+                "conclusion": "skipped",
+                "name": "Publish Drive links after verified uploads",
+                "number": 9,
+                "startedAt": "2026-11-30T08:14:57Z",
+                "status": "completed"
+              },
+              {
+                "completedAt": "2026-11-30T08:14:57Z",
+                "conclusion": "skipped",
+                "name": "Post Run actions/setup-python@v5",
+                "number": 17,
+                "startedAt": "2026-11-30T08:14:57Z",
+                "status": "completed"
+              },
+              {
+                "completedAt": "2026-11-30T08:14:57Z",
+                "conclusion": "success",
+                "name": "Post Run actions/checkout@v4",
+                "number": 18,
+                "startedAt": "2026-11-30T08:14:57Z",
+                "status": "completed"
+              },
+              {
+                "completedAt": "2026-11-30T08:14:57Z",
+                "conclusion": "success",
+                "name": "Complete job",
+                "number": 19,
+                "startedAt": "2026-11-30T08:14:57Z",
+                "status": "completed"
+              }
+            ],
+            "url": "https://github.com/chottuapp/ChotuApp-Software/actions/runs/46379403303/job/141714611683"
+          }
+        ],
+        "status": "completed"
+      },
+      "failed_log": "upload\tRule 804 checked files only, then checksum verification\t2026-11-30T08:10:47.6354319Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64\nupload\tRule 804 checked files only, then checksum verification\t2026-11-30T08:10:47.6354717Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64\nupload\tRule 804 checked files only, then checksum verification\t2026-11-30T08:10:47.6355080Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib\n[credential-bearing log line removed]\nupload\tRule 804 checked files only, then checksum verification\t2026-11-30T08:10:47.6359250Z   CHOTU_DRIVE_RCLONE_CONFIG: *** \nupload\tRule 804 checked files only, then checksum verification\t2026-11-30T08:10:47.6359587Z   CHOTU_REPAIR_HELD_STORES: \nupload\tRule 804 checked files only, then checksum verification\t2026-11-30T08:10:47.6359851Z ##[endgroup]\nupload\tRule 804 checked files only, then checksum verification\t2026-11-30T08:14:57.1057728Z Traceback (most recent call last):\nupload\tRule 804 checked files only, then checksum verification\t2026-11-30T08:14:57.1066523Z   File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/cloud/drive_sync.py\", line 154, in <module>\nupload\tRule 804 checked files only, then checksum verification\t2026-11-30T08:14:57.1067386Z     try:main()\nupload\tRule 804 checked files only, then checksum verification\t2026-11-30T08:14:57.1067692Z         ^^^^^^\nupload\tRule 804 checked files only, then checksum verification\t2026-11-30T08:14:57.1068321Z   File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/cloud/drive_sync.py\", line 112, in main\nupload\tRule 804 checked files only, then checksum verification\t2026-11-30T08:14:57.1068996Z     run_campaign(state,config,all_runs,gh,rc,progress=lambda current:publish(current,branch='drive-sync-reports'),held_stores=held_stores)\nupload\tRule 804 checked files only, then checksum verification\t2026-11-30T08:14:57.1069775Z   File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/cloud/audit804_delivery.py\", line 435, in run_campaign\nupload\tRule 804 checked files only, then checksum verification\t2026-11-30T08:14:57.1070276Z     safe_handle(matches[0],store,rid,item['id'],key)\nupload\tRule 804 checked files only, then checksum verification\t2026-11-30T08:14:57.1071123Z   File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/cloud/audit804_delivery.py\", line 384, in safe_handle\nupload\tRule 804 checked files only, then checksum verification\t2026-11-30T08:14:57.1071830Z     state['audit804_last_store']=store;state['audit804_progress_utc']=datetime.now(timezone.utc).isoformat();progress(state)\nupload\tRule 804 checked files only, then checksum verification\t2026-11-30T08:14:57.1072407Z                                                                                                              ^^^^^^^^^^^^^^^\nupload\tRule 804 checked files only, then checksum verification\t2026-11-30T08:14:57.1072940Z   File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/cloud/drive_sync.py\", line 112, in <lambda>\nupload\tRule 804 checked files only, then checksum verification\t2026-11-30T08:14:57.1074318Z                                                                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nupload\tRule 804 checked files only, then checksum verification\t2026-11-30T08:14:57.1074902Z   File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/cloud/source_research.py\", line 189, in publish\nupload\tRule 804 checked files only, then checksum verification\t2026-11-30T08:14:57.1075399Z     try:return _publish_once(data,branch)\nupload\tRule 804 checked files only, then checksum verification\t2026-11-30T08:14:57.1075754Z                ^^^^^^^^^^^^^^^^^^^^^^^^^^\nupload\tRule 804 checked files only, then checksum verification\t2026-11-30T08:14:57.1076224Z   File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/cloud/source_research.py\", line 196, in _publish_once\nupload\tRule 804 checked files only, then checksum verification\t2026-11-30T08:14:57.1076889Z     if len(payload)>2*1024**2:raise ValueError('Research report exceeds bounded public fixture size')\nupload\tRule 804 checked files only, then checksum verification\t2026-11-30T08:14:57.1077369Z                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nupload\tRule 804 checked files only, then checksum verification\t2026-11-30T08:14:57.1077816Z ValueError: Research report exceeds bounded public fixture size\nupload\tRule 804 checked files only, then checksum verification\t2026-11-30T08:14:57.1078068Z \nupload\tRule 804 checked files only, then checksum verification\t2026-11-30T08:14:57.1078271Z During handling of the above exception, another exception occurred:\nupload\tRule 804 checked files only, then checksum verification\t2026-11-30T08:14:57.1078515Z \nupload\tRule 804 checked files only, then checksum verification\t2026-11-30T08:14:57.1078682Z Traceback (most recent call last):\nupload\tRule 804 checked files only, then checksum verification\t2026-11-30T08:14:57.1079157Z   File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/cloud/drive_sync.py\", line 158, in <module>\nupload\tRule 804 checked files only, then checksum verification\t2026-11-30T08:14:57.1079787Z     state['sync_status']='failed';state['sync_error']=str(exc);publish(state,branch='drive-sync-reports')\nupload\tRule 804 checked files only, then checksum verification\t2026-11-30T08:14:57.1080777Z                                                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nupload\tRule 804 checked files only, then checksum verification\t2026-11-30T08:14:57.1081574Z   File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/cloud/source_research.py\", line 189, in publish\nupload\tRule 804 checked files only, then checksum verification\t2026-11-30T08:14:57.1082038Z     try:return _publish_once(data,branch)\nupload\tRule 804 checked files only, then checksum verification\t2026-11-30T08:14:57.1082381Z                ^^^^^^^^^^^^^^^^^^^^^^^^^^\nupload\tRule 804 checked files only, then checksum verification\t2026-11-30T08:14:57.1082885Z   File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/cloud/source_research.py\", line 196, in _publish_once\nupload\tRule 804 checked files only, then checksum verification\t2026-11-30T08:14:57.1083502Z     if len(payload)>2*1024**2:raise ValueError('Research report exceeds bounded public fixture size')\nupload\tRule 804 checked files only, then checksum verification\t2026-11-30T08:14:57.1083997Z                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nupload\tRule 804 checked files only, then checksum verification\t2026-11-30T08:14:57.1084432Z ValueError: Research report exceeds bounded public fixture size\nupload\tRule 804 checked files only, then checksum verification\t2026-11-30T08:14:57.1672218Z ##[error]Process completed with exit code 1.",
+      "artifacts": [],
+      "annotations": [
+        {
+          "level": "warning",
+          "message": "Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4, actions/setup-python@v5. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/"
+        },
+        {
+          "level": "failure",
+          "message": "Process completed with exit code 1."
+        }
+      ]
+    },
+    {
+      "target": "46343127013",
+      "state": {
+        "conclusion": "failure",
+        "displayTitle": "ChotuApp Rule 804 Google Drive Sync",
+        "headSha": "19e02a2aa0e95addb304c0e474410360209540a6",
+        "jobs": [
+          {
+            "completedAt": "2026-11-30T02:53:33Z",
+            "conclusion": "failure",
+            "databaseId": 141599182008,
+            "name": "upload",
+            "startedAt": "2026-11-30T02:48:21Z",
+            "status": "completed",
+            "steps": [
+              {
+                "completedAt": "2026-11-30T02:48:23Z",
+                "conclusion": "success",
+                "name": "Set up job",
+                "number": 1,
+                "startedAt": "2026-11-30T02:48:22Z",
+                "status": "completed"
+              },
+              {
+                "completedAt": "2026-11-30T02:48:25Z",
+                "conclusion": "success",
+                "name": "Run actions/checkout@v4",
+                "number": 2,
+                "startedAt": "2026-11-30T02:48:23Z",
+                "status": "completed"
+              },
+              {
+                "completedAt": "2026-11-30T02:48:25Z",
+                "conclusion": "success",
+                "name": "Run actions/setup-python@v5",
+                "number": 3,
+                "startedAt": "2026-11-30T02:48:25Z",
+                "status": "completed"
+              },
+              {
+                "completedAt": "2026-11-30T02:48:28Z",
+                "conclusion": "success",
+                "name": "Run python -m pip install -r requirements.txt",
+                "number": 4,
+                "startedAt": "2026-11-30T02:48:25Z",
+                "status": "completed"
+              },
+              {
+                "completedAt": "2026-11-30T02:48:28Z",
+                "conclusion": "success",
+                "name": "Verify description-repair dependencies before touching Drive",
+                "number": 5,
+                "startedAt": "2026-11-30T02:48:28Z",
+                "status": "completed"
+              },
+              {
+                "completedAt": "2026-11-30T02:48:35Z",
+                "conclusion": "success",
+                "name": "Verify source repair safeguards before touching Drive",
+                "number": 6,
+                "startedAt": "2026-11-30T02:48:28Z",
+                "status": "completed"
+              },
+              {
+                "completedAt": "2026-11-30T02:48:36Z",
+                "conclusion": "success",
+                "name": "Install checksum-verified rclone with ID-preserving duplicate archival",
+                "number": 7,
+                "startedAt": "2026-11-30T02:48:35Z",
+                "status": "completed"
+              },
+              {
+                "completedAt": "2026-11-30T02:53:31Z",
+                "conclusion": "failure",
+                "name": "Rule 804 checked files only, then checksum verification",
+                "number": 8,
+                "startedAt": "2026-11-30T02:48:36Z",
+                "status": "completed"
+              },
+              {
+                "completedAt": "2026-11-30T02:53:31Z",
+                "conclusion": "skipped",
+                "name": "Publish Drive links after verified uploads",
+                "number": 9,
+                "startedAt": "2026-11-30T02:53:31Z",
+                "status": "completed"
+              },
+              {
+                "completedAt": "2026-11-30T02:53:31Z",
+                "conclusion": "skipped",
+                "name": "Post Run actions/setup-python@v5",
+                "number": 17,
+                "startedAt": "2026-11-30T02:53:31Z",
+                "status": "completed"
+              },
+              {
+                "completedAt": "2026-11-30T02:53:32Z",
+                "conclusion": "success",
+                "name": "Post Run actions/checkout@v4",
+                "number": 18,
+                "startedAt": "2026-11-30T02:53:31Z",
+                "status": "completed"
+              },
+              {
+                "completedAt": "2026-11-30T02:53:32Z",
+                "conclusion": "success",
+                "name": "Complete job",
+                "number": 19,
+                "startedAt": "2026-11-30T02:53:32Z",
+                "status": "completed"
+              }
+            ],
+            "url": "https://github.com/chottuapp/ChotuApp-Software/actions/runs/46343127013/job/141599182008"
+          }
+        ],
+        "status": "completed"
+      },
+      "failed_log": "upload\tUNKNOWN STEP\t2026-11-30T02:48:36.0713714Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64\nupload\tUNKNOWN STEP\t2026-11-30T02:48:36.0714015Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64\nupload\tUNKNOWN STEP\t2026-11-30T02:48:36.0714255Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib\n[credential-bearing log line removed]\nupload\tUNKNOWN STEP\t2026-11-30T02:48:36.0717303Z   CHOTU_DRIVE_RCLONE_CONFIG: *** \nupload\tUNKNOWN STEP\t2026-11-30T02:48:36.0717495Z   CHOTU_REPAIR_HELD_STORES: \nupload\tUNKNOWN STEP\t2026-11-30T02:48:36.0717648Z ##[endgroup]\nupload\tUNKNOWN STEP\t2026-11-30T02:53:31.7759193Z Traceback (most recent call last):\nupload\tUNKNOWN STEP\t2026-11-30T02:53:31.7766121Z   File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/cloud/drive_sync.py\", line 154, in <module>\nupload\tUNKNOWN STEP\t2026-11-30T02:53:31.7766439Z     try:main()\nupload\tUNKNOWN STEP\t2026-11-30T02:53:31.7766570Z         ^^^^^^\nupload\tUNKNOWN STEP\t2026-11-30T02:53:31.7766842Z   File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/cloud/drive_sync.py\", line 112, in main\nupload\tUNKNOWN STEP\t2026-11-30T02:53:31.7767296Z     run_campaign(state,config,all_runs,gh,rc,progress=lambda current:publish(current,branch='drive-sync-reports'),held_stores=held_stores)\nupload\tUNKNOWN STEP\t2026-11-30T02:53:31.7767782Z   File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/cloud/audit804_delivery.py\", line 435, in run_campaign\nupload\tUNKNOWN STEP\t2026-11-30T02:53:31.7768107Z     safe_handle(matches[0],store,rid,item['id'],key)\nupload\tUNKNOWN STEP\t2026-11-30T02:53:31.7768432Z   File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/cloud/audit804_delivery.py\", line 384, in safe_handle\nupload\tUNKNOWN STEP\t2026-11-30T02:53:31.7769250Z     state['audit804_last_store']=store;state['audit804_progress_utc']=datetime.now(timezone.utc).isoformat();progress(state)\nupload\tUNKNOWN STEP\t2026-11-30T02:53:31.7773997Z                                                                                                              ^^^^^^^^^^^^^^^\nupload\tUNKNOWN STEP\t2026-11-30T02:53:31.7774542Z   File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/cloud/drive_sync.py\", line 112, in <lambda>\nupload\tUNKNOWN STEP\t2026-11-30T02:53:31.7775447Z                                                                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nupload\tUNKNOWN STEP\t2026-11-30T02:53:31.7775775Z   File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/cloud/source_research.py\", line 189, in publish\nupload\tUNKNOWN STEP\t2026-11-30T02:53:31.7776069Z     try:return _publish_once(data,branch)\nupload\tUNKNOWN STEP\t2026-11-30T02:53:31.7776233Z                ^^^^^^^^^^^^^^^^^^^^^^^^^^\nupload\tUNKNOWN STEP\t2026-11-30T02:53:31.7776536Z   File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/cloud/source_research.py\", line 196, in _publish_once\nupload\tUNKNOWN STEP\t2026-11-30T02:53:31.7776935Z     if len(payload)>2*1024**2:raise ValueError('Research report exceeds bounded public fixture size')\nupload\tUNKNOWN STEP\t2026-11-30T02:53:31.7777225Z                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nupload\tUNKNOWN STEP\t2026-11-30T02:53:31.7777461Z ValueError: Research report exceeds bounded public fixture size\nupload\tUNKNOWN STEP\t2026-11-30T02:53:31.7777612Z \nupload\tUNKNOWN STEP\t2026-11-30T02:53:31.7777720Z During handling of the above exception, another exception occurred:\nupload\tUNKNOWN STEP\t2026-11-30T02:53:31.7777875Z \nupload\tUNKNOWN STEP\t2026-11-30T02:53:31.7777947Z Traceback (most recent call last):\nupload\tUNKNOWN STEP\t2026-11-30T02:53:31.7778229Z   File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/cloud/drive_sync.py\", line 158, in <module>\nupload\tUNKNOWN STEP\t2026-11-30T02:53:31.7778601Z     state['sync_status']='failed';state['sync_error']=str(exc);publish(state,branch='drive-sync-reports')\nupload\tUNKNOWN STEP\t2026-11-30T02:53:31.7779122Z                                                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nupload\tUNKNOWN STEP\t2026-11-30T02:53:31.7779458Z   File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/cloud/source_research.py\", line 189, in publish\nupload\tUNKNOWN STEP\t2026-11-30T02:53:31.7779748Z     try:return _publish_once(data,branch)\nupload\tUNKNOWN STEP\t2026-11-30T02:53:31.7779911Z                ^^^^^^^^^^^^^^^^^^^^^^^^^^\nupload\tUNKNOWN STEP\t2026-11-30T02:53:31.7780224Z   File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/cloud/source_research.py\", line 196, in _publish_once\nupload\tUNKNOWN STEP\t2026-11-30T02:53:31.7780604Z     if len(payload)>2*1024**2:raise ValueError('Research report exceeds bounded public fixture size')\nupload\tUNKNOWN STEP\t2026-11-30T02:53:31.7780881Z                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nupload\tUNKNOWN STEP\t2026-11-30T02:53:31.7781119Z ValueError: Research report exceeds bounded public fixture size\nupload\tUNKNOWN STEP\t2026-11-30T02:53:31.8450695Z ##[error]Process completed with exit code 1.\nupload\tUNKNOWN STEP\t2026-11-30T02:53:31.8541203Z Post job cleanup.\nupload\tUNKNOWN STEP\t2026-11-30T02:53:31.9079878Z [command]/usr/bin/git version\nupload\tUNKNOWN STEP\t2026-11-30T02:53:31.9113050Z git version 2.56.1\nupload\tUNKNOWN STEP\t2026-11-30T02:53:31.9138700Z Temporarily overriding HOME='/home/runner/work/_temp/5efb5e6b-2af3-44e6-9363-ae896422e91c' before making global git config changes\nupload\tUNKNOWN STEP\t2026-11-30T02:53:31.9139412Z Adding repository directory to the temporary git global config as a safe directory\nupload\tUNKNOWN STEP\t2026-11-30T02:53:31.9142386Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/ChotuApp-Software/ChotuApp-Software\nupload\tUNKNOWN STEP\t2026-11-30T02:53:31.9180289Z [command]/usr/bin/git config --local --name-only --get-regexp core\\.sshCommand\nupload\tUNKNOWN STEP\t2026-11-30T02:53:31.9210217Z [command]/usr/bin/git submodule foreach --recursive sh -c \"git config --local --name-only --get-regexp 'core\\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :\"\nupload\tUNKNOWN STEP\t2026-11-30T02:53:31.9418946Z [command]/usr/bin/git config --local --name-only --get-regexp http\\.https\\:\\/\\/github\\.com\\/\\.extraheader\nupload\tUNKNOWN STEP\t2026-11-30T02:53:31.9445212Z http.https://github.com/.extraheader\nupload\tUNKNOWN STEP\t2026-11-30T02:53:31.9454326Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader",
+      "artifacts": [],
+      "annotations": [
+        {
+          "level": "warning",
+          "message": "Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4, actions/setup-python@v5. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/"
+        },
+        {
+          "level": "failure",
+          "message": "Process completed with exit code 1."
+        }
+      ]
+    }
+  ]
+}
