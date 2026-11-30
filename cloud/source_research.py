@@ -191,9 +191,18 @@ def publish(data,branch='source-research'):
    if attempt==2:raise
    time.sleep(2**(attempt+1))
 
-def _publish_once(data,branch='source-research'):
+def report_payload(data,branch):
+ if branch=='drive-sync-reports':
+  from github_json import MAX_REPORT_BYTES
+  payload=json.dumps(data,ensure_ascii=True,separators=(',',':')).encode()
+  if len(payload)>MAX_REPORT_BYTES:raise ValueError('Drive sync report exceeds bounded reader size')
+  return payload
  payload=json.dumps(data,ensure_ascii=True,indent=2).encode()
  if len(payload)>2*1024**2:raise ValueError('Research report exceeds bounded public fixture size')
+ return payload
+
+def _publish_once(data,branch='source-research'):
+ payload=report_payload(data,branch)
  with tempfile.TemporaryDirectory() as tmp:
   env=dict(os.environ,GIT_INDEX_FILE=str(Path(tmp)/'index'))
   def git(*args,input=None):return subprocess.run(['git',*args],input=input,env=env,stdout=subprocess.PIPE,stderr=subprocess.PIPE,check=True).stdout.decode().strip()
