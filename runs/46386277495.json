@@ -1,0 +1,652 @@
+{
+  "run_id": "46386277495",
+  "checked_utc": "2026-11-30T08:58:50.020698+00:00",
+  "targets": [
+    {
+      "target": "46216572314",
+      "state": {
+        "conclusion": "failure",
+        "displayTitle": "Automatic continuation of 46210654038",
+        "headSha": "19e02a2aa0e95addb304c0e474410360209540a6",
+        "jobs": [
+          {
+            "completedAt": "2026-11-29T03:45:46Z",
+            "conclusion": "failure",
+            "databaseId": 141202024735,
+            "name": "fetch",
+            "startedAt": "2026-11-29T02:36:37Z",
+            "status": "completed",
+            "steps": [
+              {
+                "completedAt": "2026-11-29T02:36:40Z",
+                "conclusion": "success",
+                "name": "Set up job",
+                "number": 1,
+                "startedAt": "2026-11-29T02:36:38Z",
+                "status": "completed"
+              },
+              {
+                "completedAt": "2026-11-29T02:36:52Z",
+                "conclusion": "success",
+                "name": "Run actions/checkout@v4",
+                "number": 2,
+                "startedAt": "2026-11-29T02:36:40Z",
+                "status": "completed"
+              },
+              {
+                "completedAt": "2026-11-29T02:36:53Z",
+                "conclusion": "success",
+                "name": "Run actions/setup-python@v5",
+                "number": 3,
+                "startedAt": "2026-11-29T02:36:52Z",
+                "status": "completed"
+              },
+              {
+                "completedAt": "2026-11-29T02:37:00Z",
+                "conclusion": "success",
+                "name": "Install extraction dependencies",
+                "number": 4,
+                "startedAt": "2026-11-29T02:36:53Z",
+                "status": "completed"
+              },
+              {
+                "completedAt": "2026-11-29T02:37:06Z",
+                "conclusion": "success",
+                "name": "Verify standalone continuation and owner-policy guards",
+                "number": 5,
+                "startedAt": "2026-11-29T02:37:00Z",
+                "status": "completed"
+              },
+              {
+                "completedAt": "2026-11-29T02:37:37Z",
+                "conclusion": "success",
+                "name": "Restore optional saved run",
+                "number": 6,
+                "startedAt": "2026-11-29T02:37:06Z",
+                "status": "completed"
+              },
+              {
+                "completedAt": "2026-11-29T02:37:37Z",
+                "conclusion": "skipped",
+                "name": "Install Czone browser fallback when needed",
+                "number": 7,
+                "startedAt": "2026-11-29T02:37:37Z",
+                "status": "completed"
+              },
+              {
+                "completedAt": "2026-11-29T02:37:37Z",
+                "conclusion": "skipped",
+                "name": "Install grocery public storefront renderer when needed",
+                "number": 8,
+                "startedAt": "2026-11-29T02:37:37Z",
+                "status": "completed"
+              },
+              {
+                "completedAt": "2026-11-29T02:37:37Z",
+                "conclusion": "skipped",
+                "name": "Install meat public storefront renderer when needed",
+                "number": 9,
+                "startedAt": "2026-11-29T02:37:37Z",
+                "status": "completed"
+              },
+              {
+                "completedAt": "2026-11-29T02:37:37Z",
+                "conclusion": "skipped",
+                "name": "Install Axis public JS renderer when needed",
+                "number": 10,
+                "startedAt": "2026-11-29T02:37:37Z",
+                "status": "completed"
+              },
+              {
+                "completedAt": "2026-11-29T02:37:37Z",
+                "conclusion": "success",
+                "name": "Start continuous fetching on the cloud runner",
+                "number": 11,
+                "startedAt": "2026-11-29T02:37:37Z",
+                "status": "completed"
+              },
+              {
+                "completedAt": "2026-11-29T03:45:12Z",
+                "conclusion": "success",
+                "name": "Live progress, logs and completed-file uploads",
+                "number": 12,
+                "startedAt": "2026-11-29T02:37:37Z",
+                "status": "completed"
+              },
+              {
+                "completedAt": "2026-11-29T03:45:13Z",
+                "conclusion": "failure",
+                "name": "Fetch result",
+                "number": 13,
+                "startedAt": "2026-11-29T03:45:12Z",
+                "status": "completed"
+              },
+              {
+                "completedAt": "2026-11-29T03:45:15Z",
+                "conclusion": "success",
+                "name": "Collect diagnostic report even if fetching failed",
+                "number": 14,
+                "startedAt": "2026-11-29T03:45:13Z",
+                "status": "completed"
+              },
+              {
+                "completedAt": "2026-11-29T03:45:17Z",
+                "conclusion": "success",
+                "name": "Upload diagnostic report and redacted log",
+                "number": 15,
+                "startedAt": "2026-11-29T03:45:15Z",
+                "status": "completed"
+              },
+              {
+                "completedAt": "2026-11-29T03:45:20Z",
+                "conclusion": "success",
+                "name": "Upload Excel files and audits, including completed stores from a partial run",
+                "number": 16,
+                "startedAt": "2026-11-29T03:45:17Z",
+                "status": "completed"
+              },
+              {
+                "completedAt": "2026-11-29T03:45:20Z",
+                "conclusion": "skipped",
+                "name": "Final automated Rule 804 pass for fresh batch",
+                "number": 17,
+                "startedAt": "2026-11-29T03:45:20Z",
+                "status": "completed"
+              },
+              {
+                "completedAt": "2026-11-29T03:45:20Z",
+                "conclusion": "skipped",
+                "name": "Upload automated Rule 804 fresh workbooks",
+                "number": 18,
+                "startedAt": "2026-11-29T03:45:20Z",
+                "status": "completed"
+              },
+              {
+                "completedAt": "2026-11-29T03:45:42Z",
+                "conclusion": "success",
+                "name": "Upload saved checkpoint when available",
+                "number": 19,
+                "startedAt": "2026-11-29T03:45:20Z",
+                "status": "completed"
+              },
+              {
+                "completedAt": "2026-11-29T03:45:42Z",
+                "conclusion": "success",
+                "name": "Dispatch authorized continuation after verified checkpoint upload",
+                "number": 20,
+                "startedAt": "2026-11-29T03:45:42Z",
+                "status": "completed"
+              },
+              {
+                "completedAt": "2026-11-29T03:45:42Z",
+                "conclusion": "success",
+                "name": "Post Live progress, logs and completed-file uploads",
+                "number": 38,
+                "startedAt": "2026-11-29T03:45:42Z",
+                "status": "completed"
+              },
+              {
+                "completedAt": "2026-11-29T03:45:42Z",
+                "conclusion": "skipped",
+                "name": "Post Run actions/setup-python@v5",
+                "number": 39,
+                "startedAt": "2026-11-29T03:45:42Z",
+                "status": "completed"
+              },
+              {
+                "completedAt": "2026-11-29T03:45:42Z",
+                "conclusion": "success",
+                "name": "Post Run actions/checkout@v4",
+                "number": 40,
+                "startedAt": "2026-11-29T03:45:42Z",
+                "status": "completed"
+              },
+              {
+                "completedAt": "2026-11-29T03:45:42Z",
+                "conclusion": "success",
+                "name": "Complete job",
+                "number": 41,
+                "startedAt": "2026-11-29T03:45:42Z",
+                "status": "completed"
+              }
+            ],
+            "url": "https://github.com/chottuapp/ChotuApp-Software/actions/runs/46216572314/job/141202024735"
+          },
+          {
+            "completedAt": "2026-11-29T03:46:10Z",
+            "conclusion": "success",
+            "databaseId": 141217968185,
+            "name": "Archive structured diagnostics",
+            "startedAt": "2026-11-29T03:45:49Z",
+            "status": "completed",
+            "steps": [
+              {
+                "completedAt": "2026-11-29T03:45:52Z",
+                "conclusion": "success",
+                "name": "Set up job",
+                "number": 1,
+                "startedAt": "2026-11-29T03:45:50Z",
+                "status": "completed"
+              },
+              {
+                "completedAt": "2026-11-29T03:46:02Z",
+                "conclusion": "success",
+                "name": "Run actions/checkout@v4",
+                "number": 2,
+                "startedAt": "2026-11-29T03:45:52Z",
+                "status": "completed"
+              },
+              {
+                "completedAt": "2026-11-29T03:46:02Z",
+                "conclusion": "success",
+                "name": "Run actions/setup-python@v5",
+                "number": 3,
+                "startedAt": "2026-11-29T03:46:02Z",
+                "status": "completed"
+              },
+              {
+                "completedAt": "2026-11-29T03:46:04Z",
+                "conclusion": "success",
+                "name": "Run actions/download-artifact@v4",
+                "number": 4,
+                "startedAt": "2026-11-29T03:46:02Z",
+                "status": "completed"
+              },
+              {
+                "completedAt": "2026-11-29T03:46:08Z",
+                "conclusion": "success",
+                "name": "Archive credential-free JSON on the cloud-reports branch",
+                "number": 5,
+                "startedAt": "2026-11-29T03:46:04Z",
+                "status": "completed"
+              },
+              {
+                "completedAt": "2026-11-29T03:46:08Z",
+                "conclusion": "success",
+                "name": "Post Run actions/setup-python@v5",
+                "number": 9,
+                "startedAt": "2026-11-29T03:46:08Z",
+                "status": "completed"
+              },
+              {
+                "completedAt": "2026-11-29T03:46:08Z",
+                "conclusion": "success",
+                "name": "Post Run actions/checkout@v4",
+                "number": 10,
+                "startedAt": "2026-11-29T03:46:08Z",
+                "status": "completed"
+              },
+              {
+                "completedAt": "2026-11-29T03:46:08Z",
+                "conclusion": "success",
+                "name": "Complete job",
+                "number": 11,
+                "startedAt": "2026-11-29T03:46:08Z",
+                "status": "completed"
+              }
+            ],
+            "url": "https://github.com/chottuapp/ChotuApp-Software/actions/runs/46216572314/job/141217968185"
+          }
+        ],
+        "status": "completed"
+      },
+      "failed_log": "fetch\tUNKNOWN STEP\t2026-11-29T03:45:12.9566068Z   CLOUD_NEEDS_MEAT_BROWSER: false\nfetch\tUNKNOWN STEP\t2026-11-29T03:45:12.9566338Z   CLOUD_NEEDS_GROCERY_BROWSER: false\nfetch\tUNKNOWN STEP\t2026-11-29T03:45:12.9566740Z ##[endgroup]\nfetch\tUNKNOWN STEP\t2026-11-29T03:45:13.0157657Z     try:return old_get_json(*args,**kwargs)\nfetch\tUNKNOWN STEP\t2026-11-29T03:45:13.0158085Z                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nfetch\tUNKNOWN STEP\t2026-11-29T03:45:13.0162778Z   File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/.cloud-data/runtime/main.py\", line 150, in get_json\nfetch\tUNKNOWN STEP\t2026-11-29T03:45:13.0163704Z     raise RuntimeError(f'Website endpoint unavailable ({r.status_code}): {url}')\nfetch\tUNKNOWN STEP\t2026-11-29T03:45:13.0164428Z RuntimeError: Website endpoint unavailable (404): https://saya.pk/products/unstitched-printed-lawn-3-piece-wuns-7065.js\nfetch\tUNKNOWN STEP\t2026-11-29T03:45:13.0164801Z \nfetch\tUNKNOWN STEP\t2026-11-29T03:45:13.0164992Z The above exception was the direct cause of the following exception:\nfetch\tUNKNOWN STEP\t2026-11-29T03:45:13.0165218Z \nfetch\tUNKNOWN STEP\t2026-11-29T03:45:13.0165340Z Traceback (most recent call last):\nfetch\tUNKNOWN STEP\t2026-11-29T03:45:13.0165838Z   File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/.cloud-data/runtime/main.py\", line 2064, in _run_checked\nfetch\tUNKNOWN STEP\t2026-11-29T03:45:13.0166324Z     run_site(site['url'], name, template, log_line)\nfetch\tUNKNOWN STEP\t2026-11-29T03:45:13.0166936Z   File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/.cloud-data/runtime/farda_source_support.py\", line 27, in run_site\nfetch\tUNKNOWN STEP\t2026-11-29T03:45:13.0167548Z     if host not in ('fardafoods.com','shop.fardafoods.com'):return original(base,name,template,log)\nfetch\tUNKNOWN STEP\t2026-11-29T03:45:13.0167988Z                                                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nfetch\tUNKNOWN STEP\t2026-11-29T03:45:13.0168490Z   File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/.cloud-data/runtime/main.py\", line 1557, in run_site\nfetch\tUNKNOWN STEP\t2026-11-29T03:45:13.0168987Z     _chotuapp_run_site_original(base, name, template, intercept)\nfetch\tUNKNOWN STEP\t2026-11-29T03:45:13.0169512Z   File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/.cloud-data/runtime/khaadi_source_support.py\", line 203, in run\nfetch\tUNKNOWN STEP\t2026-11-29T03:45:13.0170176Z     if (urlsplit(base).hostname or '').lower().removeprefix('www.') not in ('khaadi.com','pk.khaadi.com'):return original(base,name,template,log)\nfetch\tUNKNOWN STEP\t2026-11-29T03:45:13.0170910Z                                                                                                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nfetch\tUNKNOWN STEP\t2026-11-29T03:45:13.0171526Z   File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/.cloud-data/runtime/sapphire_source_support.py\", line 255, in run\nfetch\tUNKNOWN STEP\t2026-11-29T03:45:13.0192518Z   File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/.cloud-data/runtime/czone_source_support.py\", line 478, in run\nfetch\tUNKNOWN STEP\t2026-11-29T03:45:13.0193170Z     if host!='czone.com.pk':return original(base,name,template,log)\nfetch\tUNKNOWN STEP\t2026-11-29T03:45:13.0193520Z                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nfetch\tUNKNOWN STEP\t2026-11-29T03:45:13.0194008Z   File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/.cloud-data/runtime/main.py\", line 1147, in run_site\nfetch\tUNKNOWN STEP\t2026-11-29T03:45:13.0194486Z     verified = verified_sellable_variants(base, p, log)\nfetch\tUNKNOWN STEP\t2026-11-29T03:45:13.0194807Z                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nfetch\tUNKNOWN STEP\t2026-11-29T03:45:13.0195299Z   File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/.cloud-data/runtime/main.py\", line 1071, in verified_sellable_variants\nfetch\tUNKNOWN STEP\t2026-11-29T03:45:13.0196224Z     raise RuntimeError('SOURCE PAUSED: live price/stock verification incomplete for ' + str(product.get('handle') or '') + '; saved work retained; cached prices not exported. ' + str(exc)) from exc\nfetch\tUNKNOWN STEP\t2026-11-29T03:45:13.0197347Z RuntimeError: SOURCE PAUSED: live price/stock verification incomplete for unstitched-printed-lawn-3-piece-wuns-7065; saved work retained; cached prices not exported. Website endpoint unavailable (404): https://saya.pk/products/unstitched-printed-lawn-3-piece-wuns-7065.js\nfetch\tUNKNOWN STEP\t2026-11-29T03:45:13.0198065Z \nfetch\tUNKNOWN STEP\t2026-11-29T03:45:13.0198732Z [Saya] WEBSITE COOLDOWN: Saya: SOURCE PAUSED: live price/stock verification incomplete for unstitched-printed-lawn-3-piece-wuns-7065; saved work retained; cached prices not exported. Website endpoint unavailable (404): https://saya.pk/products/unstitched-printed-lawn-3-piece-wuns-7065.js\nfetch\tUNKNOWN STEP\t2026-11-29T03:45:13.0199553Z [Saya] [03:43:43] STAGE: Idle\nfetch\tUNKNOWN STEP\t2026-11-29T03:45:13.0199801Z False\nfetch\tUNKNOWN STEP\t2026-11-29T03:45:13.0200333Z WEBSITE COOLDOWN: Saya \u2014 saved requests retained; other stores continue.\nfetch\tUNKNOWN STEP\t2026-11-29T03:45:13.0200810Z Checkpoint packaging: excluding request caches for 1 completed stores; Excel files and audits retained.\nfetch\tUNKNOWN STEP\t2026-11-29T03:45:13.0201419Z Large checkpoint streamed into checksummed parts: /home/runner/work/ChotuApp-Software/ChotuApp-Software/checkpoint.parts\nfetch\tUNKNOWN STEP\t2026-11-29T03:45:13.0201994Z Checkpoint saved: /home/runner/work/ChotuApp-Software/ChotuApp-Software/checkpoint.parts\nfetch\tUNKNOWN STEP\t2026-11-29T03:45:13.0202413Z RUN SUMMARY:\nfetch\tUNKNOWN STEP\t2026-11-29T03:45:13.0203602Z Saya: SOURCE_PAUSED \u2014 Website cooldown \u2014 FAILED: Saya: SOURCE PAUSED: live price/stock verification incomplete for unstitched-printed-lawn-3-piece-wuns-7065; saved work retained; cached prices not exported. Website endpoint unavailable (404): https://saya.pk/products/unstitched-printed-lawn-3-piece-wuns-7065.js\nfetch\tUNKNOWN STEP\t2026-11-29T03:45:13.0204638Z Hush Puppies: DONE \u2014 236 products, 3203 variants; Hush Puppies.xlsx (REVIEW)\nfetch\tUNKNOWN STEP\t2026-11-29T03:45:13.0204986Z Checkpoint: saved\nfetch\tUNKNOWN STEP\t2026-11-29T03:45:13.0205380Z Run finished. Excel files: /home/runner/work/ChotuApp-Software/ChotuApp-Software/.cloud-data/ANAS_DATA_FETCH\nfetch\tUNKNOWN STEP\t2026-11-29T03:45:13.0221921Z ##[error]Process completed with exit code 2.\nfetch\tUNKNOWN STEP\t2026-11-29T03:45:13.0254075Z ##[group]Run python cloud/diagnostics.py --data .cloud-data --output .cloud-data/diagnostics\nfetch\tUNKNOWN STEP\t2026-11-29T03:45:13.0254619Z ^[[36;1mpython cloud/diagnostics.py --data .cloud-data --output .cloud-data/diagnostics^[[0m\nfetch\tUNKNOWN STEP\t2026-11-29T03:45:13.0272723Z shell: /usr/bin/bash -e {0}\nfetch\tUNKNOWN STEP\t2026-11-29T03:45:13.0273163Z env:\nfetch\tUNKNOWN STEP\t2026-11-29T03:45:13.0273546Z   CHOTUAPP_CLOUD_DATA: /home/runner/work/ChotuApp-Software/ChotuApp-Software/.cloud-data\nfetch\tUNKNOWN STEP\t2026-11-29T03:45:13.0274057Z   CLOUD_RUNNER_GROUP: audit804-fresh804-20261026-5d42fe35-refresh20261128-4abe6fc5-24\nfetch\tUNKNOWN STEP\t2026-11-29T03:45:13.0274451Z   CLOUD_PARTITION_RESUME: false\nfetch\tUNKNOWN STEP\t2026-11-29T03:45:13.0274850Z   CLOUD_STORES: Farda Foods | https://fardafoods.com; Islamabad Tea | https://islamabadtea.pk\nfetch\tUNKNOWN STEP\t2026-11-29T03:45:13.0275238Z   CLOUD_MINUTES: 300\nfetch\tUNKNOWN STEP\t2026-11-29T03:45:13.0275474Z   RESUME_RUN_ID: 46210654038\nfetch\tUNKNOWN STEP\t2026-11-29T03:45:13.0275857Z   SAVE_CHECKPOINT: true\nfetch\tUNKNOWN STEP\t2026-11-29T03:45:42.0445146Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib\nfetch\tUNKNOWN STEP\t2026-11-29T03:45:42.0445484Z   CLOUD_NEEDS_CZONE_BROWSER: false\nfetch\tUNKNOWN STEP\t2026-11-29T03:45:42.0445774Z   CLOUD_NEEDS_AXIS_RENDERER: false\nfetch\tUNKNOWN STEP\t2026-11-29T03:45:42.0446057Z   CLOUD_NEEDS_MEAT_BROWSER: false\nfetch\tUNKNOWN STEP\t2026-11-29T03:45:42.0446335Z   CLOUD_NEEDS_GROCERY_BROWSER: false\n[credential-bearing log line removed]\nfetch\tUNKNOWN STEP\t2026-11-29T03:45:42.0448658Z ##[endgroup]\nfetch\tUNKNOWN STEP\t2026-11-29T03:45:42.6186876Z No continuation: completed, stopped manually, unauthorized or not a time-budget stop.\nfetch\tUNKNOWN STEP\t2026-11-29T03:45:42.6399337Z Post job cleanup.\nfetch\tUNKNOWN STEP\t2026-11-29T03:45:42.6465521Z Post job cleanup.\nfetch\tUNKNOWN STEP\t2026-11-29T03:45:42.7085200Z [command]/usr/bin/git version\nfetch\tUNKNOWN STEP\t2026-11-29T03:45:42.7110584Z git version 2.56.1\nfetch\tUNKNOWN STEP\t2026-11-29T03:45:42.7135908Z Temporarily overriding HOME='/home/runner/work/_temp/575235c1-ef74-44de-a932-94ad8c17c1a7' before making global git config changes\nfetch\tUNKNOWN STEP\t2026-11-29T03:45:42.7136972Z Adding repository directory to the temporary git global config as a safe directory\nfetch\tUNKNOWN STEP\t2026-11-29T03:45:42.7141252Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/ChotuApp-Software/ChotuApp-Software\nfetch\tUNKNOWN STEP\t2026-11-29T03:45:42.7164395Z [command]/usr/bin/git config --local --name-only --get-regexp core\\.sshCommand\nfetch\tUNKNOWN STEP\t2026-11-29T03:45:42.7187002Z [command]/usr/bin/git submodule foreach --recursive sh -c \"git config --local --name-only --get-regexp 'core\\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :\"\nfetch\tUNKNOWN STEP\t2026-11-29T03:45:42.7341537Z [command]/usr/bin/git config --local --name-only --get-regexp http\\.https\\:\\/\\/github\\.com\\/\\.extraheader\nfetch\tUNKNOWN STEP\t2026-11-29T03:45:42.7366419Z http.https://github.com/.extraheader",
+      "artifacts": [
+        {
+          "name": "chotuapp-checkpoint",
+          "id": 15294436303,
+          "expired": false,
+          "size_in_bytes": 809377758
+        },
+        {
+          "name": "chotuapp-live-logs",
+          "id": 15293962413,
+          "expired": false,
+          "size_in_bytes": 1878738
+        },
+        {
+          "name": "chotuapp-excel-files",
+          "id": 15293672919,
+          "expired": false,
+          "size_in_bytes": 838608
+        }
+      ],
+      "annotations": [
+        {
+          "level": "warning",
+          "message": "Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4, actions/setup-python@v5, actions/upload-artifact@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/"
+        },
+        {
+          "level": "failure",
+          "message": "Process completed with exit code 2."
+        }
+      ],
+      "console-tail.txt": "    try:return old_get_json(*args,**kwargs)\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/.cloud-data/runtime/main.py\", line 150, in get_json\n    raise RuntimeError(f'Website endpoint unavailable ({r.status_code}): {url}')\nRuntimeError: Website endpoint unavailable (404): https://saya.pk/products/unstitched-printed-lawn-3-piece-wuns-7065.js\n\nThe above exception was the direct cause of the following exception:\n\nTraceback (most recent call last):\n  File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/.cloud-data/runtime/main.py\", line 2064, in _run_checked\n    run_site(site['url'], name, template, log_line)\n  File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/.cloud-data/runtime/farda_source_support.py\", line 27, in run_site\n    if host not in ('fardafoods.com','shop.fardafoods.com'):return original(base,name,template,log)\n                                                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/.cloud-data/runtime/main.py\", line 1557, in run_site\n    _chotuapp_run_site_original(base, name, template, intercept)\n  File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/.cloud-data/runtime/khaadi_source_support.py\", line 203, in run\n    if (urlsplit(base).hostname or '').lower().removeprefix('www.') not in ('khaadi.com','pk.khaadi.com'):return original(base,name,template,log)\n                                                                                                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/.cloud-data/runtime/sapphire_source_support.py\", line 255, in run\n    if (urlsplit(base).hostname or '').lower().removeprefix('www.') not in ('sapphireonline.pk','pk.sapphireonline.pk'):return original(base,name,template,log)\n                                                                                                                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/.cloud-data/runtime/alfateh_source_support.py\", line 128, in run\n    if (urlsplit(base).hostname or '').removeprefix('www.')!='alfatehgarments.com':return original(base,name,template,log)\n                                                                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/.cloud-data/runtime/public_catalog_support.py\", line 56, in run\n    if (urlsplit(url).hostname or '').removeprefix('www.')!=urlsplit(base).hostname.removeprefix('www.'):return original(url,store,template,log)\n                                                                                                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/.cloud-data/runtime/public_catalog_support.py\", line 56, in run\n    if (urlsplit(url).hostname or '').removeprefix('www.')!=urlsplit(base).hostname.removeprefix('www.'):return original(url,store,template,log)\n                                                                                                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/.cloud-data/runtime/breakout_source_support.py\", line 7, in run\n    if (urlsplit(base).hostname or '').removeprefix('www.')!='breakout.com.pk':return original(base,name,template,log)\n                                                                                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/.cloud-data/runtime/website_order_support.py\", line 221, in run\n    try:return original(base,name,template,log)\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/.cloud-data/runtime/collection_scope_support.py\", line 25, in run\n    if not scope:return original(base,name,template,log)\n                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/.cloud-data/runtime/axis_source_support.py\", line 223, in run\n    if base.rstrip('/')!=BASE:return original(base,name,template,log)\n                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/.cloud-data/runtime/chotu_groceries_source_support.py\", line 362, in run\n    if (urlsplit(base).hostname or '').removeprefix('www.')!='naheed.pk':return original(base,name,template,log)\n                                                                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/.cloud-data/runtime/magento_source_support.py\", line 191, in run\n    if base.rstrip('/')!=BASE:return original(base,name,template,log)\n                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/.cloud-data/runtime/meat_source_support.py\", line 146, in run\n    if (urlsplit(base).hostname or '').removeprefix('www.')!='barkatmeathouse.com':return original(base,name,template,log)\n                                                                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/.cloud-data/runtime/woocommerce_source_support.py\", line 401, in run\n    if (urlsplit(base).hostname or '').removeprefix('www.') not in HOSTS:return original(base,name,template,log)\n                                                                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/.cloud-data/runtime/laam_source_support.py\", line 386, in run\n    if (urlsplit(base).hostname or '').lower().removeprefix('www.')!='laam.com':return original(base,name,template,log)\n                                                                                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/.cloud-data/runtime/czone_source_support.py\", line 478, in run\n    if host!='czone.com.pk':return original(base,name,template,log)\n                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/.cloud-data/runtime/main.py\", line 1147, in run_site\n    verified = verified_sellable_variants(base, p, log)\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/.cloud-data/runtime/main.py\", line 1071, in verified_sellable_variants\n    raise RuntimeError('SOURCE PAUSED: live price/stock verification incomplete for ' + str(product.get('handle') or '') + '; saved work retained; cached prices not exported. ' + str(exc)) from exc\nRuntimeError: SOURCE PAUSED: live price/stock verification incomplete for unstitched-printed-lawn-3-piece-wuns-7065; saved work retained; cached prices not exported. Website endpoint unavailable (404): https://saya.pk/products/unstitched-printed-lawn-3-piece-wuns-7065.js\n\n[Saya] WEBSITE COOLDOWN: Saya: SOURCE PAUSED: live price/stock verification incomplete for unstitched-printed-lawn-3-piece-wuns-7065; saved work retained; cached prices not exported. Website endpoint unavailable (404): https://saya.pk/products/unstitched-printed-lawn-3-piece-wuns-7065.js\n[Saya] [03:43:43] STAGE: Idle\nFalse\nWEBSITE COOLDOWN: Saya \u2014 saved requests retained; other stores continue.\nCheckpoint packaging: excluding request caches for 1 completed stores; Excel files and audits retained.\nLarge checkpoint streamed into checksummed parts: /home/runner/work/ChotuApp-Software/ChotuApp-Software/checkpoint.parts\nCheckpoint saved: /home/runner/work/ChotuApp-Software/ChotuApp-Software/checkpoint.parts\nRUN SUMMARY:\nSaya: SOURCE_PAUSED \u2014 Website cooldown \u2014 FAILED: Saya: SOURCE PAUSED: live price/stock verification incomplete for unstitched-printed-lawn-3-piece-wuns-7065; saved work retained; cached prices not exported. Website endpoint unavailable (404): https://saya.pk/products/unstitched-printed-lawn-3-piece-wuns-7065.js\nHush Puppies: DONE \u2014 236 products, 3203 variants; Hush Puppies.xlsx (REVIEW)\nCheckpoint: saved\nRun finished. Excel files: /home/runner/work/ChotuApp-Software/ChotuApp-Software/.cloud-data/ANAS_DATA_FETCH",
+      "store-status.txt": "Updated (UTC): 2026-11-29T03:45:09.858811+00:00\nSaved Excel files: 1\nSaved means exported; review/audit warnings must still be checked.\n\nSAVED FILES\n1. Hush Puppies.xlsx\n\nSTORE STATUS\nSaya: source_paused\n  Stage: Idle\nHush Puppies: done",
+      "fetch-log.txt": "[Saya] [03:43:42] GET_JSON: https://saya.pk/products/unstitched-printed-lawn-2-piece-shirt-trouser-wu2p-6616.js\n[Saya] [03:43:42] CACHE HIT: https://saya.pk/products/unstitched-printed-lawn-2-piece-shirt-trouser-wu2p-6616.js\n[Saya] LIVE VARIANT PRICES: Unstitched Printed Lawn 2 Piece (Shirt/Trouser) \u2014 1 checked; 0 refreshed\n[Saya] [03:43:42] GET_JSON: https://saya.pk/products/unstitched-jacquard-cotton-3-piece-wuns-7167.js\n[Saya] [03:43:42] CACHE HIT: https://saya.pk/products/unstitched-jacquard-cotton-3-piece-wuns-7167.js\n[Saya] LIVE VARIANT PRICES: Unstitched Jacquard Cotton 3 Piece \u2014 1 checked; 0 refreshed\n[Saya] [03:43:42] GET_JSON: https://saya.pk/products/unstitched-jacquard-cotton-3-piece-wuns-7166.js\n[Saya] [03:43:42] CACHE HIT: https://saya.pk/products/unstitched-jacquard-cotton-3-piece-wuns-7166.js\n[Saya] LIVE VARIANT PRICES: Unstitched Jacquard Cotton 3 Piece \u2014 1 checked; 0 refreshed\n[Saya] [03:43:42] GET_JSON: https://saya.pk/products/unstitched-jacquard-cotton-3-piece-wuns-6324.js\n[Saya] [03:43:42] CACHE HIT: https://saya.pk/products/unstitched-jacquard-cotton-3-piece-wuns-6324.js\n[Saya] LIVE VARIANT PRICES: Unstitched Jacquard Cotton 3 Piece \u2014 1 checked; 0 refreshed\n[Saya] [03:43:42] CACHE HIT status=200 elapsed=0.0s bytes=833426 \n[Saya] [03:43:42] GET_JSON: https://saya.pk/products/unstitched-printed-lawn-3-piece-wuns-7070.js\n[Saya] [03:43:42] CACHE HIT: https://saya.pk/products/unstitched-printed-lawn-3-piece-wuns-7070.js\n[Saya] LIVE VARIANT PRICES: Unstitched Printed Lawn 3 Piece \u2014 1 checked; 0 refreshed\n[Saya] [03:43:42] GET_JSON: https://saya.pk/products/unstitched-jacquard-cotton-3-piece-wuns-7177.js\n[Saya] [03:43:42] CACHE HIT: https://saya.pk/products/unstitched-jacquard-cotton-3-piece-wuns-7177.js\n[Saya] LIVE VARIANT PRICES: Unstitched Jacquard Cotton 3 Piece \u2014 1 checked; 0 refreshed\n[Saya] [03:43:42] GET_JSON: https://saya.pk/products/printed-lawn-stitched-2-piece-shirt-trouser-wp2p-2609.js\n[Saya] [03:43:42] CACHE HIT: https://saya.pk/products/printed-lawn-stitched-2-piece-shirt-trouser-wp2p-2609.js\n[Saya] LIVE VARIANT PRICES: Printed Lawn Stitched 2 Piece (Shirt/Trouser) \u2014 5 checked; 0 refreshed\n[Saya] [03:43:42] GET_JSON: https://saya.pk/products/unstitched-printed-corduroy-3-piece-wuns-7123.js\n[Saya] [03:43:42] CACHE HIT: https://saya.pk/products/unstitched-printed-corduroy-3-piece-wuns-7123.js\n[Saya] LIVE VARIANT PRICES: Unstitched Printed Corduroy 3 Piece \u2014 1 checked; 0 refreshed\n[Saya] [03:43:42] CACHE HIT status=200 elapsed=0.0s bytes=835340 \n[Saya] [03:43:43] GET_JSON: https://saya.pk/products/solid-embroidered-khaddar-stitched-2-piece-shirt-trouser-wp2s-1161.js\n[Saya] [03:43:43] CACHE HIT: https://saya.pk/products/solid-embroidered-khaddar-stitched-2-piece-shirt-trouser-wp2s-1161.js\n[Saya] LIVE VARIANT PRICES: Solid Embroidered Khaddar Stitched 2 Piece (Shirt/Trouser) \u2014 5 checked; 0 refreshed\n[Saya] [03:43:43] GET_JSON: https://saya.pk/products/unstitched-jacquard-cotton-3-piece-wuns-7164.js\n[Saya] [03:43:43] CACHE HIT: https://saya.pk/products/unstitched-jacquard-cotton-3-piece-wuns-7164.js\n[Saya] LIVE VARIANT PRICES: Unstitched Jacquard Cotton 3 Piece \u2014 1 checked; 0 refreshed\n[Saya] [03:43:43] GET_JSON: https://saya.pk/products/cotton-jacquard-stitched-2-piece-shirt-trouser-wp2j-1048.js\n[Saya] [03:43:43] CACHE HIT: https://saya.pk/products/cotton-jacquard-stitched-2-piece-shirt-trouser-wp2j-1048.js\n[Saya] LIVE VARIANT PRICES: Cotton Jacquard Stitched 2 Piece (Shirt/Trouser) \u2014 5 checked; 0 refreshed\n[Saya] [03:43:43] GET_JSON: https://saya.pk/products/printed-self-strip-lawn-stitched-2-piece-shirt-trouser-wp2p-2533.js\n[Saya] [03:43:43] CACHE HIT: https://saya.pk/products/printed-self-strip-lawn-stitched-2-piece-shirt-trouser-wp2p-2533.js\n[Saya] LIVE VARIANT PRICES: Printed Self Lawn Stitched 2 Piece (Shirt/Trouser) \u2014 5 checked; 0 refreshed\n[Saya] [03:43:43] GET_JSON: https://saya.pk/products/printed-embroidered-arabic-lawn-stitched-2-piece-shirt-trouser-wp2p-2660.js\n[Saya] [03:43:43] CACHE HIT: https://saya.pk/products/printed-embroidered-arabic-lawn-stitched-2-piece-shirt-trouser-wp2p-2660.js\n[Saya] LIVE VARIANT PRICES: Printed Embroidered Premium Lawn Stitched 2 Piece (Shirt/Trouser) \u2014 5 checked; 0 refreshed\n[Saya] [03:43:43] GET_JSON: https://saya.pk/products/embroidered-chiffon-dupatta-wasd-296.js\n[Saya] [03:43:43] CACHE HIT: https://saya.pk/products/embroidered-chiffon-dupatta-wasd-296.js\n[Saya] LIVE VARIANT PRICES: Embroidered Chiffon Dupatta \u2014 1 checked; 0 refreshed\n[Saya] [03:43:43] CACHE HIT status=200 elapsed=0.0s bytes=822655 \n[Saya] [03:43:43] GET_JSON: https://saya.pk/products/unstitched-printed-lawn-2-piece-shirt-trouser-wu2p-6611.js\n[Saya] [03:43:43] CACHE HIT: https://saya.pk/products/unstitched-printed-lawn-2-piece-shirt-trouser-wu2p-6611.js\n[Saya] LIVE VARIANT PRICES: Unstitched Printed Lawn 2 Piece (Shirt/Trouser) \u2014 1 checked; 0 refreshed\n[Saya] [03:43:43] GET_JSON: https://saya.pk/products/unstitched-printed-self-strip-lawn-3-piece-wuns-7213.js\n[Saya] [03:43:43] CACHE HIT: https://saya.pk/products/unstitched-printed-self-strip-lawn-3-piece-wuns-7213.js\n[Saya] LIVE VARIANT PRICES: Unstitched Printed Self Lawn 3 Piece \u2014 1 checked; 0 refreshed\n[Saya] [03:43:43] GET_JSON: https://saya.pk/products/printed-embroidered-self-strip-lawn-stitched-2-piece-shirt-trouser-wp2p-2633.js\n[Saya] [03:43:43] CACHE HIT: https://saya.pk/products/printed-embroidered-self-strip-lawn-stitched-2-piece-shirt-trouser-wp2p-2633.js\n[Saya] LIVE VARIANT PRICES: Printed Embroidered Self Lawn Stitched 2 Piece (Shirt/Trouser) \u2014 5 checked; 0 refreshed\n[Saya] [03:43:43] GET_JSON: https://saya.pk/products/unstitched-printed-lawn-3-piece-wuns-7069.js\n[Saya] [03:43:43] CACHE HIT: https://saya.pk/products/unstitched-printed-lawn-3-piece-wuns-7069.js\n[Saya] LIVE VARIANT PRICES: Unstitched Printed Lawn 3 Piece \u2014 1 checked; 0 refreshed\n[Saya] [03:43:43] GET_JSON: https://saya.pk/products/cotton-jacquard-stitched-2-piece-shirt-trouser-wp2j-1054.js\n[Saya] [03:43:43] CACHE HIT: https://saya.pk/products/cotton-jacquard-stitched-2-piece-shirt-trouser-wp2j-1054.js\n[Saya] LIVE VARIANT PRICES: Cotton Jacquard Stitched 2 Piece (Shirt/Trouser) \u2014 5 checked; 0 refreshed\n[Saya] [03:43:43] GET_JSON: https://saya.pk/products/unstitched-printed-lawn-3-piece-wuns-7062.js\n[Saya] [03:43:43] CACHE HIT: https://saya.pk/products/unstitched-printed-lawn-3-piece-wuns-7062.js\n[Saya] LIVE VARIANT PRICES: Unstitched Printed Lawn 3 Piece \u2014 1 checked; 0 refreshed\n[Saya] [03:43:43] GET_JSON: https://saya.pk/products/unstitched-printed-lawn-3-piece-wuns-7059.js\n[Saya] [03:43:43] CACHE HIT: https://saya.pk/products/unstitched-printed-lawn-3-piece-wuns-7059.js\n[Saya] LIVE VARIANT PRICES: Unstitched Printed Lawn 3 Piece \u2014 1 checked; 0 refreshed\n[Saya] [03:43:43] GET_JSON: https://saya.pk/products/printed-embroidered-self-strip-lawn-stitched-2-piece-shirt-trouser-for-kids-kp2p-0714.js\n[Saya] [03:43:43] CACHE HIT: https://saya.pk/products/printed-embroidered-self-strip-lawn-stitched-2-piece-shirt-trouser-for-kids-kp2p-0714.js\n[Saya] LIVE VARIANT PRICES: Printed Embroidered Self Lawn Stitched 2 Piece (Shirt/Trouser) For Kids \u2014 5 checked; 0 refreshed\n[Saya] [03:43:43] GET_JSON: https://saya.pk/products/luxury-pret-embroidered-velvet-stitched-3-piece-w3lp-114.js\n[Saya] [03:43:43] CACHE HIT: https://saya.pk/products/luxury-pret-embroidered-velvet-stitched-3-piece-w3lp-114.js\n[Saya] LIVE VARIANT PRICES: Luxury Pret Embroidered Velvet Stitched 3 Piece \u2014 5 checked; 0 refreshed\n[Saya] [03:43:43] GET_JSON: https://saya.pk/products/unstitched-printed-lawn-3-piece-wuns-6603.js\n[Saya] [03:43:43] CACHE HIT: https://saya.pk/products/unstitched-printed-lawn-3-piece-wuns-6603.js\n[Saya] LIVE VARIANT PRICES: Unstitched Printed Lawn 3 Piece \u2014 1 checked; 0 refreshed\n[Saya] [03:43:43] GET_JSON: https://saya.pk/products/unstitched-printed-lawn-3-piece-wuns-6602.js\n[Saya] [03:43:43] CACHE HIT: https://saya.pk/products/unstitched-printed-lawn-3-piece-wuns-6602.js\n[Saya] LIVE VARIANT PRICES: Unstitched Printed Lawn 3 Piece \u2014 1 checked; 0 refreshed\n[Saya] [03:43:43] GET_JSON: https://saya.pk/products/unstitched-printed-lawn-3-piece-wuns-6598.js\n[Saya] [03:43:43] CACHE HIT: https://saya.pk/products/unstitched-printed-lawn-3-piece-wuns-6598.js\n[Saya] LIVE VARIANT PRICES: Unstitched Printed Lawn 3 Piece \u2014 1 checked; 0 refreshed\n[Saya] [03:43:43] GET_JSON: https://saya.pk/products/solid-embroidered-slub-cotton-stitched-2-piece-shirt-trouser-wp2s-1148.js\n[Saya] [03:43:43] CACHE HIT: https://saya.pk/products/solid-embroidered-slub-cotton-stitched-2-piece-shirt-trouser-wp2s-1148.js\n[Saya] LIVE VARIANT PRICES: Solid Embroidered Slub Cotton Stitched 2 Piece (Shirt/Trouser) \u2014 5 checked; 0 refreshed\n[Saya] [03:43:43] GET_JSON: https://saya.pk/products/unstitched-printed-lawn-3-piece-wuns-7067.js\n[Saya] [03:43:43] CACHE HIT: https://saya.pk/products/unstitched-printed-lawn-3-piece-wuns-7067.js\n[Saya] LIVE VARIANT PRICES: Unstitched Printed Lawn 3 Piece \u2014 1 checked; 0 refreshed\n[Saya] [03:43:43] GET_JSON: https://saya.pk/products/unstitched-jacquard-cotton-3-piece-wuns-6235.js\n[Saya] [03:43:43] CACHE HIT: https://saya.pk/products/unstitched-jacquard-cotton-3-piece-wuns-6235.js\n[Saya] LIVE VARIANT PRICES: Unstitched Jacquard Cotton 3 Piece \u2014 1 checked; 0 refreshed\n[Saya] [03:43:43] CACHE HIT status=200 elapsed=0.0s bytes=831742 \n[Saya] [03:43:43] GET_JSON: https://saya.pk/products/unstitched-printed-lawn-3-piece-wuns-7066.js\n[Saya] [03:43:43] CACHE HIT: https://saya.pk/products/unstitched-printed-lawn-3-piece-wuns-7066.js\n[Saya] LIVE VARIANT PRICES: Unstitched Printed Lawn 3 Piece \u2014 1 checked; 0 refreshed\n[Saya] [03:43:43] GET_JSON: https://saya.pk/products/unstitched-printed-lawn-3-piece-wuns-7065.js\n[Saya] [03:43:43] HTTP START attempt=1 https://saya.pk/products/unstitched-printed-lawn-3-piece-wuns-7065.js\n[Saya] [03:43:43] HTTP END status=404 elapsed=0.1s bytes=0 https://saya.pk/products/unstitched-printed-lawn-3-piece-wuns-7065.js\n[Saya] SAVED RESPONSE: https://saya.pk/products/unstitched-printed-lawn-3-piece-wuns-7065\n__CHOTU_PROGRESS__|62|Active: Saya\n[Saya] [03:43:43] EXCEPTION: RuntimeError('SOURCE PAUSED: live price/stock verification incomplete for unstitched-printed-lawn-3-piece-wuns-7065; saved work retained; cached prices not exported. Website endpoint unavailable (404): https://saya.pk/products/unstitched-printed-lawn-3-piece-wuns-7065.js')\n[Saya] [03:43:43] Traceback (most recent call last):\n  File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/.cloud-data/runtime/main.py\", line 1067, in verified_sellable_variants\n    variants = refresh_variant_prices(base, product, log)\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/.cloud-data/runtime/main.py\", line 392, in refresh_variant_prices\n    live = get_json(base.rstrip('/') + '/products/' + product['handle'] + '.js')\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/.cloud-data/runtime/fast_fetch_support.py\", line 168, in get_json\n    try:return old_get_json(*args,**kwargs)\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/.cloud-data/runtime/main.py\", line 150, in get_json\n    raise RuntimeError(f'Website endpoint unavailable ({r.status_code}): {url}')\nRuntimeError: Website endpoint unavailable (404): https://saya.pk/products/unstitched-printed-lawn-3-piece-wuns-7065.js\n\nThe above exception was the direct cause of the following exception:\n\nTraceback (most recent call last):\n  File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/.cloud-data/runtime/main.py\", line 2064, in _run_checked\n    run_site(site['url'], name, template, log_line)\n  File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/.cloud-data/runtime/farda_source_support.py\", line 27, in run_site\n    if host not in ('fardafoods.com','shop.fardafoods.com'):return original(base,name,template,log)\n                                                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/.cloud-data/runtime/main.py\", line 1557, in run_site\n    _chotuapp_run_site_original(base, name, template, intercept)\n  File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/.cloud-data/runtime/khaadi_source_support.py\", line 203, in run\n    if (urlsplit(base).hostname or '').lower().removeprefix('www.') not in ('khaadi.com','pk.khaadi.com'):return original(base,name,template,log)\n                                                                                                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/.cloud-data/runtime/sapphire_source_support.py\", line 255, in run\n    if (urlsplit(base).hostname or '').lower().removeprefix('www.') not in ('sapphireonline.pk','pk.sapphireonline.pk'):return original(base,name,template,log)\n                                                                                                                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/.cloud-data/runtime/alfateh_source_support.py\", line 128, in run\n    if (urlsplit(base).hostname or '').removeprefix('www.')!='alfatehgarments.com':return original(base,name,template,log)\n                                                                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/.cloud-data/runtime/public_catalog_support.py\", line 56, in run\n    if (urlsplit(url).hostname or '').removeprefix('www.')!=urlsplit(base).hostname.removeprefix('www.'):return original(url,store,template,log)\n                                                                                                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/.cloud-data/runtime/public_catalog_support.py\", line 56, in run\n    if (urlsplit(url).hostname or '').removeprefix('www.')!=urlsplit(base).hostname.removeprefix('www.'):return original(url,store,template,log)\n                                                                                                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/.cloud-data/runtime/breakout_source_support.py\", line 7, in run\n    if (urlsplit(base).hostname or '').removeprefix('www.')!='breakout.com.pk':return original(base,name,template,log)\n                                                                                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/.cloud-data/runtime/website_order_support.py\", line 221, in run\n    try:return original(base,name,template,log)\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/.cloud-data/runtime/collection_scope_support.py\", line 25, in run\n    if not scope:return original(base,name,template,log)\n                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/.cloud-data/runtime/axis_source_support.py\", line 223, in run\n    if base.rstrip('/')!=BASE:return original(base,name,template,log)\n                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/.cloud-data/runtime/chotu_groceries_source_support.py\", line 362, in run\n    if (urlsplit(base).hostname or '').removeprefix('www.')!='naheed.pk':return original(base,name,template,log)\n                                                                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/.cloud-data/runtime/magento_source_support.py\", line 191, in run\n    if base.rstrip('/')!=BASE:return original(base,name,template,log)\n                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/.cloud-data/runtime/meat_source_support.py\", line 146, in run\n    if (urlsplit(base).hostname or '').removeprefix('www.')!='barkatmeathouse.com':return original(base,name,template,log)\n                                                                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/.cloud-data/runtime/woocommerce_source_support.py\", line 401, in run\n    if (urlsplit(base).hostname or '').removeprefix('www.') not in HOSTS:return original(base,name,template,log)\n                                                                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/.cloud-data/runtime/laam_source_support.py\", line 386, in run\n    if (urlsplit(base).hostname or '').lower().removeprefix('www.')!='laam.com':return original(base,name,template,log)\n                                                                                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/.cloud-data/runtime/czone_source_support.py\", line 478, in run\n    if host!='czone.com.pk':return original(base,name,template,log)\n                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/.cloud-data/runtime/main.py\", line 1147, in run_site\n    verified = verified_sellable_variants(base, p, log)\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/.cloud-data/runtime/main.py\", line 1071, in verified_sellable_variants\n    raise RuntimeError('SOURCE PAUSED: live price/stock verification incomplete for ' + str(product.get('handle') or '') + '; saved work retained; cached prices not exported. ' + str(exc)) from exc\nRuntimeError: SOURCE PAUSED: live price/stock verification incomplete for unstitched-printed-lawn-3-piece-wuns-7065; saved work retained; cached prices not exported. Website endpoint unavailable (404): https://saya.pk/products/unstitched-printed-lawn-3-piece-wuns-7065.js\n\n[Saya] WEBSITE COOLDOWN: Saya: SOURCE PAUSED: live price/stock verification incomplete for unstitched-printed-lawn-3-piece-wuns-7065; saved work retained; cached prices not exported. Website endpoint unavailable (404): https://saya.pk/products/unstitched-printed-lawn-3-piece-wuns-7065.js\n[Saya] [03:43:43] STAGE: Idle\nFalse\nWEBSITE COOLDOWN: Saya \u2014 saved requests retained; other stores continue."
+    },
+    {
+      "target": "46194136009",
+      "state": {
+        "conclusion": "failure",
+        "displayTitle": "Automatic continuation of 46192748425",
+        "headSha": "19e02a2aa0e95addb304c0e474410360209540a6",
+        "jobs": [
+          {
+            "completedAt": "2026-11-28T22:08:28Z",
+            "conclusion": "failure",
+            "databaseId": 141131475975,
+            "name": "fetch",
+            "startedAt": "2026-11-28T21:57:09Z",
+            "status": "completed",
+            "steps": [
+              {
+                "completedAt": "2026-11-28T21:57:11Z",
+                "conclusion": "success",
+                "name": "Set up job",
+                "number": 1,
+                "startedAt": "2026-11-28T21:57:10Z",
+                "status": "completed"
+              },
+              {
+                "completedAt": "2026-11-28T21:57:18Z",
+                "conclusion": "success",
+                "name": "Run actions/checkout@v4",
+                "number": 2,
+                "startedAt": "2026-11-28T21:57:11Z",
+                "status": "completed"
+              },
+              {
+                "completedAt": "2026-11-28T21:57:18Z",
+                "conclusion": "success",
+                "name": "Run actions/setup-python@v5",
+                "number": 3,
+                "startedAt": "2026-11-28T21:57:18Z",
+                "status": "completed"
+              },
+              {
+                "completedAt": "2026-11-28T21:57:23Z",
+                "conclusion": "success",
+                "name": "Install extraction dependencies",
+                "number": 4,
+                "startedAt": "2026-11-28T21:57:18Z",
+                "status": "completed"
+              },
+              {
+                "completedAt": "2026-11-28T21:57:33Z",
+                "conclusion": "success",
+                "name": "Verify standalone continuation and owner-policy guards",
+                "number": 5,
+                "startedAt": "2026-11-28T21:57:23Z",
+                "status": "completed"
+              },
+              {
+                "completedAt": "2026-11-28T21:57:47Z",
+                "conclusion": "success",
+                "name": "Restore optional saved run",
+                "number": 6,
+                "startedAt": "2026-11-28T21:57:33Z",
+                "status": "completed"
+              },
+              {
+                "completedAt": "2026-11-28T21:57:48Z",
+                "conclusion": "skipped",
+                "name": "Install Czone browser fallback when needed",
+                "number": 7,
+                "startedAt": "2026-11-28T21:57:47Z",
+                "status": "completed"
+              },
+              {
+                "completedAt": "2026-11-28T21:57:48Z",
+                "conclusion": "skipped",
+                "name": "Install grocery public storefront renderer when needed",
+                "number": 8,
+                "startedAt": "2026-11-28T21:57:48Z",
+                "status": "completed"
+              },
+              {
+                "completedAt": "2026-11-28T21:57:48Z",
+                "conclusion": "skipped",
+                "name": "Install meat public storefront renderer when needed",
+                "number": 9,
+                "startedAt": "2026-11-28T21:57:48Z",
+                "status": "completed"
+              },
+              {
+                "completedAt": "2026-11-28T21:57:48Z",
+                "conclusion": "skipped",
+                "name": "Install Axis public JS renderer when needed",
+                "number": 10,
+                "startedAt": "2026-11-28T21:57:48Z",
+                "status": "completed"
+              },
+              {
+                "completedAt": "2026-11-28T21:57:48Z",
+                "conclusion": "success",
+                "name": "Start continuous fetching on the cloud runner",
+                "number": 11,
+                "startedAt": "2026-11-28T21:57:48Z",
+                "status": "completed"
+              },
+              {
+                "completedAt": "2026-11-28T22:07:57Z",
+                "conclusion": "success",
+                "name": "Live progress, logs and completed-file uploads",
+                "number": 12,
+                "startedAt": "2026-11-28T21:57:48Z",
+                "status": "completed"
+              },
+              {
+                "completedAt": "2026-11-28T22:07:57Z",
+                "conclusion": "failure",
+                "name": "Fetch result",
+                "number": 13,
+                "startedAt": "2026-11-28T22:07:57Z",
+                "status": "completed"
+              },
+              {
+                "completedAt": "2026-11-28T22:08:00Z",
+                "conclusion": "success",
+                "name": "Collect diagnostic report even if fetching failed",
+                "number": 14,
+                "startedAt": "2026-11-28T22:07:57Z",
+                "status": "completed"
+              },
+              {
+                "completedAt": "2026-11-28T22:08:01Z",
+                "conclusion": "success",
+                "name": "Upload diagnostic report and redacted log",
+                "number": 15,
+                "startedAt": "2026-11-28T22:08:00Z",
+                "status": "completed"
+              },
+              {
+                "completedAt": "2026-11-28T22:08:03Z",
+                "conclusion": "success",
+                "name": "Upload Excel files and audits, including completed stores from a partial run",
+                "number": 16,
+                "startedAt": "2026-11-28T22:08:01Z",
+                "status": "completed"
+              },
+              {
+                "completedAt": "2026-11-28T22:08:03Z",
+                "conclusion": "skipped",
+                "name": "Final automated Rule 804 pass for fresh batch",
+                "number": 17,
+                "startedAt": "2026-11-28T22:08:03Z",
+                "status": "completed"
+              },
+              {
+                "completedAt": "2026-11-28T22:08:03Z",
+                "conclusion": "skipped",
+                "name": "Upload automated Rule 804 fresh workbooks",
+                "number": 18,
+                "startedAt": "2026-11-28T22:08:03Z",
+                "status": "completed"
+              },
+              {
+                "completedAt": "2026-11-28T22:08:25Z",
+                "conclusion": "success",
+                "name": "Upload saved checkpoint when available",
+                "number": 19,
+                "startedAt": "2026-11-28T22:08:03Z",
+                "status": "completed"
+              },
+              {
+                "completedAt": "2026-11-28T22:08:26Z",
+                "conclusion": "success",
+                "name": "Dispatch authorized continuation after verified checkpoint upload",
+                "number": 20,
+                "startedAt": "2026-11-28T22:08:25Z",
+                "status": "completed"
+              },
+              {
+                "completedAt": "2026-11-28T22:08:26Z",
+                "conclusion": "success",
+                "name": "Post Live progress, logs and completed-file uploads",
+                "number": 38,
+                "startedAt": "2026-11-28T22:08:26Z",
+                "status": "completed"
+              },
+              {
+                "completedAt": "2026-11-28T22:08:26Z",
+                "conclusion": "skipped",
+                "name": "Post Run actions/setup-python@v5",
+                "number": 39,
+                "startedAt": "2026-11-28T22:08:26Z",
+                "status": "completed"
+              },
+              {
+                "completedAt": "2026-11-28T22:08:26Z",
+                "conclusion": "success",
+                "name": "Post Run actions/checkout@v4",
+                "number": 40,
+                "startedAt": "2026-11-28T22:08:26Z",
+                "status": "completed"
+              },
+              {
+                "completedAt": "2026-11-28T22:08:26Z",
+                "conclusion": "success",
+                "name": "Complete job",
+                "number": 41,
+                "startedAt": "2026-11-28T22:08:26Z",
+                "status": "completed"
+              }
+            ],
+            "url": "https://github.com/chottuapp/ChotuApp-Software/actions/runs/46194136009/job/141131475975"
+          },
+          {
+            "completedAt": "2026-11-28T22:08:55Z",
+            "conclusion": "success",
+            "databaseId": 141134484154,
+            "name": "Archive structured diagnostics",
+            "startedAt": "2026-11-28T22:08:31Z",
+            "status": "completed",
+            "steps": [
+              {
+                "completedAt": "2026-11-28T22:08:35Z",
+                "conclusion": "success",
+                "name": "Set up job",
+                "number": 1,
+                "startedAt": "2026-11-28T22:08:32Z",
+                "status": "completed"
+              },
+              {
+                "completedAt": "2026-11-28T22:08:45Z",
+                "conclusion": "success",
+                "name": "Run actions/checkout@v4",
+                "number": 2,
+                "startedAt": "2026-11-28T22:08:35Z",
+                "status": "completed"
+              },
+              {
+                "completedAt": "2026-11-28T22:08:45Z",
+                "conclusion": "success",
+                "name": "Run actions/setup-python@v5",
+                "number": 3,
+                "startedAt": "2026-11-28T22:08:45Z",
+                "status": "completed"
+              },
+              {
+                "completedAt": "2026-11-28T22:08:47Z",
+                "conclusion": "success",
+                "name": "Run actions/download-artifact@v4",
+                "number": 4,
+                "startedAt": "2026-11-28T22:08:45Z",
+                "status": "completed"
+              },
+              {
+                "completedAt": "2026-11-28T22:08:52Z",
+                "conclusion": "success",
+                "name": "Archive credential-free JSON on the cloud-reports branch",
+                "number": 5,
+                "startedAt": "2026-11-28T22:08:47Z",
+                "status": "completed"
+              },
+              {
+                "completedAt": "2026-11-28T22:08:52Z",
+                "conclusion": "success",
+                "name": "Post Run actions/setup-python@v5",
+                "number": 9,
+                "startedAt": "2026-11-28T22:08:52Z",
+                "status": "completed"
+              },
+              {
+                "completedAt": "2026-11-28T22:08:52Z",
+                "conclusion": "success",
+                "name": "Post Run actions/checkout@v4",
+                "number": 10,
+                "startedAt": "2026-11-28T22:08:52Z",
+                "status": "completed"
+              },
+              {
+                "completedAt": "2026-11-28T22:08:52Z",
+                "conclusion": "success",
+                "name": "Complete job",
+                "number": 11,
+                "startedAt": "2026-11-28T22:08:52Z",
+                "status": "completed"
+              }
+            ],
+            "url": "https://github.com/chottuapp/ChotuApp-Software/actions/runs/46194136009/job/141134484154"
+          }
+        ],
+        "status": "completed"
+      },
+      "failed_log": "fetch\tUNKNOWN STEP\t2026-11-28T22:07:57.8084362Z   CLOUD_NEEDS_MEAT_BROWSER: false\nfetch\tUNKNOWN STEP\t2026-11-28T22:07:57.8084584Z   CLOUD_NEEDS_GROCERY_BROWSER: false\nfetch\tUNKNOWN STEP\t2026-11-28T22:07:57.8084808Z ##[endgroup]\nfetch\tUNKNOWN STEP\t2026-11-28T22:07:57.8539151Z     try:return old_get_json(*args,**kwargs)\nfetch\tUNKNOWN STEP\t2026-11-28T22:07:57.8539668Z                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nfetch\tUNKNOWN STEP\t2026-11-28T22:07:57.8547941Z   File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/.cloud-data/runtime/main.py\", line 150, in get_json\nfetch\tUNKNOWN STEP\t2026-11-28T22:07:57.8548965Z     raise RuntimeError(f'Website endpoint unavailable ({r.status_code}): {url}')\nfetch\tUNKNOWN STEP\t2026-11-28T22:07:57.8549751Z RuntimeError: Website endpoint unavailable (404): https://zellbury.com/products/kurta-wps2612589.js\nfetch\tUNKNOWN STEP\t2026-11-28T22:07:57.8550242Z \nfetch\tUNKNOWN STEP\t2026-11-28T22:07:57.8550490Z The above exception was the direct cause of the following exception:\nfetch\tUNKNOWN STEP\t2026-11-28T22:07:57.8550903Z \nfetch\tUNKNOWN STEP\t2026-11-28T22:07:57.8551041Z Traceback (most recent call last):\nfetch\tUNKNOWN STEP\t2026-11-28T22:07:57.8551770Z   File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/.cloud-data/runtime/main.py\", line 2064, in _run_checked\nfetch\tUNKNOWN STEP\t2026-11-28T22:07:57.8552504Z     run_site(site['url'], name, template, log_line)\nfetch\tUNKNOWN STEP\t2026-11-28T22:07:57.8553511Z   File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/.cloud-data/runtime/farda_source_support.py\", line 27, in run_site\nfetch\tUNKNOWN STEP\t2026-11-28T22:07:57.8554426Z     if host not in ('fardafoods.com','shop.fardafoods.com'):return original(base,name,template,log)\nfetch\tUNKNOWN STEP\t2026-11-28T22:07:57.8555042Z                                                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nfetch\tUNKNOWN STEP\t2026-11-28T22:07:57.8555770Z   File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/.cloud-data/runtime/main.py\", line 1557, in run_site\nfetch\tUNKNOWN STEP\t2026-11-28T22:07:57.8556508Z     _chotuapp_run_site_original(base, name, template, intercept)\nfetch\tUNKNOWN STEP\t2026-11-28T22:07:57.8557469Z   File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/.cloud-data/runtime/khaadi_source_support.py\", line 203, in run\nfetch\tUNKNOWN STEP\t2026-11-28T22:07:57.8558636Z     if (urlsplit(base).hostname or '').lower().removeprefix('www.') not in ('khaadi.com','pk.khaadi.com'):return original(base,name,template,log)\nfetch\tUNKNOWN STEP\t2026-11-28T22:07:57.8559952Z                                                                                                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nfetch\tUNKNOWN STEP\t2026-11-28T22:07:57.8560912Z   File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/.cloud-data/runtime/sapphire_source_support.py\", line 255, in run\nfetch\tUNKNOWN STEP\t2026-11-28T22:07:57.8609753Z   File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/.cloud-data/runtime/czone_source_support.py\", line 478, in run\nfetch\tUNKNOWN STEP\t2026-11-28T22:07:57.8610637Z     if host!='czone.com.pk':return original(base,name,template,log)\nfetch\tUNKNOWN STEP\t2026-11-28T22:07:57.8611147Z                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nfetch\tUNKNOWN STEP\t2026-11-28T22:07:57.8611958Z   File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/.cloud-data/runtime/main.py\", line 1147, in run_site\nfetch\tUNKNOWN STEP\t2026-11-28T22:07:57.8612879Z     verified = verified_sellable_variants(base, p, log)\nfetch\tUNKNOWN STEP\t2026-11-28T22:07:57.8613324Z                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nfetch\tUNKNOWN STEP\t2026-11-28T22:07:57.8614107Z   File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/.cloud-data/runtime/main.py\", line 1071, in verified_sellable_variants\nfetch\tUNKNOWN STEP\t2026-11-28T22:07:57.8615399Z     raise RuntimeError('SOURCE PAUSED: live price/stock verification incomplete for ' + str(product.get('handle') or '') + '; saved work retained; cached prices not exported. ' + str(exc)) from exc\nfetch\tUNKNOWN STEP\t2026-11-28T22:07:57.8616499Z RuntimeError: SOURCE PAUSED: live price/stock verification incomplete for kurta-wps2612589; saved work retained; cached prices not exported. Website endpoint unavailable (404): https://zellbury.com/products/kurta-wps2612589.js\nfetch\tUNKNOWN STEP\t2026-11-28T22:07:57.8617125Z \nfetch\tUNKNOWN STEP\t2026-11-28T22:07:57.8618267Z [Zellbury] WEBSITE COOLDOWN: Zellbury: SOURCE PAUSED: live price/stock verification incomplete for kurta-wps2612589; saved work retained; cached prices not exported. Website endpoint unavailable (404): https://zellbury.com/products/kurta-wps2612589.js\nfetch\tUNKNOWN STEP\t2026-11-28T22:07:57.8619439Z [Zellbury] [22:06:10] STAGE: Idle\nfetch\tUNKNOWN STEP\t2026-11-28T22:07:57.8619757Z False\nfetch\tUNKNOWN STEP\t2026-11-28T22:07:57.8620288Z WEBSITE COOLDOWN: Zellbury \u2014 saved requests retained; other stores continue.\nfetch\tUNKNOWN STEP\t2026-11-28T22:07:57.8620801Z Checkpoint packaging: excluding request caches for 1 completed stores; Excel files and audits retained.\nfetch\tUNKNOWN STEP\t2026-11-28T22:07:57.8621407Z Large checkpoint streamed into checksummed parts: /home/runner/work/ChotuApp-Software/ChotuApp-Software/checkpoint.parts\nfetch\tUNKNOWN STEP\t2026-11-28T22:07:57.8621978Z Checkpoint saved: /home/runner/work/ChotuApp-Software/ChotuApp-Software/checkpoint.parts\nfetch\tUNKNOWN STEP\t2026-11-28T22:07:57.8622330Z RUN SUMMARY:\nfetch\tUNKNOWN STEP\t2026-11-28T22:07:57.8622872Z Bonanza Satrangi: DONE \u2014 1453 products, 4663 variants; Bonanza Satrangi.xlsx (REVIEW)\nfetch\tUNKNOWN STEP\t2026-11-28T22:07:57.8624116Z Zellbury: SOURCE_PAUSED \u2014 Website cooldown \u2014 FAILED: Zellbury: SOURCE PAUSED: live price/stock verification incomplete for kurta-wps2612589; saved work retained; cached prices not exported. Website endpoint unavailable (404): https://zellbury.com/products/kurta-wps2612589.js\nfetch\tUNKNOWN STEP\t2026-11-28T22:07:57.8624907Z Checkpoint: saved\nfetch\tUNKNOWN STEP\t2026-11-28T22:07:57.8625277Z Run finished. Excel files: /home/runner/work/ChotuApp-Software/ChotuApp-Software/.cloud-data/ANAS_DATA_FETCH\nfetch\tUNKNOWN STEP\t2026-11-28T22:07:57.8633813Z ##[error]Process completed with exit code 2.\nfetch\tUNKNOWN STEP\t2026-11-28T22:07:57.8675076Z ##[group]Run python cloud/diagnostics.py --data .cloud-data --output .cloud-data/diagnostics\nfetch\tUNKNOWN STEP\t2026-11-28T22:07:57.8675615Z ^[[36;1mpython cloud/diagnostics.py --data .cloud-data --output .cloud-data/diagnostics^[[0m\nfetch\tUNKNOWN STEP\t2026-11-28T22:07:57.8712378Z shell: /usr/bin/bash -e {0}\nfetch\tUNKNOWN STEP\t2026-11-28T22:07:57.8712795Z env:\nfetch\tUNKNOWN STEP\t2026-11-28T22:07:57.8713100Z   CHOTUAPP_CLOUD_DATA: /home/runner/work/ChotuApp-Software/ChotuApp-Software/.cloud-data\nfetch\tUNKNOWN STEP\t2026-11-28T22:07:57.8713582Z   CLOUD_RUNNER_GROUP: audit804-fresh804-20261026-5d42fe35-refresh20261128-4abe6fc5-13\nfetch\tUNKNOWN STEP\t2026-11-28T22:07:57.8713939Z   CLOUD_PARTITION_RESUME: false\nfetch\tUNKNOWN STEP\t2026-11-28T22:07:57.8714302Z   CLOUD_STORES: Farda Foods | https://fardafoods.com; Islamabad Tea | https://islamabadtea.pk\nfetch\tUNKNOWN STEP\t2026-11-28T22:07:57.8714669Z   CLOUD_MINUTES: 300\nfetch\tUNKNOWN STEP\t2026-11-28T22:07:57.8714862Z   RESUME_RUN_ID: 46192748425\nfetch\tUNKNOWN STEP\t2026-11-28T22:07:57.8715074Z   SAVE_CHECKPOINT: true\nfetch\tUNKNOWN STEP\t2026-11-28T22:08:25.7857036Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib\nfetch\tUNKNOWN STEP\t2026-11-28T22:08:25.7857330Z   CLOUD_NEEDS_CZONE_BROWSER: false\nfetch\tUNKNOWN STEP\t2026-11-28T22:08:25.7857570Z   CLOUD_NEEDS_AXIS_RENDERER: false\nfetch\tUNKNOWN STEP\t2026-11-28T22:08:25.7857808Z   CLOUD_NEEDS_MEAT_BROWSER: false\nfetch\tUNKNOWN STEP\t2026-11-28T22:08:25.7858044Z   CLOUD_NEEDS_GROCERY_BROWSER: false\n[credential-bearing log line removed]\nfetch\tUNKNOWN STEP\t2026-11-28T22:08:25.7860129Z ##[endgroup]\nfetch\tUNKNOWN STEP\t2026-11-28T22:08:26.4103272Z No continuation: completed, stopped manually, unauthorized or not a time-budget stop.\nfetch\tUNKNOWN STEP\t2026-11-28T22:08:26.4353758Z Post job cleanup.\nfetch\tUNKNOWN STEP\t2026-11-28T22:08:26.4423155Z Post job cleanup.\nfetch\tUNKNOWN STEP\t2026-11-28T22:08:26.5143512Z [command]/usr/bin/git version\nfetch\tUNKNOWN STEP\t2026-11-28T22:08:26.5180691Z git version 2.56.1\nfetch\tUNKNOWN STEP\t2026-11-28T22:08:26.5213407Z Temporarily overriding HOME='/home/runner/work/_temp/10747354-4d08-47bb-89f5-6a58fcda5bc9' before making global git config changes\nfetch\tUNKNOWN STEP\t2026-11-28T22:08:26.5216267Z Adding repository directory to the temporary git global config as a safe directory\nfetch\tUNKNOWN STEP\t2026-11-28T22:08:26.5217829Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/ChotuApp-Software/ChotuApp-Software\nfetch\tUNKNOWN STEP\t2026-11-28T22:08:26.5253547Z [command]/usr/bin/git config --local --name-only --get-regexp core\\.sshCommand\nfetch\tUNKNOWN STEP\t2026-11-28T22:08:26.5286620Z [command]/usr/bin/git submodule foreach --recursive sh -c \"git config --local --name-only --get-regexp 'core\\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :\"\nfetch\tUNKNOWN STEP\t2026-11-28T22:08:26.5553518Z [command]/usr/bin/git config --local --name-only --get-regexp http\\.https\\:\\/\\/github\\.com\\/\\.extraheader\nfetch\tUNKNOWN STEP\t2026-11-28T22:08:26.5574463Z http.https://github.com/.extraheader",
+      "artifacts": [
+        {
+          "name": "chotuapp-excel-files",
+          "id": 15283122918,
+          "expired": false,
+          "size_in_bytes": 2137791
+        },
+        {
+          "name": "chotuapp-checkpoint",
+          "id": 15283093029,
+          "expired": false,
+          "size_in_bytes": 886542572
+        },
+        {
+          "name": "chotuapp-live-logs",
+          "id": 15282804049,
+          "expired": false,
+          "size_in_bytes": 1286454
+        }
+      ],
+      "annotations": [
+        {
+          "level": "warning",
+          "message": "Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4, actions/setup-python@v5, actions/upload-artifact@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/"
+        },
+        {
+          "level": "failure",
+          "message": "Process completed with exit code 2."
+        }
+      ],
+      "console-tail.txt": "    try:return old_get_json(*args,**kwargs)\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/.cloud-data/runtime/main.py\", line 150, in get_json\n    raise RuntimeError(f'Website endpoint unavailable ({r.status_code}): {url}')\nRuntimeError: Website endpoint unavailable (404): https://zellbury.com/products/kurta-wps2612589.js\n\nThe above exception was the direct cause of the following exception:\n\nTraceback (most recent call last):\n  File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/.cloud-data/runtime/main.py\", line 2064, in _run_checked\n    run_site(site['url'], name, template, log_line)\n  File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/.cloud-data/runtime/farda_source_support.py\", line 27, in run_site\n    if host not in ('fardafoods.com','shop.fardafoods.com'):return original(base,name,template,log)\n                                                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/.cloud-data/runtime/main.py\", line 1557, in run_site\n    _chotuapp_run_site_original(base, name, template, intercept)\n  File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/.cloud-data/runtime/khaadi_source_support.py\", line 203, in run\n    if (urlsplit(base).hostname or '').lower().removeprefix('www.') not in ('khaadi.com','pk.khaadi.com'):return original(base,name,template,log)\n                                                                                                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/.cloud-data/runtime/sapphire_source_support.py\", line 255, in run\n    if (urlsplit(base).hostname or '').lower().removeprefix('www.') not in ('sapphireonline.pk','pk.sapphireonline.pk'):return original(base,name,template,log)\n                                                                                                                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/.cloud-data/runtime/alfateh_source_support.py\", line 128, in run\n    if (urlsplit(base).hostname or '').removeprefix('www.')!='alfatehgarments.com':return original(base,name,template,log)\n                                                                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/.cloud-data/runtime/public_catalog_support.py\", line 56, in run\n    if (urlsplit(url).hostname or '').removeprefix('www.')!=urlsplit(base).hostname.removeprefix('www.'):return original(url,store,template,log)\n                                                                                                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/.cloud-data/runtime/public_catalog_support.py\", line 56, in run\n    if (urlsplit(url).hostname or '').removeprefix('www.')!=urlsplit(base).hostname.removeprefix('www.'):return original(url,store,template,log)\n                                                                                                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/.cloud-data/runtime/breakout_source_support.py\", line 7, in run\n    if (urlsplit(base).hostname or '').removeprefix('www.')!='breakout.com.pk':return original(base,name,template,log)\n                                                                                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/.cloud-data/runtime/website_order_support.py\", line 221, in run\n    try:return original(base,name,template,log)\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/.cloud-data/runtime/collection_scope_support.py\", line 25, in run\n    if not scope:return original(base,name,template,log)\n                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/.cloud-data/runtime/axis_source_support.py\", line 223, in run\n    if base.rstrip('/')!=BASE:return original(base,name,template,log)\n                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/.cloud-data/runtime/chotu_groceries_source_support.py\", line 362, in run\n    if (urlsplit(base).hostname or '').removeprefix('www.')!='naheed.pk':return original(base,name,template,log)\n                                                                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/.cloud-data/runtime/magento_source_support.py\", line 191, in run\n    if base.rstrip('/')!=BASE:return original(base,name,template,log)\n                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/.cloud-data/runtime/meat_source_support.py\", line 146, in run\n    if (urlsplit(base).hostname or '').removeprefix('www.')!='barkatmeathouse.com':return original(base,name,template,log)\n                                                                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/.cloud-data/runtime/woocommerce_source_support.py\", line 401, in run\n    if (urlsplit(base).hostname or '').removeprefix('www.') not in HOSTS:return original(base,name,template,log)\n                                                                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/.cloud-data/runtime/laam_source_support.py\", line 386, in run\n    if (urlsplit(base).hostname or '').lower().removeprefix('www.')!='laam.com':return original(base,name,template,log)\n                                                                                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/.cloud-data/runtime/czone_source_support.py\", line 478, in run\n    if host!='czone.com.pk':return original(base,name,template,log)\n                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/.cloud-data/runtime/main.py\", line 1147, in run_site\n    verified = verified_sellable_variants(base, p, log)\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/.cloud-data/runtime/main.py\", line 1071, in verified_sellable_variants\n    raise RuntimeError('SOURCE PAUSED: live price/stock verification incomplete for ' + str(product.get('handle') or '') + '; saved work retained; cached prices not exported. ' + str(exc)) from exc\nRuntimeError: SOURCE PAUSED: live price/stock verification incomplete for kurta-wps2612589; saved work retained; cached prices not exported. Website endpoint unavailable (404): https://zellbury.com/products/kurta-wps2612589.js\n\n[Zellbury] WEBSITE COOLDOWN: Zellbury: SOURCE PAUSED: live price/stock verification incomplete for kurta-wps2612589; saved work retained; cached prices not exported. Website endpoint unavailable (404): https://zellbury.com/products/kurta-wps2612589.js\n[Zellbury] [22:06:10] STAGE: Idle\nFalse\nWEBSITE COOLDOWN: Zellbury \u2014 saved requests retained; other stores continue.\nCheckpoint packaging: excluding request caches for 1 completed stores; Excel files and audits retained.\nLarge checkpoint streamed into checksummed parts: /home/runner/work/ChotuApp-Software/ChotuApp-Software/checkpoint.parts\nCheckpoint saved: /home/runner/work/ChotuApp-Software/ChotuApp-Software/checkpoint.parts\nRUN SUMMARY:\nBonanza Satrangi: DONE \u2014 1453 products, 4663 variants; Bonanza Satrangi.xlsx (REVIEW)\nZellbury: SOURCE_PAUSED \u2014 Website cooldown \u2014 FAILED: Zellbury: SOURCE PAUSED: live price/stock verification incomplete for kurta-wps2612589; saved work retained; cached prices not exported. Website endpoint unavailable (404): https://zellbury.com/products/kurta-wps2612589.js\nCheckpoint: saved\nRun finished. Excel files: /home/runner/work/ChotuApp-Software/ChotuApp-Software/.cloud-data/ANAS_DATA_FETCH",
+      "store-status.txt": "Updated (UTC): 2026-11-28T22:07:56.150806+00:00\nSaved Excel files: 1\nSaved means exported; review/audit warnings must still be checked.\n\nSAVED FILES\n1. Bonanza Satrangi.xlsx\n\nSTORE STATUS\nBonanza Satrangi: done\nZellbury: source_paused\n  Stage: Idle",
+      "fetch-log.txt": "[Zellbury] [22:06:08] CACHE HIT: https://zellbury.com/products/jade-shalwar-kameez-mskj26113.js\n[Zellbury] LIVE VARIANT PRICES: Jade Shalwar Kameez - 6113 \u2014 4 checked; 0 refreshed\n[Zellbury] OWNER SALE BLOCK: photo missing; excluded as owner-unavailable, source stock unchanged: jade-shalwar-kameez-mskj26113\n[Zellbury] [22:06:08] GET_JSON: https://zellbury.com/products/jade-shalwar-kameez-mskjs26009.js\n[Zellbury] [22:06:08] CACHE HIT: https://zellbury.com/products/jade-shalwar-kameez-mskjs26009.js\n[Zellbury] LIVE VARIANT PRICES: Jade Shalwar Kameez - 6009 \u2014 4 checked; 0 refreshed\n[Zellbury] OWNER SALE BLOCK: photo missing; excluded as owner-unavailable, source stock unchanged: jade-shalwar-kameez-mskjs26009\n[Zellbury] [22:06:08] GET_JSON: https://zellbury.com/products/marvel-shalwar-kameez-mskm252691.js\n[Zellbury] [22:06:08] CACHE HIT: https://zellbury.com/products/marvel-shalwar-kameez-mskm252691.js\n[Zellbury] LIVE VARIANT PRICES: Marvel Shalwar Kameez - 2691 \u2014 4 checked; 0 refreshed\n[Zellbury] [22:06:08] CACHE HIT status=200 elapsed=0.0s bytes=719808 \n[Zellbury] [22:06:09] GET_JSON: https://zellbury.com/products/slub-textured-shalwar-kameez-msks26008.js\n[Zellbury] [22:06:09] CACHE HIT: https://zellbury.com/products/slub-textured-shalwar-kameez-msks26008.js\n[Zellbury] LIVE VARIANT PRICES: Slub Textured Shalwar Kameez - 6008 \u2014 4 checked; 0 refreshed\n[Zellbury] OWNER SALE BLOCK: photo missing; excluded as owner-unavailable, source stock unchanged: slub-textured-shalwar-kameez-msks26008\n[Zellbury] [22:06:09] GET_JSON: https://zellbury.com/products/marvel-shalwar-kameez-mskm252699.js\n[Zellbury] [22:06:09] CACHE HIT: https://zellbury.com/products/marvel-shalwar-kameez-mskm252699.js\n[Zellbury] LIVE VARIANT PRICES: Marvel Shalwar Kameez - 2699 \u2014 4 checked; 0 refreshed\n[Zellbury] OWNER SALE BLOCK: photo missing; excluded as owner-unavailable, source stock unchanged: marvel-shalwar-kameez-mskm252699\n[Zellbury] [22:06:09] GET_JSON: https://zellbury.com/products/kurta-dupatta-trouser-wps2633186.js\n[Zellbury] [22:06:09] CACHE HIT: https://zellbury.com/products/kurta-dupatta-trouser-wps2633186.js\n[Zellbury] LIVE VARIANT PRICES: Kurta Dupatta Trouser - 3186 \u2014 4 checked; 0 refreshed\n[Zellbury] [22:06:09] CACHE HIT status=200 elapsed=0.0s bytes=755217 \n[Zellbury] [22:06:09] GET_JSON: https://zellbury.com/products/co-ord-set-wws252260.js\n[Zellbury] [22:06:09] CACHE HIT: https://zellbury.com/products/co-ord-set-wws252260.js\n[Zellbury] LIVE VARIANT PRICES: Co-Ord Set - 2260 \u2014 4 checked; 0 refreshed\n[Zellbury] OWNER SALE BLOCK: photo missing; excluded as owner-unavailable, source stock unchanged: co-ord-set-wws252260\n[Zellbury] [22:06:09] GET_JSON: https://zellbury.com/products/formal-shirt-mfss25037.js\n[Zellbury] [22:06:09] CACHE HIT: https://zellbury.com/products/formal-shirt-mfss25037.js\n[Zellbury] LIVE VARIANT PRICES: Formal Shirt - 5037 \u2014 5 checked; 0 refreshed\n[Zellbury] [22:06:09] CACHE HIT status=200 elapsed=0.0s bytes=720536 \n[Zellbury] [22:06:10] GET_JSON: https://zellbury.com/products/marvel-shalwar-kameez-mskms25012.js\n[Zellbury] [22:06:10] CACHE HIT: https://zellbury.com/products/marvel-shalwar-kameez-mskms25012.js\n[Zellbury] LIVE VARIANT PRICES: Marvel Shalwar Kameez - 5012 \u2014 4 checked; 0 refreshed\n[Zellbury] OWNER SALE BLOCK: photo missing; excluded as owner-unavailable, source stock unchanged: marvel-shalwar-kameez-mskms25012\n[Zellbury] [22:06:10] GET_JSON: https://zellbury.com/products/marvel-shalwar-kameez-mskms26004.js\n[Zellbury] [22:06:10] CACHE HIT: https://zellbury.com/products/marvel-shalwar-kameez-mskms26004.js\n[Zellbury] LIVE VARIANT PRICES: Marvel Shalwar Kameez - 6004 \u2014 4 checked; 0 refreshed\n[Zellbury] OWNER SALE BLOCK: photo missing; excluded as owner-unavailable, source stock unchanged: marvel-shalwar-kameez-mskms26004\n[Zellbury] [22:06:10] GET_JSON: https://zellbury.com/products/wash-wear-kurta-mkds25001.js\n[Zellbury] [22:06:10] CACHE HIT: https://zellbury.com/products/wash-wear-kurta-mkds25001.js\n[Zellbury] LIVE VARIANT PRICES: Wash & Wear Kurta - 5001 \u2014 4 checked; 0 refreshed\n[Zellbury] OWNER SALE BLOCK: photo missing; excluded as owner-unavailable, source stock unchanged: wash-wear-kurta-mkds25001\n[Zellbury] [22:06:10] GET_JSON: https://zellbury.com/products/kurta-dupatta-trouser-gpw253479.js\n[Zellbury] [22:06:10] CACHE HIT: https://zellbury.com/products/kurta-dupatta-trouser-gpw253479.js\n[Zellbury] LIVE VARIANT PRICES: Embroidered Kurta Dupatta Trouser - 3479 \u2014 6 checked; 0 refreshed\n[Zellbury] OWNER SALE BLOCK: photo missing; excluded as owner-unavailable, source stock unchanged: kurta-dupatta-trouser-gpw253479\n[Zellbury] [22:06:10] GET_JSON: https://zellbury.com/products/heritage-shalwar-kameez-mskh26004.js\n[Zellbury] [22:06:10] CACHE HIT: https://zellbury.com/products/heritage-shalwar-kameez-mskh26004.js\n[Zellbury] LIVE VARIANT PRICES: Heritage Shalwar Kameez - 6004 \u2014 4 checked; 0 refreshed\n[Zellbury] OWNER SALE BLOCK: photo missing; excluded as owner-unavailable, source stock unchanged: heritage-shalwar-kameez-mskh26004\n[Zellbury] [22:06:10] GET_JSON: https://zellbury.com/products/jade-shalwar-kameez-mskj26116.js\n[Zellbury] [22:06:10] CACHE HIT: https://zellbury.com/products/jade-shalwar-kameez-mskj26116.js\n[Zellbury] LIVE VARIANT PRICES: Jade Shalwar Kameez - 6116 \u2014 4 checked; 0 refreshed\n[Zellbury] OWNER SALE BLOCK: photo missing; excluded as owner-unavailable, source stock unchanged: jade-shalwar-kameez-mskj26116\n[Zellbury] [22:06:10] GET_JSON: https://zellbury.com/products/jade-shalwar-kameez-mskj26119.js\n[Zellbury] [22:06:10] CACHE HIT: https://zellbury.com/products/jade-shalwar-kameez-mskj26119.js\n[Zellbury] LIVE VARIANT PRICES: Jade Shalwar Kameez - 6119 \u2014 4 checked; 0 refreshed\n[Zellbury] OWNER SALE BLOCK: photo missing; excluded as owner-unavailable, source stock unchanged: jade-shalwar-kameez-mskj26119\n[Zellbury] [22:06:10] GET_JSON: https://zellbury.com/products/marvel-shalwar-kameez-mskm2526100.js\n[Zellbury] [22:06:10] CACHE HIT: https://zellbury.com/products/marvel-shalwar-kameez-mskm2526100.js\n[Zellbury] LIVE VARIANT PRICES: Marvel Shalwar Kameez - 6100 \u2014 4 checked; 0 refreshed\n[Zellbury] OWNER SALE BLOCK: photo missing; excluded as owner-unavailable, source stock unchanged: marvel-shalwar-kameez-mskm2526100\n[Zellbury] [22:06:10] GET_JSON: https://zellbury.com/products/wash-wear-kurta-mkd25010.js\n[Zellbury] [22:06:10] CACHE HIT: https://zellbury.com/products/wash-wear-kurta-mkd25010.js\n[Zellbury] LIVE VARIANT PRICES: Wash & Wear Kurta - 5010 \u2014 4 checked; 0 refreshed\n[Zellbury] OWNER SALE BLOCK: photo missing; excluded as owner-unavailable, source stock unchanged: wash-wear-kurta-mkd25010\n[Zellbury] [22:06:10] GET_JSON: https://zellbury.com/products/shirt-wws251586.js\n[Zellbury] [22:06:10] CACHE HIT: https://zellbury.com/products/shirt-wws251586.js\n[Zellbury] LIVE VARIANT PRICES: Shirt - 1586 \u2014 5 checked; 0 refreshed\n[Zellbury] OWNER SALE BLOCK: photo missing; excluded as owner-unavailable, source stock unchanged: shirt-wws251586\n[Zellbury] [22:06:10] GET_JSON: https://zellbury.com/products/kurta-trouser-wps2522530.js\n[Zellbury] [22:06:10] CACHE HIT: https://zellbury.com/products/kurta-trouser-wps2522530.js\n[Zellbury] LIVE VARIANT PRICES: Embroidered Kurta Trouser - 2530 \u2014 5 checked; 0 refreshed\n[Zellbury] [22:06:10] GET_JSON: https://zellbury.com/products/kurta-dupatta-trouser-wpc2433418.js\n[Zellbury] [22:06:10] CACHE HIT: https://zellbury.com/products/kurta-dupatta-trouser-wpc2433418.js\n[Zellbury] LIVE VARIANT PRICES: Embroidered Kurta Dupatta Trouser - 3418 \u2014 5 checked; 0 refreshed\n[Zellbury] [22:06:10] GET_JSON: https://zellbury.com/products/express-shalwar-kameez-mskee26017.js\n[Zellbury] [22:06:10] CACHE HIT: https://zellbury.com/products/express-shalwar-kameez-mskee26017.js\n[Zellbury] LIVE VARIANT PRICES: Express Shalwar Kameez - 6017 \u2014 4 checked; 0 refreshed\n[Zellbury] [22:06:10] GET_JSON: https://zellbury.com/products/jade-shalwar-kameez-mskj240032.js\n[Zellbury] [22:06:10] CACHE HIT: https://zellbury.com/products/jade-shalwar-kameez-mskj240032.js\n[Zellbury] LIVE VARIANT PRICES: Jade Shalwar Kameez - 0032 \u2014 4 checked; 0 refreshed\n[Zellbury] OWNER SALE BLOCK: photo missing; excluded as owner-unavailable, source stock unchanged: jade-shalwar-kameez-mskj240032\n[Zellbury] [22:06:10] GET_JSON: https://zellbury.com/products/marvel-shalwar-kameez-mskme26006.js\n[Zellbury] [22:06:10] CACHE HIT: https://zellbury.com/products/marvel-shalwar-kameez-mskme26006.js\n[Zellbury] LIVE VARIANT PRICES: Marvel Shalwar Kameez - 6006 \u2014 4 checked; 0 refreshed\n[Zellbury] [22:06:10] GET_JSON: https://zellbury.com/products/kurta-trouser-wpl2620765.js\n[Zellbury] [22:06:10] CACHE HIT: https://zellbury.com/products/kurta-trouser-wpl2620765.js\n[Zellbury] LIVE VARIANT PRICES: Embroidered Kurta Trouser - 0765 \u2014 3 checked; 0 refreshed\n[Zellbury] [22:06:10] GET_JSON: https://zellbury.com/products/kurta-trouser-wpw2522542.js\n[Zellbury] [22:06:10] CACHE HIT: https://zellbury.com/products/kurta-trouser-wpw2522542.js\n[Zellbury] LIVE VARIANT PRICES: Embroidered Kurta Trouser - 2542 \u2014 5 checked; 0 refreshed\n[Zellbury] OWNER SALE BLOCK: photo missing; excluded as owner-unavailable, source stock unchanged: kurta-trouser-wpw2522542\n[Zellbury] [22:06:10] GET_JSON: https://zellbury.com/products/kurta-wps2612589.js\n[Zellbury] [22:06:10] HTTP START attempt=1 https://zellbury.com/products/kurta-wps2612589.js\n[Zellbury] [22:06:10] HTTP END status=404 elapsed=0.1s bytes=0 https://zellbury.com/products/kurta-wps2612589.js\n[Zellbury] SAVED RESPONSE: https://zellbury.com/products/kurta-wps2612589\n__CHOTU_PROGRESS__|62|Active: Zellbury\n[Zellbury] [22:06:10] EXCEPTION: RuntimeError('SOURCE PAUSED: live price/stock verification incomplete for kurta-wps2612589; saved work retained; cached prices not exported. Website endpoint unavailable (404): https://zellbury.com/products/kurta-wps2612589.js')\n[Zellbury] [22:06:10] Traceback (most recent call last):\n  File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/.cloud-data/runtime/main.py\", line 1067, in verified_sellable_variants\n    variants = refresh_variant_prices(base, product, log)\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/.cloud-data/runtime/main.py\", line 392, in refresh_variant_prices\n    live = get_json(base.rstrip('/') + '/products/' + product['handle'] + '.js')\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/.cloud-data/runtime/fast_fetch_support.py\", line 168, in get_json\n    try:return old_get_json(*args,**kwargs)\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/.cloud-data/runtime/main.py\", line 150, in get_json\n    raise RuntimeError(f'Website endpoint unavailable ({r.status_code}): {url}')\nRuntimeError: Website endpoint unavailable (404): https://zellbury.com/products/kurta-wps2612589.js\n\nThe above exception was the direct cause of the following exception:\n\nTraceback (most recent call last):\n  File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/.cloud-data/runtime/main.py\", line 2064, in _run_checked\n    run_site(site['url'], name, template, log_line)\n  File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/.cloud-data/runtime/farda_source_support.py\", line 27, in run_site\n    if host not in ('fardafoods.com','shop.fardafoods.com'):return original(base,name,template,log)\n                                                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/.cloud-data/runtime/main.py\", line 1557, in run_site\n    _chotuapp_run_site_original(base, name, template, intercept)\n  File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/.cloud-data/runtime/khaadi_source_support.py\", line 203, in run\n    if (urlsplit(base).hostname or '').lower().removeprefix('www.') not in ('khaadi.com','pk.khaadi.com'):return original(base,name,template,log)\n                                                                                                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/.cloud-data/runtime/sapphire_source_support.py\", line 255, in run\n    if (urlsplit(base).hostname or '').lower().removeprefix('www.') not in ('sapphireonline.pk','pk.sapphireonline.pk'):return original(base,name,template,log)\n                                                                                                                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/.cloud-data/runtime/alfateh_source_support.py\", line 128, in run\n    if (urlsplit(base).hostname or '').removeprefix('www.')!='alfatehgarments.com':return original(base,name,template,log)\n                                                                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/.cloud-data/runtime/public_catalog_support.py\", line 56, in run\n    if (urlsplit(url).hostname or '').removeprefix('www.')!=urlsplit(base).hostname.removeprefix('www.'):return original(url,store,template,log)\n                                                                                                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/.cloud-data/runtime/public_catalog_support.py\", line 56, in run\n    if (urlsplit(url).hostname or '').removeprefix('www.')!=urlsplit(base).hostname.removeprefix('www.'):return original(url,store,template,log)\n                                                                                                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/.cloud-data/runtime/breakout_source_support.py\", line 7, in run\n    if (urlsplit(base).hostname or '').removeprefix('www.')!='breakout.com.pk':return original(base,name,template,log)\n                                                                                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/.cloud-data/runtime/website_order_support.py\", line 221, in run\n    try:return original(base,name,template,log)\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/.cloud-data/runtime/collection_scope_support.py\", line 25, in run\n    if not scope:return original(base,name,template,log)\n                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/.cloud-data/runtime/axis_source_support.py\", line 223, in run\n    if base.rstrip('/')!=BASE:return original(base,name,template,log)\n                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/.cloud-data/runtime/chotu_groceries_source_support.py\", line 362, in run\n    if (urlsplit(base).hostname or '').removeprefix('www.')!='naheed.pk':return original(base,name,template,log)\n                                                                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/.cloud-data/runtime/magento_source_support.py\", line 191, in run\n    if base.rstrip('/')!=BASE:return original(base,name,template,log)\n                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/.cloud-data/runtime/meat_source_support.py\", line 146, in run\n    if (urlsplit(base).hostname or '').removeprefix('www.')!='barkatmeathouse.com':return original(base,name,template,log)\n                                                                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/.cloud-data/runtime/woocommerce_source_support.py\", line 401, in run\n    if (urlsplit(base).hostname or '').removeprefix('www.') not in HOSTS:return original(base,name,template,log)\n                                                                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/.cloud-data/runtime/laam_source_support.py\", line 386, in run\n    if (urlsplit(base).hostname or '').lower().removeprefix('www.')!='laam.com':return original(base,name,template,log)\n                                                                                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/.cloud-data/runtime/czone_source_support.py\", line 478, in run\n    if host!='czone.com.pk':return original(base,name,template,log)\n                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/.cloud-data/runtime/main.py\", line 1147, in run_site\n    verified = verified_sellable_variants(base, p, log)\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/.cloud-data/runtime/main.py\", line 1071, in verified_sellable_variants\n    raise RuntimeError('SOURCE PAUSED: live price/stock verification incomplete for ' + str(product.get('handle') or '') + '; saved work retained; cached prices not exported. ' + str(exc)) from exc\nRuntimeError: SOURCE PAUSED: live price/stock verification incomplete for kurta-wps2612589; saved work retained; cached prices not exported. Website endpoint unavailable (404): https://zellbury.com/products/kurta-wps2612589.js\n\n[Zellbury] WEBSITE COOLDOWN: Zellbury: SOURCE PAUSED: live price/stock verification incomplete for kurta-wps2612589; saved work retained; cached prices not exported. Website endpoint unavailable (404): https://zellbury.com/products/kurta-wps2612589.js\n[Zellbury] [22:06:10] STAGE: Idle\nFalse\nWEBSITE COOLDOWN: Zellbury \u2014 saved requests retained; other stores continue."
+    }
+  ]
+}
