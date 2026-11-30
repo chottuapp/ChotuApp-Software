@@ -1,29 +1,42 @@
 {
   "schema_version": 1,
-  "generated_utc": "2026-11-30T09:02:14.713201+00:00",
-  "run_id": "46386583535",
+  "generated_utc": "2026-11-30T13:22:15.991774+00:00",
+  "run_id": "46378160144",
   "attempt": "1",
-  "source_commit": "ad2546ca425aed247d663e98785117731ca3f418",
+  "source_commit": "19e02a2aa0e95addb304c0e474410360209540a6",
   "status": "incomplete",
   "checkpoint_saved": true,
   "python": "3.12.16",
-  "elapsed_seconds": 50.1,
+  "elapsed_seconds": 18002.5,
   "stores": [
     {
-      "name": "Xcessories Hub",
-      "status": "failed",
+      "name": "Lulusar",
+      "status": "done",
+      "review_required": true,
+      "issue_codes": [],
+      "software_revision": "6ad29d707cf6535f",
+      "products": 2027,
+      "variants": 8672,
+      "http_statuses": {},
+      "network_seconds": 0,
+      "max_response_seconds": 0,
+      "cache_events": 0
+    },
+    {
+      "name": "OrderNation",
+      "status": "pending",
       "review_required": false,
       "issue_codes": [
-        "HTTP_403",
+        "WEBSITE_CATEGORY_UNVERIFIED",
         "WEBSITE_ORDER_UNVERIFIED"
       ],
       "software_revision": "6ad29d707cf6535f",
       "http_statuses": {
-        "403": 1
+        "200": 3954
       },
-      "network_seconds": 0.1,
-      "max_response_seconds": 0.1,
-      "cache_events": 203
+      "network_seconds": 9211.0,
+      "max_response_seconds": 3.6,
+      "cache_events": 52821
     }
   ]
 }
