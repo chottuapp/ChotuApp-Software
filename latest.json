@@ -1,47 +1,44 @@
 {
   "schema_version": 1,
-  "generated_utc": "2026-12-01T19:25:24.858071+00:00",
-  "run_id": "46712642774",
+  "generated_utc": "2026-12-01T19:32:35.526267+00:00",
+  "run_id": "46687607297",
   "attempt": "1",
   "source_commit": "56004eca43146cc502bbec14be3b1e7950715370",
-  "status": "complete",
+  "status": "incomplete",
   "checkpoint_saved": true,
   "python": "3.12.16",
-  "elapsed_seconds": 4033.3,
+  "elapsed_seconds": 12070.5,
   "stores": [
     {
-      "name": "Jenpharm",
+      "name": "Rivaj UK",
       "status": "done",
       "review_required": true,
       "issue_codes": [],
       "software_revision": "6ad29d707cf6535f",
-      "products": 46,
-      "variants": 46,
+      "products": 275,
+      "variants": 867,
       "http_statuses": {},
       "network_seconds": 0,
       "max_response_seconds": 0,
       "cache_events": 0
     },
     {
-      "name": "Baby Planet",
-      "status": "done",
-      "review_required": true,
+      "name": "Junaid Jamshed",
+      "status": "source_paused",
+      "review_required": false,
       "issue_codes": [
-        "HTTP_404",
         "HTTP_429",
-        "RATE_LIMIT"
+        "RATE_LIMIT",
+        "WEBSITE_ORDER_UNVERIFIED"
       ],
       "software_revision": "6ad29d707cf6535f",
-      "products": 4552,
-      "variants": 10445,
       "http_statuses": {
-        "404": 60,
-        "200": 565,
-        "429": 1
+        "200": 4883,
+        "429": 6
       },
-      "network_seconds": 1405.8,
-      "max_response_seconds": 2.5,
-      "cache_events": 28145
+      "network_seconds": 10923.2,
+      "max_response_seconds": 19.1,
+      "cache_events": 66132
     }
   ]
 }
