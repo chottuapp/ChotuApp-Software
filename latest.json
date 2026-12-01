@@ -1,41 +1,46 @@
 {
   "schema_version": 1,
-  "generated_utc": "2026-12-01T17:25:33.982436+00:00",
-  "run_id": "46676306952",
+  "generated_utc": "2026-12-01T17:59:11.611239+00:00",
+  "run_id": "46669995874",
   "attempt": "1",
   "source_commit": "56004eca43146cc502bbec14be3b1e7950715370",
   "status": "incomplete",
   "checkpoint_saved": true,
   "python": "3.12.16",
-  "elapsed_seconds": 7828.6,
+  "elapsed_seconds": 11842.1,
   "stores": [
     {
-      "name": "Saya",
-      "status": "pending",
-      "review_required": false,
-      "issue_codes": [
-        "WEBSITE_ORDER_UNVERIFIED"
-      ],
-      "software_revision": "6ad29d707cf6535f",
-      "http_statuses": {
-        "200": 2598
-      },
-      "network_seconds": 6393.0,
-      "max_response_seconds": 4.7,
-      "cache_events": 7195
-    },
-    {
-      "name": "Hush Puppies",
+      "name": "Bela",
       "status": "done",
       "review_required": true,
       "issue_codes": [],
       "software_revision": "6ad29d707cf6535f",
-      "products": 243,
-      "variants": 3317,
+      "products": 107,
+      "variants": 127,
       "http_statuses": {},
       "network_seconds": 0,
       "max_response_seconds": 0,
       "cache_events": 0
+    },
+    {
+      "name": "Taminzo",
+      "status": "source_paused",
+      "review_required": false,
+      "issue_codes": [
+        "HTTP_404",
+        "HTTP_429",
+        "RATE_LIMIT",
+        "WEBSITE_ORDER_UNVERIFIED"
+      ],
+      "software_revision": "6ad29d707cf6535f",
+      "http_statuses": {
+        "404": 628,
+        "200": 2802,
+        "429": 3
+      },
+      "network_seconds": 7870.2,
+      "max_response_seconds": 5.1,
+      "cache_events": 33567
     }
   ]
 }
