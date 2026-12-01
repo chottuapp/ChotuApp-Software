@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "generated_utc": "2026-12-01T14:45:38.367582+00:00",
+  "run_id": "46619395151",
+  "attempt": "1",
+  "source_commit": "c058933132f17342283ab20e66c331b02ea74ec5",
+  "status": "incomplete",
+  "checkpoint_saved": true,
+  "python": "3.12.16",
+  "elapsed_seconds": 18000.7,
+  "stores": [
+    {
+      "name": "Miss Rose",
+      "status": "done",
+      "review_required": true,
+      "issue_codes": [
+        "HTTP_429",
+        "RATE_LIMIT"
+      ],
+      "software_revision": "6ad29d707cf6535f",
+      "products": 174,
+      "variants": 1753,
+      "http_statuses": {
+        "200": 695
+      },
+      "network_seconds": 1511.0,
+      "max_response_seconds": 2.6,
+      "cache_events": 837
+    },
+    {
+      "name": "Rawayat",
+      "status": "pending",
+      "review_required": false,
+      "issue_codes": [],
+      "software_revision": "6ad29d707cf6535f",
+      "http_statuses": {
+        "200": 3616
+      },
+      "network_seconds": 8536.5,
+      "max_response_seconds": 3.4,
+      "cache_events": 788
+    }
+  ]
+}
