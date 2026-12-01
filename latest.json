@@ -1,44 +1,42 @@
 {
   "schema_version": 1,
-  "generated_utc": "2026-12-01T22:55:40.487980+00:00",
-  "run_id": "46727593109",
+  "generated_utc": "2026-12-01T23:16:50.922164+00:00",
+  "run_id": "46712241157",
   "attempt": "1",
   "source_commit": "56004eca43146cc502bbec14be3b1e7950715370",
   "status": "incomplete",
   "checkpoint_saved": true,
   "python": "3.12.16",
-  "elapsed_seconds": 11951.5,
+  "elapsed_seconds": 18001.5,
   "stores": [
     {
-      "name": "Rivaj UK",
+      "name": "Tawakkal Fabrics",
       "status": "done",
       "review_required": true,
       "issue_codes": [],
       "software_revision": "6ad29d707cf6535f",
-      "products": 275,
-      "variants": 867,
+      "products": 1659,
+      "variants": 4041,
       "http_statuses": {},
       "network_seconds": 0,
       "max_response_seconds": 0,
       "cache_events": 0
     },
     {
-      "name": "Junaid Jamshed",
-      "status": "source_paused",
+      "name": "Stylo",
+      "status": "pending",
       "review_required": false,
       "issue_codes": [
-        "HTTP_429",
-        "RATE_LIMIT",
+        "WEBSITE_CATEGORY_UNVERIFIED",
         "WEBSITE_ORDER_UNVERIFIED"
       ],
       "software_revision": "6ad29d707cf6535f",
       "http_statuses": {
-        "200": 4043,
-        "429": 3
+        "200": 9103
       },
-      "network_seconds": 8946.1,
-      "max_response_seconds": 3.2,
-      "cache_events": 96531
+      "network_seconds": 27536.9,
+      "max_response_seconds": 57.0,
+      "cache_events": 13111
     }
   ]
 }
