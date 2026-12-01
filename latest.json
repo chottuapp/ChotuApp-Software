@@ -1,43 +1,49 @@
 {
   "schema_version": 1,
-  "generated_utc": "2026-12-01T14:46:07.965100+00:00",
-  "run_id": "46619452012",
+  "generated_utc": "2026-12-01T14:58:17.717629+00:00",
+  "run_id": "46619583209",
   "attempt": "1",
   "source_commit": "c058933132f17342283ab20e66c331b02ea74ec5",
   "status": "incomplete",
   "checkpoint_saved": true,
   "python": "3.12.16",
-  "elapsed_seconds": 18000.8,
+  "elapsed_seconds": 9837.1,
   "stores": [
     {
-      "name": "Bonanza Satrangi",
-      "status": "pending",
-      "review_required": false,
+      "name": "Jenpharm",
+      "status": "done",
+      "review_required": true,
       "issue_codes": [
-        "WEBSITE_ORDER_UNVERIFIED"
+        "HTTP_429",
+        "RATE_LIMIT"
       ],
       "software_revision": "6ad29d707cf6535f",
+      "products": 46,
+      "variants": 46,
       "http_statuses": {
-        "200": 5722
+        "200": 88
       },
-      "network_seconds": 14147.7,
-      "max_response_seconds": 6.9,
-      "cache_events": 0
+      "network_seconds": 127.1,
+      "max_response_seconds": 2.5,
+      "cache_events": 139
     },
     {
-      "name": "Zellbury",
-      "status": "pending",
+      "name": "Baby Planet",
+      "status": "source_paused",
       "review_required": false,
       "issue_codes": [
-        "WEBSITE_ORDER_UNVERIFIED"
+        "HTTP_429",
+        "RATE_LIMIT",
+        "WEBSITE_CATEGORY_UNVERIFIED"
       ],
       "software_revision": "6ad29d707cf6535f",
       "http_statuses": {
-        "200": 7674
+        "200": 2336,
+        "429": 4
       },
-      "network_seconds": 21843.2,
-      "max_response_seconds": 25.5,
-      "cache_events": 0
+      "network_seconds": 5201.8,
+      "max_response_seconds": 2.8,
+      "cache_events": 8290
     }
   ]
 }
