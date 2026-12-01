@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "generated_utc": "2026-12-01T09:58:11.347404+00:00",
+  "run_id": "46619480179",
+  "attempt": "1",
+  "source_commit": "c058933132f17342283ab20e66c331b02ea74ec5",
+  "status": "complete",
+  "checkpoint_saved": true,
+  "python": "3.12.16",
+  "elapsed_seconds": 796.1,
+  "stores": [
+    {
+      "name": "Design by DAS",
+      "status": "done",
+      "review_required": true,
+      "issue_codes": [
+        "WEBSITE_ORDER_UNVERIFIED"
+      ],
+      "software_revision": "6ad29d707cf6535f",
+      "products": 85,
+      "variants": 90,
+      "http_statuses": {
+        "200": 118
+      },
+      "network_seconds": 103.8,
+      "max_response_seconds": 2.5,
+      "cache_events": 0
+    },
+    {
+      "name": "Golden Rose",
+      "status": "done",
+      "review_required": true,
+      "issue_codes": [
+        "HTTP_429",
+        "RATE_LIMIT"
+      ],
+      "software_revision": "6ad29d707cf6535f",
+      "products": 137,
+      "variants": 1133,
+      "http_statuses": {
+        "200": 199,
+        "429": 1
+      },
+      "network_seconds": 386.6,
+      "max_response_seconds": 2.5,
+      "cache_events": 358
+    }
+  ]
+}
