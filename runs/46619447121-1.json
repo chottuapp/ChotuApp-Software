@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "generated_utc": "2026-12-01T10:32:02.884854+00:00",
+  "run_id": "46619447121",
+  "attempt": "1",
+  "source_commit": "c058933132f17342283ab20e66c331b02ea74ec5",
+  "status": "complete",
+  "checkpoint_saved": true,
+  "python": "3.12.16",
+  "elapsed_seconds": 2822.3,
+  "stores": [
+    {
+      "name": "Skin Factor",
+      "status": "done",
+      "review_required": true,
+      "issue_codes": [
+        "HTTP_429",
+        "RATE_LIMIT"
+      ],
+      "software_revision": "6ad29d707cf6535f",
+      "products": 25,
+      "variants": 25,
+      "http_statuses": {
+        "200": 79,
+        "429": 1
+      },
+      "network_seconds": 87.4,
+      "max_response_seconds": 2.4,
+      "cache_events": 90
+    },
+    {
+      "name": "Outfitters",
+      "status": "done",
+      "review_required": true,
+      "issue_codes": [
+        "WEBSITE_ORDER_UNVERIFIED"
+      ],
+      "software_revision": "6ad29d707cf6535f",
+      "products": 768,
+      "variants": 4126,
+      "http_statuses": {
+        "200": 787
+      },
+      "network_seconds": 2230.3,
+      "max_response_seconds": 19.3,
+      "cache_events": 1536
+    }
+  ]
+}
