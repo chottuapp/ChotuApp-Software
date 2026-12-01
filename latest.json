@@ -1,36 +1,39 @@
 {
   "schema_version": 1,
-  "generated_utc": "2026-12-01T13:56:05.538664+00:00",
-  "run_id": "46619606012",
+  "generated_utc": "2026-12-01T14:17:55.813513+00:00",
+  "run_id": "46620602314",
   "attempt": "1",
-  "source_commit": "c058933132f17342283ab20e66c331b02ea74ec5",
+  "source_commit": "56004eca43146cc502bbec14be3b1e7950715370",
   "status": "complete",
   "checkpoint_saved": true,
   "python": "3.12.16",
-  "elapsed_seconds": 4331.2,
+  "elapsed_seconds": 4969.1,
   "stores": [
     {
-      "name": "Pets Park",
+      "name": "Royal Tag",
       "status": "done",
       "review_required": true,
       "issue_codes": [
+        "HTTP_404",
         "HTTP_429",
         "RATE_LIMIT",
-        "WEBSITE_CATEGORY_UNVERIFIED"
+        "WEBSITE_CATEGORY_UNVERIFIED",
+        "WEBSITE_ORDER_UNVERIFIED"
       ],
       "software_revision": "6ad29d707cf6535f",
-      "products": 593,
-      "variants": 2371,
+      "products": 904,
+      "variants": 3424,
       "http_statuses": {
-        "200": 1153,
-        "429": 2
+        "200": 1070,
+        "429": 2,
+        "404": 4
       },
-      "network_seconds": 2568.7,
-      "max_response_seconds": 2.7,
-      "cache_events": 4275
+      "network_seconds": 2318.4,
+      "max_response_seconds": 2.6,
+      "cache_events": 4293
     },
     {
-      "name": "Tomatotes",
+      "name": "Ahmed Watchs",
       "status": "done",
       "review_required": true,
       "issue_codes": [
@@ -38,14 +41,15 @@
         "RATE_LIMIT"
       ],
       "software_revision": "6ad29d707cf6535f",
-      "products": 170,
-      "variants": 279,
+      "products": 31,
+      "variants": 94,
       "http_statuses": {
-        "200": 207
+        "200": 46,
+        "429": 1
       },
-      "network_seconds": 416.1,
+      "network_seconds": 39.4,
       "max_response_seconds": 2.5,
-      "cache_events": 422
+      "cache_events": 117
     }
   ]
 }
