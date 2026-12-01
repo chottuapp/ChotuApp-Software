@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "generated_utc": "2026-12-01T10:21:02.779548+00:00",
+  "run_id": "46619414550",
+  "attempt": "1",
+  "source_commit": "c058933132f17342283ab20e66c331b02ea74ec5",
+  "status": "complete",
+  "checkpoint_saved": true,
+  "python": "3.12.16",
+  "elapsed_seconds": 2178.8,
+  "stores": [
+    {
+      "name": "Shop Modest",
+      "status": "done",
+      "review_required": true,
+      "issue_codes": [
+        "HTTP_429",
+        "RATE_LIMIT"
+      ],
+      "software_revision": "6ad29d707cf6535f",
+      "products": 127,
+      "variants": 877,
+      "http_statuses": {
+        "200": 194
+      },
+      "network_seconds": 418.0,
+      "max_response_seconds": 8.9,
+      "cache_events": 497
+    },
+    {
+      "name": "The Hanger Pakistan",
+      "status": "done",
+      "review_required": true,
+      "issue_codes": [
+        "HTTP_429",
+        "RATE_LIMIT"
+      ],
+      "software_revision": "6ad29d707cf6535f",
+      "products": 359,
+      "variants": 1589,
+      "http_statuses": {
+        "200": 541,
+        "429": 1
+      },
+      "network_seconds": 1156.0,
+      "max_response_seconds": 2.6,
+      "cache_events": 1776
+    }
+  ]
+}
