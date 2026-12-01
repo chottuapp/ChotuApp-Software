@@ -1,52 +1,43 @@
 {
   "schema_version": 1,
-  "generated_utc": "2026-12-01T14:39:46.536150+00:00",
-  "run_id": "46619566379",
+  "generated_utc": "2026-12-01T14:45:38.305646+00:00",
+  "run_id": "46619431856",
   "attempt": "1",
   "source_commit": "c058933132f17342283ab20e66c331b02ea74ec5",
   "status": "incomplete",
   "checkpoint_saved": true,
   "python": "3.12.16",
-  "elapsed_seconds": 9935.6,
+  "elapsed_seconds": 18000.4,
   "stores": [
     {
-      "name": "Bela",
-      "status": "done",
-      "review_required": true,
-      "issue_codes": [
-        "HTTP_429",
-        "RATE_LIMIT"
-      ],
-      "software_revision": "6ad29d707cf6535f",
-      "products": 107,
-      "variants": 127,
-      "http_statuses": {
-        "200": 116
-      },
-      "network_seconds": 209.2,
-      "max_response_seconds": 2.5,
-      "cache_events": 309
-    },
-    {
-      "name": "Taminzo",
-      "status": "source_paused",
+      "name": "Gul Ahmed",
+      "status": "pending",
       "review_required": false,
       "issue_codes": [
-        "HTTP_404",
-        "HTTP_429",
-        "RATE_LIMIT",
-        "WEBSITE_CATEGORY_UNVERIFIED",
         "WEBSITE_ORDER_UNVERIFIED"
       ],
       "software_revision": "6ad29d707cf6535f",
       "http_statuses": {
-        "200": 2438,
-        "429": 5,
-        "404": 205
+        "200": 3668
       },
-      "network_seconds": 5877.9,
-      "max_response_seconds": 5.5,
-      "cache_events": 7799
+      "network_seconds": 8493.9,
+      "max_response_seconds": 2.9,
+      "cache_events": 0
+    },
+    {
+      "name": "Sapphire",
+      "status": "failed",
+      "review_required": false,
+      "issue_codes": [
+        "ADAPTER_ERROR"
+      ],
+      "software_revision": "6ad29d707cf6535f",
+      "http_statuses": {
+        "200": 3066
+      },
+      "network_seconds": 4285.6,
+      "max_response_seconds": 8.0,
+      "cache_events": 0
     }
   ]
 }
