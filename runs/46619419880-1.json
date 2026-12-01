@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "generated_utc": "2026-12-01T10:18:35.774583+00:00",
+  "run_id": "46619419880",
+  "attempt": "1",
+  "source_commit": "c058933132f17342283ab20e66c331b02ea74ec5",
+  "status": "complete",
+  "checkpoint_saved": true,
+  "python": "3.12.16",
+  "elapsed_seconds": 2038.5,
+  "stores": [
+    {
+      "name": "Islamabad Tea",
+      "status": "done",
+      "review_required": true,
+      "issue_codes": [
+        "HTTP_429",
+        "RATE_LIMIT",
+        "WEBSITE_ORDER_UNVERIFIED"
+      ],
+      "software_revision": "6ad29d707cf6535f",
+      "products": 28,
+      "variants": 28,
+      "http_statuses": {
+        "200": 37,
+        "429": 1
+      },
+      "network_seconds": 19.7,
+      "max_response_seconds": 2.5,
+      "cache_events": 122
+    },
+    {
+      "name": "Seran",
+      "status": "done",
+      "review_required": true,
+      "issue_codes": [
+        "HTTP_403",
+        "HTTP_429",
+        "RATE_LIMIT",
+        "WEBSITE_ORDER_UNVERIFIED"
+      ],
+      "software_revision": "6ad29d707cf6535f",
+      "products": 264,
+      "variants": 740,
+      "http_statuses": {
+        "200": 271,
+        "403": 2,
+        "429": 1
+      },
+      "network_seconds": 641.0,
+      "max_response_seconds": 2.8,
+      "cache_events": 564
+    }
+  ]
+}
