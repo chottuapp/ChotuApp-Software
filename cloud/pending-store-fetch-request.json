@@ -1,7 +1,7 @@
 {
   "request_id": "new20261125",
   "shop_codes_pending_owner": true,
-  "request": "Fetch the approved public storefronts as an additive batch with shop codes pending.",
+  "request": "Owner 1 December 2026: add Royal Tag and Ahmed Watchs as fresh fetches with shop codes pending.",
   "stores": [
     {
       "name": "Jenpharm",
@@ -66,29 +66,18 @@
       "name": "Musk Al Mahal Pakistan",
       "url": "https://muskalmahalpakistan.com/",
       "shop_code": "SE10093"
+    },
+    {
+      "name": "Royal Tag",
+      "url": "https://royaltag.com.pk/"
+    },
+    {
+      "name": "Ahmed Watchs",
+      "url": "https://ahmedwatchs.com/"
     }
   ],
-  "saved_recovery": {
-    "store": "OrderNation",
-    "run_id": "45700391959"
-  },
-  "fresh_recoveries": [
-    {
-      "store": "Gul Ahmed",
-      "run_id": "45408947728"
-    },
-    {
-      "store": "Saya",
-      "run_id": "45409021897"
-    },
-    {
-      "store": "Rawayat",
-      "run_id": "45408906334",
-      "allow_fresh_if_missing": true
-    },
-    {
-      "store": "Computer Zone",
-      "run_id": "45408941548"
-    }
+  "dispatch_stores": [
+    "Royal Tag",
+    "Ahmed Watchs"
   ]
 }

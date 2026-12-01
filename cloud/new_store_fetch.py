@@ -149,6 +149,10 @@ def main():
  parser=argparse.ArgumentParser()
  parser.add_argument("--request",type=Path,default=ROOT/"cloud/new-store-fetch-request.json")
  request=json.loads(parser.parse_args().request.read_text());stores=validate(request)
+ if 'dispatch_stores' in request:
+  names=request['dispatch_stores']
+  if not isinstance(names,list) or not names or len(set(names))!=len(names) or not set(names)<={site['name'] for site in stores}:raise ValueError('Dispatch requires unique registered additive stores')
+  stores=[site for site in stores if site['name'] in names]
  report=dict(run_id=os.environ['GITHUB_RUN_ID'],request_id=request['request_id'],checked_utc=datetime.now(timezone.utc).isoformat(),shop_codes='Pending owner; blank in exports' if request.get('shop_codes_pending_owner',True) else 'Owner confirmed; applied by Rule804 delivery',stores=[],groups=[],status='checking')
  def save():
   report['checked_utc']=datetime.now(timezone.utc).isoformat();publish(report,branch='requested-store-reports')
