@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
-  "generated_utc": "2026-12-01T09:49:58.016237+00:00",
-  "run_id": "46619428246",
+  "generated_utc": "2026-12-01T09:55:45.445633+00:00",
+  "run_id": "46619456618",
   "attempt": "1",
   "source_commit": "c058933132f17342283ab20e66c331b02ea74ec5",
-  "status": "incomplete",
+  "status": "complete",
   "checkpoint_saved": true,
   "python": "3.12.16",
-  "elapsed_seconds": 284.9,
+  "elapsed_seconds": 660.9,
   "stores": [
     {
-      "name": "Nisa Naturals",
+      "name": "Zero Lifestyle",
       "status": "done",
       "review_required": true,
       "issue_codes": [
@@ -18,30 +18,34 @@
         "RATE_LIMIT"
       ],
       "software_revision": "6ad29d707cf6535f",
-      "products": 55,
-      "variants": 55,
+      "products": 59,
+      "variants": 250,
       "http_statuses": {
-        "200": 81
+        "200": 132,
+        "429": 1
       },
-      "network_seconds": 116.8,
+      "network_seconds": 231.5,
       "max_response_seconds": 2.5,
-      "cache_events": 166
+      "cache_events": 201
     },
     {
-      "name": "Computer Zone",
-      "status": "failed",
-      "review_required": false,
+      "name": "Bata",
+      "status": "done",
+      "review_required": true,
       "issue_codes": [
-        "HTTP_403",
+        "HTTP_429",
+        "RATE_LIMIT",
         "WEBSITE_ORDER_UNVERIFIED"
       ],
       "software_revision": "6ad29d707cf6535f",
+      "products": 125,
+      "variants": 688,
       "http_statuses": {
-        "403": 2
+        "200": 155
       },
-      "network_seconds": 0.3,
-      "max_response_seconds": 0.2,
-      "cache_events": 0
+      "network_seconds": 295.6,
+      "max_response_seconds": 2.6,
+      "cache_events": 328
     }
   ]
 }
