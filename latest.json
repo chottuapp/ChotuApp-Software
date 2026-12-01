@@ -1,44 +1,43 @@
 {
   "schema_version": 1,
-  "generated_utc": "2026-12-01T16:08:15.140428+00:00",
-  "run_id": "46648246252",
+  "generated_utc": "2026-12-01T16:15:03.544546+00:00",
+  "run_id": "46619542429",
   "attempt": "1",
-  "source_commit": "56004eca43146cc502bbec14be3b1e7950715370",
+  "source_commit": "c058933132f17342283ab20e66c331b02ea74ec5",
   "status": "incomplete",
   "checkpoint_saved": true,
   "python": "3.12.16",
-  "elapsed_seconds": 10469.1,
+  "elapsed_seconds": 18000.4,
   "stores": [
     {
-      "name": "Rivaj UK",
-      "status": "done",
-      "review_required": true,
-      "issue_codes": [],
-      "software_revision": "6ad29d707cf6535f",
-      "products": 275,
-      "variants": 867,
-      "http_statuses": {},
-      "network_seconds": 0,
-      "max_response_seconds": 0,
-      "cache_events": 0
-    },
-    {
-      "name": "Junaid Jamshed",
-      "status": "source_paused",
+      "name": "Toyzone",
+      "status": "pending",
       "review_required": false,
       "issue_codes": [
-        "HTTP_429",
-        "RATE_LIMIT",
         "WEBSITE_ORDER_UNVERIFIED"
       ],
       "software_revision": "6ad29d707cf6535f",
       "http_statuses": {
-        "200": 3225,
-        "429": 5
+        "200": 3742
       },
-      "network_seconds": 6978.2,
-      "max_response_seconds": 11.9,
-      "cache_events": 36116
+      "network_seconds": 8740.7,
+      "max_response_seconds": 2.9,
+      "cache_events": 93
+    },
+    {
+      "name": "VNS Collection",
+      "status": "done",
+      "review_required": true,
+      "issue_codes": [],
+      "software_revision": "6ad29d707cf6535f",
+      "products": 669,
+      "variants": 1941,
+      "http_statuses": {
+        "200": 688
+      },
+      "network_seconds": 1639.6,
+      "max_response_seconds": 2.7,
+      "cache_events": 1339
     }
   ]
 }
