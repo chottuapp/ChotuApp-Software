@@ -1,49 +1,51 @@
 {
   "schema_version": 1,
-  "generated_utc": "2026-12-01T14:58:17.717629+00:00",
-  "run_id": "46619583209",
+  "generated_utc": "2026-12-01T15:11:22.366321+00:00",
+  "run_id": "46619587556",
   "attempt": "1",
   "source_commit": "c058933132f17342283ab20e66c331b02ea74ec5",
   "status": "incomplete",
   "checkpoint_saved": true,
   "python": "3.12.16",
-  "elapsed_seconds": 9837.1,
+  "elapsed_seconds": 9929.9,
   "stores": [
     {
-      "name": "Jenpharm",
-      "status": "done",
-      "review_required": true,
-      "issue_codes": [
-        "HTTP_429",
-        "RATE_LIMIT"
-      ],
-      "software_revision": "6ad29d707cf6535f",
-      "products": 46,
-      "variants": 46,
-      "http_statuses": {
-        "200": 88
-      },
-      "network_seconds": 127.1,
-      "max_response_seconds": 2.5,
-      "cache_events": 139
-    },
-    {
-      "name": "Baby Planet",
+      "name": "Insignia",
       "status": "source_paused",
       "review_required": false,
       "issue_codes": [
         "HTTP_429",
         "RATE_LIMIT",
-        "WEBSITE_CATEGORY_UNVERIFIED"
+        "WEBSITE_CATEGORY_UNVERIFIED",
+        "WEBSITE_ORDER_UNVERIFIED"
       ],
       "software_revision": "6ad29d707cf6535f",
       "http_statuses": {
-        "200": 2336,
-        "429": 4
+        "200": 3165,
+        "429": 6
       },
-      "network_seconds": 5201.8,
+      "network_seconds": 7101.2,
       "max_response_seconds": 2.8,
-      "cache_events": 8290
+      "cache_events": 8044
+    },
+    {
+      "name": "Lulusar",
+      "status": "source_paused",
+      "review_required": false,
+      "issue_codes": [
+        "HTTP_429",
+        "RATE_LIMIT",
+        "WEBSITE_CATEGORY_UNVERIFIED",
+        "WEBSITE_ORDER_UNVERIFIED"
+      ],
+      "software_revision": "6ad29d707cf6535f",
+      "http_statuses": {
+        "200": 2305,
+        "429": 2
+      },
+      "network_seconds": 5009.9,
+      "max_response_seconds": 4.0,
+      "cache_events": 8137
     }
   ]
 }
