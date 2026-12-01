@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "generated_utc": "2026-12-01T12:13:15.002416+00:00",
+  "run_id": "46619469905",
+  "attempt": "1",
+  "source_commit": "c058933132f17342283ab20e66c331b02ea74ec5",
+  "status": "complete",
+  "checkpoint_saved": true,
+  "python": "3.12.16",
+  "elapsed_seconds": 8893.7,
+  "stores": [
+    {
+      "name": "Hello Maali",
+      "status": "done",
+      "review_required": true,
+      "issue_codes": [
+        "HTTP_429",
+        "RATE_LIMIT"
+      ],
+      "software_revision": "6ad29d707cf6535f",
+      "products": 152,
+      "variants": 498,
+      "http_statuses": {
+        "200": 193,
+        "429": 1
+      },
+      "network_seconds": 393.0,
+      "max_response_seconds": 6.1,
+      "cache_events": 412
+    },
+    {
+      "name": "Prime Ticks",
+      "status": "done",
+      "review_required": true,
+      "issue_codes": [
+        "HTTP_429",
+        "RATE_LIMIT"
+      ],
+      "software_revision": "6ad29d707cf6535f",
+      "products": 1752,
+      "variants": 1752,
+      "http_statuses": {
+        "200": 1783,
+        "429": 2
+      },
+      "network_seconds": 3987.9,
+      "max_response_seconds": 2.9,
+      "cache_events": 11827
+    }
+  ]
+}
