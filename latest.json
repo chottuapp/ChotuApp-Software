@@ -1,44 +1,50 @@
 {
   "schema_version": 1,
-  "generated_utc": "2026-12-01T15:25:30.373922+00:00",
-  "run_id": "46658398439",
+  "generated_utc": "2026-12-01T15:59:33.332383+00:00",
+  "run_id": "46676158769",
   "attempt": "1",
   "source_commit": "56004eca43146cc502bbec14be3b1e7950715370",
-  "status": "incomplete",
+  "status": "complete",
   "checkpoint_saved": true,
   "python": "3.12.16",
-  "elapsed_seconds": 4098.1,
+  "elapsed_seconds": 2759.5,
   "stores": [
     {
-      "name": "OrderNation",
-      "status": "source_paused",
-      "review_required": false,
+      "name": "Insignia",
+      "status": "done",
+      "review_required": true,
+      "issue_codes": [
+        "WEBSITE_ORDER_UNVERIFIED"
+      ],
+      "software_revision": "6ad29d707cf6535f",
+      "products": 902,
+      "variants": 4257,
+      "http_statuses": {
+        "200": 498
+      },
+      "network_seconds": 1244.7,
+      "max_response_seconds": 5.1,
+      "cache_events": 8413
+    },
+    {
+      "name": "Lulusar",
+      "status": "done",
+      "review_required": true,
       "issue_codes": [
         "HTTP_429",
         "RATE_LIMIT",
         "WEBSITE_ORDER_UNVERIFIED"
       ],
       "software_revision": "6ad29d707cf6535f",
+      "products": 2003,
+      "variants": 8568,
       "http_statuses": {
-        "200": 1236,
-        "429": 6
+        "200": 700,
+        "429": 1
       },
-      "network_seconds": 3555.1,
-      "max_response_seconds": 12.1,
-      "cache_events": 14022
-    },
-    {
-      "name": "Scents N Secrets",
-      "status": "done",
-      "review_required": true,
-      "issue_codes": [],
-      "software_revision": "6ad29d707cf6535f",
-      "products": 141,
-      "variants": 182,
-      "http_statuses": {},
-      "network_seconds": 0,
-      "max_response_seconds": 0,
-      "cache_events": 0
+      "network_seconds": 1607.2,
+      "max_response_seconds": 3.1,
+      "cache_events": 13692
     }
   ]
 }
