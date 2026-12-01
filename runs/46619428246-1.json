@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "generated_utc": "2026-12-01T09:49:58.016237+00:00",
+  "run_id": "46619428246",
+  "attempt": "1",
+  "source_commit": "c058933132f17342283ab20e66c331b02ea74ec5",
+  "status": "incomplete",
+  "checkpoint_saved": true,
+  "python": "3.12.16",
+  "elapsed_seconds": 284.9,
+  "stores": [
+    {
+      "name": "Nisa Naturals",
+      "status": "done",
+      "review_required": true,
+      "issue_codes": [
+        "HTTP_429",
+        "RATE_LIMIT"
+      ],
+      "software_revision": "6ad29d707cf6535f",
+      "products": 55,
+      "variants": 55,
+      "http_statuses": {
+        "200": 81
+      },
+      "network_seconds": 116.8,
+      "max_response_seconds": 2.5,
+      "cache_events": 166
+    },
+    {
+      "name": "Computer Zone",
+      "status": "failed",
+      "review_required": false,
+      "issue_codes": [
+        "HTTP_403",
+        "WEBSITE_ORDER_UNVERIFIED"
+      ],
+      "software_revision": "6ad29d707cf6535f",
+      "http_statuses": {
+        "403": 2
+      },
+      "network_seconds": 0.3,
+      "max_response_seconds": 0.2,
+      "cache_events": 0
+    }
+  ]
+}
