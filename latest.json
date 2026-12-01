@@ -1,50 +1,44 @@
 {
   "schema_version": 1,
-  "generated_utc": "2026-12-01T15:59:33.332383+00:00",
-  "run_id": "46676158769",
+  "generated_utc": "2026-12-01T16:08:15.140428+00:00",
+  "run_id": "46648246252",
   "attempt": "1",
   "source_commit": "56004eca43146cc502bbec14be3b1e7950715370",
-  "status": "complete",
+  "status": "incomplete",
   "checkpoint_saved": true,
   "python": "3.12.16",
-  "elapsed_seconds": 2759.5,
+  "elapsed_seconds": 10469.1,
   "stores": [
     {
-      "name": "Insignia",
+      "name": "Rivaj UK",
       "status": "done",
       "review_required": true,
-      "issue_codes": [
-        "WEBSITE_ORDER_UNVERIFIED"
-      ],
+      "issue_codes": [],
       "software_revision": "6ad29d707cf6535f",
-      "products": 902,
-      "variants": 4257,
-      "http_statuses": {
-        "200": 498
-      },
-      "network_seconds": 1244.7,
-      "max_response_seconds": 5.1,
-      "cache_events": 8413
+      "products": 275,
+      "variants": 867,
+      "http_statuses": {},
+      "network_seconds": 0,
+      "max_response_seconds": 0,
+      "cache_events": 0
     },
     {
-      "name": "Lulusar",
-      "status": "done",
-      "review_required": true,
+      "name": "Junaid Jamshed",
+      "status": "source_paused",
+      "review_required": false,
       "issue_codes": [
         "HTTP_429",
         "RATE_LIMIT",
         "WEBSITE_ORDER_UNVERIFIED"
       ],
       "software_revision": "6ad29d707cf6535f",
-      "products": 2003,
-      "variants": 8568,
       "http_statuses": {
-        "200": 700,
-        "429": 1
+        "200": 3225,
+        "429": 5
       },
-      "network_seconds": 1607.2,
-      "max_response_seconds": 3.1,
-      "cache_events": 13692
+      "network_seconds": 6978.2,
+      "max_response_seconds": 11.9,
+      "cache_events": 36116
     }
   ]
 }
