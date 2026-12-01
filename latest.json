@@ -1,33 +1,36 @@
 {
   "schema_version": 1,
-  "generated_utc": "2026-12-01T10:37:50.970511+00:00",
-  "run_id": "46619529301",
+  "generated_utc": "2026-12-01T10:42:08.684434+00:00",
+  "run_id": "46619525118",
   "attempt": "1",
   "source_commit": "c058933132f17342283ab20e66c331b02ea74ec5",
   "status": "complete",
   "checkpoint_saved": true,
   "python": "3.12.16",
-  "elapsed_seconds": 304.0,
+  "elapsed_seconds": 957.4,
   "stores": [
     {
-      "name": "G7 Leather",
+      "name": "Fresh Basket",
       "status": "done",
       "review_required": true,
       "issue_codes": [
+        "HTTP_429",
+        "RATE_LIMIT",
         "WEBSITE_ORDER_UNVERIFIED"
       ],
       "software_revision": "6ad29d707cf6535f",
-      "products": 12,
-      "variants": 37,
+      "products": 199,
+      "variants": 211,
       "http_statuses": {
-        "200": 28
+        "200": 209,
+        "429": 1
       },
-      "network_seconds": 17.6,
-      "max_response_seconds": 3.5,
-      "cache_events": 0
+      "network_seconds": 423.4,
+      "max_response_seconds": 2.4,
+      "cache_events": 458
     },
     {
-      "name": "Bin Fahad",
+      "name": "The Glossy Quill",
       "status": "done",
       "review_required": true,
       "issue_codes": [
@@ -35,15 +38,15 @@
         "RATE_LIMIT"
       ],
       "software_revision": "6ad29d707cf6535f",
-      "products": 60,
-      "variants": 105,
+      "products": 57,
+      "variants": 93,
       "http_statuses": {
-        "200": 90,
+        "200": 91,
         "429": 1
       },
-      "network_seconds": 131.3,
+      "network_seconds": 134.7,
       "max_response_seconds": 2.5,
-      "cache_events": 194
+      "cache_events": 158
     }
   ]
 }
