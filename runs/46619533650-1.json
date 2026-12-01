@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "generated_utc": "2026-12-01T11:09:20.771957+00:00",
+  "run_id": "46619533650",
+  "attempt": "1",
+  "source_commit": "c058933132f17342283ab20e66c331b02ea74ec5",
+  "status": "incomplete",
+  "checkpoint_saved": true,
+  "python": "3.12.16",
+  "elapsed_seconds": 1849.8,
+  "stores": [
+    {
+      "name": "Dairy Dream",
+      "status": "done",
+      "review_required": true,
+      "issue_codes": [],
+      "software_revision": "6ad29d707cf6535f",
+      "products": 8,
+      "variants": 29,
+      "http_statuses": {
+        "200": 17
+      },
+      "network_seconds": 9.4,
+      "max_response_seconds": 1.7,
+      "cache_events": 16
+    },
+    {
+      "name": "Nayab Fashion",
+      "status": "failed",
+      "review_required": false,
+      "issue_codes": [
+        "WEBSITE_ORDER_UNVERIFIED"
+      ],
+      "software_revision": "6ad29d707cf6535f",
+      "http_statuses": {
+        "200": 243,
+        "504": 4
+      },
+      "network_seconds": 574.4,
+      "max_response_seconds": 34.5,
+      "cache_events": 0
+    }
+  ]
+}
