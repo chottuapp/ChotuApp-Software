@@ -1,50 +1,55 @@
 {
   "schema_version": 1,
-  "generated_utc": "2026-12-01T13:00:52.306757+00:00",
-  "run_id": "46619510681",
+  "generated_utc": "2026-12-01T13:09:29.198846+00:00",
+  "run_id": "46619515261",
   "attempt": "1",
   "source_commit": "c058933132f17342283ab20e66c331b02ea74ec5",
   "status": "incomplete",
   "checkpoint_saved": true,
   "python": "3.12.16",
-  "elapsed_seconds": 9928.7,
+  "elapsed_seconds": 10159.9,
   "stores": [
     {
-      "name": "Rios",
+      "name": "Limelight",
       "status": "source_paused",
       "review_required": false,
       "issue_codes": [
+        "HTTP_404",
         "HTTP_429",
         "RATE_LIMIT",
+        "WEBSITE_CATEGORY_UNVERIFIED",
         "WEBSITE_ORDER_UNVERIFIED"
       ],
       "software_revision": "6ad29d707cf6535f",
       "http_statuses": {
-        "200": 2962,
-        "429": 4
+        "200": 1982,
+        "429": 3,
+        "404": 457
       },
-      "network_seconds": 6608.3,
-      "max_response_seconds": 15.3,
-      "cache_events": 8141
+      "network_seconds": 5367.0,
+      "max_response_seconds": 15.5,
+      "cache_events": 7725
     },
     {
-      "name": "Mala",
+      "name": "Alkaram Studio",
       "status": "done",
       "review_required": true,
       "issue_codes": [
         "HTTP_429",
-        "RATE_LIMIT"
+        "RATE_LIMIT",
+        "WEBSITE_CATEGORY_UNVERIFIED",
+        "WEBSITE_ORDER_UNVERIFIED"
       ],
       "software_revision": "6ad29d707cf6535f",
-      "products": 88,
-      "variants": 272,
+      "products": 1781,
+      "variants": 6357,
       "http_statuses": {
-        "200": 135,
+        "200": 1958,
         "429": 1
       },
-      "network_seconds": 235.8,
+      "network_seconds": 4237.0,
       "max_response_seconds": 2.5,
-      "cache_events": 215
+      "cache_events": 11650
     }
   ]
 }
