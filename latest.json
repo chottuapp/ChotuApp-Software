@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
-  "generated_utc": "2026-12-01T11:12:57.084756+00:00",
-  "run_id": "46619538395",
+  "generated_utc": "2026-12-01T11:14:22.171697+00:00",
+  "run_id": "46619461144",
   "attempt": "1",
   "source_commit": "c058933132f17342283ab20e66c331b02ea74ec5",
-  "status": "incomplete",
+  "status": "complete",
   "checkpoint_saved": true,
   "python": "3.12.16",
-  "elapsed_seconds": 171.2,
+  "elapsed_seconds": 5374.3,
   "stores": [
     {
-      "name": "Babysaurus",
+      "name": "Aerosoft Studio",
       "status": "done",
       "review_required": true,
       "issue_codes": [
@@ -18,31 +18,33 @@
         "RATE_LIMIT"
       ],
       "software_revision": "6ad29d707cf6535f",
-      "products": 40,
-      "variants": 184,
+      "products": 229,
+      "variants": 1361,
       "http_statuses": {
-        "200": 54,
-        "429": 1
+        "200": 294
       },
-      "network_seconds": 61.2,
-      "max_response_seconds": 2.4,
-      "cache_events": 132
+      "network_seconds": 625.0,
+      "max_response_seconds": 2.5,
+      "cache_events": 574
     },
     {
-      "name": "Deflexxi",
-      "status": "failed",
-      "review_required": false,
+      "name": "Servis",
+      "status": "done",
+      "review_required": true,
       "issue_codes": [
-        "WEBSITE_ORDER_UNVERIFIED"
+        "HTTP_429",
+        "RATE_LIMIT"
       ],
       "software_revision": "6ad29d707cf6535f",
+      "products": 1039,
+      "variants": 5683,
       "http_statuses": {
-        "200": 1,
-        "402": 4
+        "200": 1105,
+        "429": 2
       },
-      "network_seconds": 0.5,
-      "max_response_seconds": 0.2,
-      "cache_events": 0
+      "network_seconds": 2449.2,
+      "max_response_seconds": 2.5,
+      "cache_events": 4626
     }
   ]
 }
