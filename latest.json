@@ -1,44 +1,41 @@
 {
   "schema_version": 1,
-  "generated_utc": "2026-12-01T19:36:33.589335+00:00",
-  "run_id": "46690072674",
+  "generated_utc": "2026-12-01T19:48:57.798123+00:00",
+  "run_id": "46671158371",
   "attempt": "1",
   "source_commit": "56004eca43146cc502bbec14be3b1e7950715370",
   "status": "incomplete",
   "checkpoint_saved": true,
   "python": "3.12.16",
-  "elapsed_seconds": 11621.0,
+  "elapsed_seconds": 18000.6,
   "stores": [
     {
-      "name": "Sana Safinaz",
-      "status": "done",
-      "review_required": true,
-      "issue_codes": [],
-      "software_revision": "6ad29d707cf6535f",
-      "products": 901,
-      "variants": 2666,
-      "http_statuses": {},
-      "network_seconds": 0,
-      "max_response_seconds": 0,
-      "cache_events": 0
-    },
-    {
-      "name": "Edenrobe",
-      "status": "source_paused",
+      "name": "Gul Ahmed",
+      "status": "pending",
       "review_required": false,
       "issue_codes": [
-        "HTTP_429",
-        "RATE_LIMIT",
         "WEBSITE_ORDER_UNVERIFIED"
       ],
       "software_revision": "6ad29d707cf6535f",
       "http_statuses": {
-        "200": 4444,
-        "429": 5
+        "200": 3611
       },
-      "network_seconds": 10409.8,
-      "max_response_seconds": 3.0,
-      "cache_events": 60648
+      "network_seconds": 8339.4,
+      "max_response_seconds": 4.0,
+      "cache_events": 7197
+    },
+    {
+      "name": "Sapphire",
+      "status": "failed",
+      "review_required": false,
+      "issue_codes": [
+        "ADAPTER_ERROR"
+      ],
+      "software_revision": "6ad29d707cf6535f",
+      "http_statuses": {},
+      "network_seconds": 0,
+      "max_response_seconds": 0,
+      "cache_events": 0
     }
   ]
 }
