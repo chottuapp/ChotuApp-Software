@@ -1,51 +1,57 @@
 {
   "schema_version": 1,
-  "generated_utc": "2026-12-01T12:13:15.002416+00:00",
-  "run_id": "46619469905",
+  "generated_utc": "2026-12-01T12:24:08.661059+00:00",
+  "run_id": "46619494271",
   "attempt": "1",
   "source_commit": "c058933132f17342283ab20e66c331b02ea74ec5",
   "status": "complete",
   "checkpoint_saved": true,
   "python": "3.12.16",
-  "elapsed_seconds": 8893.7,
+  "elapsed_seconds": 8830.9,
   "stores": [
     {
-      "name": "Hello Maali",
+      "name": "Beechtree",
       "status": "done",
       "review_required": true,
       "issue_codes": [
+        "HTTP_404",
         "HTTP_429",
-        "RATE_LIMIT"
+        "RATE_LIMIT",
+        "WEBSITE_CATEGORY_UNVERIFIED",
+        "WEBSITE_ORDER_UNVERIFIED"
       ],
       "software_revision": "6ad29d707cf6535f",
-      "products": 152,
-      "variants": 498,
+      "products": 723,
+      "variants": 3102,
       "http_statuses": {
-        "200": 193,
-        "429": 1
+        "200": 1483,
+        "429": 3,
+        "404": 4
       },
-      "network_seconds": 393.0,
-      "max_response_seconds": 6.1,
-      "cache_events": 412
+      "network_seconds": 3328.7,
+      "max_response_seconds": 17.6,
+      "cache_events": 4643
     },
     {
-      "name": "Prime Ticks",
+      "name": "Breakout",
       "status": "done",
       "review_required": true,
       "issue_codes": [
         "HTTP_429",
-        "RATE_LIMIT"
+        "RATE_LIMIT",
+        "WEBSITE_CATEGORY_UNVERIFIED",
+        "WEBSITE_ORDER_UNVERIFIED"
       ],
       "software_revision": "6ad29d707cf6535f",
-      "products": 1752,
-      "variants": 1752,
+      "products": 1634,
+      "variants": 8599,
       "http_statuses": {
-        "200": 1783,
+        "200": 1852,
         "429": 2
       },
-      "network_seconds": 3987.9,
-      "max_response_seconds": 2.9,
-      "cache_events": 11827
+      "network_seconds": 4069.7,
+      "max_response_seconds": 2.6,
+      "cache_events": 11470
     }
   ]
 }
