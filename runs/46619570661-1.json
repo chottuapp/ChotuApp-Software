@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "generated_utc": "2026-12-01T12:53:31.869524+00:00",
+  "run_id": "46619570661",
+  "attempt": "1",
+  "source_commit": "c058933132f17342283ab20e66c331b02ea74ec5",
+  "status": "complete",
+  "checkpoint_saved": true,
+  "python": "3.12.16",
+  "elapsed_seconds": 3219.5,
+  "stores": [
+    {
+      "name": "Essence",
+      "status": "done",
+      "review_required": true,
+      "issue_codes": [
+        "HTTP_429",
+        "RATE_LIMIT"
+      ],
+      "software_revision": "6ad29d707cf6535f",
+      "products": 74,
+      "variants": 711,
+      "http_statuses": {
+        "200": 101,
+        "429": 1
+      },
+      "network_seconds": 162.3,
+      "max_response_seconds": 2.4,
+      "cache_events": 195
+    },
+    {
+      "name": "Shoe Planet",
+      "status": "done",
+      "review_required": true,
+      "issue_codes": [
+        "HTTP_429",
+        "RATE_LIMIT"
+      ],
+      "software_revision": "6ad29d707cf6535f",
+      "products": 15,
+      "variants": 90,
+      "http_statuses": {
+        "200": 1326,
+        "429": 2
+      },
+      "network_seconds": 3064.9,
+      "max_response_seconds": 2.8,
+      "cache_events": 2254
+    }
+  ]
+}
