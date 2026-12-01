@@ -1,44 +1,41 @@
 {
   "schema_version": 1,
-  "generated_utc": "2026-12-01T16:55:25.806105+00:00",
-  "run_id": "46678949563",
+  "generated_utc": "2026-12-01T16:55:54.540260+00:00",
+  "run_id": "46690057788",
   "attempt": "1",
   "source_commit": "56004eca43146cc502bbec14be3b1e7950715370",
-  "status": "incomplete",
+  "status": "complete",
   "checkpoint_saved": true,
   "python": "3.12.16",
-  "elapsed_seconds": 5307.8,
+  "elapsed_seconds": 1998.0,
   "stores": [
     {
-      "name": "OrderNation",
-      "status": "source_paused",
-      "review_required": false,
-      "issue_codes": [
-        "HTTP_429",
-        "RATE_LIMIT",
-        "WEBSITE_ORDER_UNVERIFIED"
-      ],
-      "software_revision": "6ad29d707cf6535f",
-      "http_statuses": {
-        "200": 1121,
-        "429": 6
-      },
-      "network_seconds": 4585.8,
-      "max_response_seconds": 12.4,
-      "cache_events": 20863
-    },
-    {
-      "name": "Scents N Secrets",
+      "name": "ChenOne",
       "status": "done",
       "review_required": true,
       "issue_codes": [],
       "software_revision": "6ad29d707cf6535f",
-      "products": 141,
-      "variants": 182,
+      "products": 323,
+      "variants": 1192,
       "http_statuses": {},
       "network_seconds": 0,
       "max_response_seconds": 0,
       "cache_events": 0
+    },
+    {
+      "name": "Generation",
+      "status": "done",
+      "review_required": true,
+      "issue_codes": [],
+      "software_revision": "6ad29d707cf6535f",
+      "products": 891,
+      "variants": 7210,
+      "http_statuses": {
+        "200": 738
+      },
+      "network_seconds": 1790.0,
+      "max_response_seconds": 3.5,
+      "cache_events": 16896
     }
   ]
 }
