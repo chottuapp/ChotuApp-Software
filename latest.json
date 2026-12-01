@@ -1,50 +1,49 @@
 {
   "schema_version": 1,
-  "generated_utc": "2026-12-01T12:05:50.623738+00:00",
-  "run_id": "46619404889",
+  "generated_utc": "2026-12-01T12:12:08.496242+00:00",
+  "run_id": "46619409556",
   "attempt": "1",
   "source_commit": "c058933132f17342283ab20e66c331b02ea74ec5",
-  "status": "incomplete",
+  "status": "complete",
   "checkpoint_saved": true,
   "python": "3.12.16",
-  "elapsed_seconds": 8463.5,
+  "elapsed_seconds": 8825.1,
   "stores": [
     {
-      "name": "Tawakkal Fabrics",
+      "name": "Vince Care",
+      "status": "done",
+      "review_required": true,
+      "issue_codes": [],
+      "software_revision": "6ad29d707cf6535f",
+      "products": 213,
+      "variants": 353,
+      "http_statuses": {
+        "200": 334
+      },
+      "network_seconds": 779.1,
+      "max_response_seconds": 2.9,
+      "cache_events": 426
+    },
+    {
+      "name": "Elite Cosmetics",
       "status": "done",
       "review_required": true,
       "issue_codes": [
         "HTTP_429",
-        "RATE_LIMIT"
-      ],
-      "software_revision": "6ad29d707cf6535f",
-      "products": 1659,
-      "variants": 4041,
-      "http_statuses": {
-        "200": 1835,
-        "429": 3
-      },
-      "network_seconds": 3921.8,
-      "max_response_seconds": 8.9,
-      "cache_events": 8995
-    },
-    {
-      "name": "Stylo",
-      "status": "source_paused",
-      "review_required": false,
-      "issue_codes": [
-        "HTTP_429",
         "RATE_LIMIT",
+        "WEBSITE_CATEGORY_UNVERIFIED",
         "WEBSITE_ORDER_UNVERIFIED"
       ],
       "software_revision": "6ad29d707cf6535f",
+      "products": 1559,
+      "variants": 2317,
       "http_statuses": {
-        "200": 1235,
-        "429": 6
+        "200": 1843,
+        "429": 2
       },
-      "network_seconds": 1851.3,
-      "max_response_seconds": 2.9,
-      "cache_events": 5775
+      "network_seconds": 3860.1,
+      "max_response_seconds": 2.6,
+      "cache_events": 8754
     }
   ]
 }
