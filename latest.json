@@ -1,38 +1,34 @@
 {
   "schema_version": 1,
-  "generated_utc": "2026-12-01T13:33:04.520532+00:00",
-  "run_id": "46619601314",
+  "generated_utc": "2026-12-01T13:37:49.305912+00:00",
+  "run_id": "46619591839",
   "attempt": "1",
   "source_commit": "c058933132f17342283ab20e66c331b02ea74ec5",
-  "status": "complete",
+  "status": "incomplete",
   "checkpoint_saved": true,
   "python": "3.12.16",
-  "elapsed_seconds": 3142.5,
+  "elapsed_seconds": 3973.8,
   "stores": [
     {
-      "name": "Pehnawa Store",
-      "status": "done",
-      "review_required": true,
+      "name": "OrderNation",
+      "status": "source_paused",
+      "review_required": false,
       "issue_codes": [
-        "HTTP_404",
         "HTTP_429",
         "RATE_LIMIT",
         "WEBSITE_ORDER_UNVERIFIED"
       ],
       "software_revision": "6ad29d707cf6535f",
-      "products": 586,
-      "variants": 731,
       "http_statuses": {
-        "200": 674,
-        "404": 3,
-        "429": 1
+        "200": 1387,
+        "429": 6
       },
-      "network_seconds": 1453.3,
-      "max_response_seconds": 2.5,
-      "cache_events": 2063
+      "network_seconds": 3414.4,
+      "max_response_seconds": 3.1,
+      "cache_events": 6535
     },
     {
-      "name": "Shahi Jora",
+      "name": "Scents N Secrets",
       "status": "done",
       "review_required": true,
       "issue_codes": [
@@ -40,14 +36,14 @@
         "RATE_LIMIT"
       ],
       "software_revision": "6ad29d707cf6535f",
-      "products": 281,
-      "variants": 281,
+      "products": 141,
+      "variants": 182,
       "http_statuses": {
-        "200": 302
+        "200": 186
       },
-      "network_seconds": 649.0,
-      "max_response_seconds": 2.6,
-      "cache_events": 614
+      "network_seconds": 362.8,
+      "max_response_seconds": 2.5,
+      "cache_events": 322
     }
   ]
 }
