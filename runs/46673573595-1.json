@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "generated_utc": "2026-12-01T18:15:21.627795+00:00",
+  "run_id": "46673573595",
+  "attempt": "1",
+  "source_commit": "56004eca43146cc502bbec14be3b1e7950715370",
+  "status": "incomplete",
+  "checkpoint_saved": true,
+  "python": "3.12.16",
+  "elapsed_seconds": 11702.9,
+  "stores": [
+    {
+      "name": "Jenpharm",
+      "status": "done",
+      "review_required": true,
+      "issue_codes": [],
+      "software_revision": "6ad29d707cf6535f",
+      "products": 46,
+      "variants": 46,
+      "http_statuses": {},
+      "network_seconds": 0,
+      "max_response_seconds": 0,
+      "cache_events": 0
+    },
+    {
+      "name": "Baby Planet",
+      "status": "source_paused",
+      "review_required": false,
+      "issue_codes": [
+        "HTTP_404",
+        "HTTP_429",
+        "RATE_LIMIT"
+      ],
+      "software_revision": "6ad29d707cf6535f",
+      "http_statuses": {
+        "200": 2435,
+        "429": 5,
+        "404": 100
+      },
+      "network_seconds": 5653.1,
+      "max_response_seconds": 18.0,
+      "cache_events": 36254
+    }
+  ]
+}
