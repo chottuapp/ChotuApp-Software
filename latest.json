@@ -1,32 +1,29 @@
 {
   "schema_version": 1,
-  "generated_utc": "2026-12-02T00:07:02.714232+00:00",
-  "run_id": "46727100398",
+  "generated_utc": "2026-12-02T00:33:49.470207+00:00",
+  "run_id": "46727152831",
   "attempt": "1",
   "source_commit": "56004eca43146cc502bbec14be3b1e7950715370",
-  "status": "complete",
+  "status": "incomplete",
   "checkpoint_saved": true,
   "python": "3.12.16",
-  "elapsed_seconds": 16465.6,
+  "elapsed_seconds": 18002.6,
   "stores": [
     {
-      "name": "Saya",
-      "status": "done",
-      "review_required": true,
+      "name": "OrderNation",
+      "status": "pending",
+      "review_required": false,
       "issue_codes": [
-        "HTTP_404",
+        "WEBSITE_CATEGORY_UNVERIFIED",
         "WEBSITE_ORDER_UNVERIFIED"
       ],
       "software_revision": "6ad29d707cf6535f",
-      "products": 3683,
-      "variants": 13874,
       "http_statuses": {
-        "200": 5773,
-        "404": 2
+        "200": 3891
       },
-      "network_seconds": 14350.9,
-      "max_response_seconds": 3.5,
-      "cache_events": 26755
+      "network_seconds": 9460.0,
+      "max_response_seconds": 12.4,
+      "cache_events": 4064
     }
   ]
 }
