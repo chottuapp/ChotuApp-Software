@@ -1,29 +1,46 @@
 {
   "schema_version": 1,
-  "generated_utc": "2026-12-02T00:33:49.470207+00:00",
-  "run_id": "46727152831",
+  "generated_utc": "2026-12-02T00:48:56.505126+00:00",
+  "run_id": "46764337825",
   "attempt": "1",
   "source_commit": "56004eca43146cc502bbec14be3b1e7950715370",
-  "status": "incomplete",
+  "status": "complete",
   "checkpoint_saved": true,
   "python": "3.12.16",
-  "elapsed_seconds": 18002.6,
+  "elapsed_seconds": 6854.4,
   "stores": [
     {
-      "name": "OrderNation",
-      "status": "pending",
-      "review_required": false,
+      "name": "Sana Safinaz",
+      "status": "done",
+      "review_required": true,
+      "issue_codes": [],
+      "software_revision": "6ad29d707cf6535f",
+      "products": 901,
+      "variants": 2666,
+      "http_statuses": {},
+      "network_seconds": 0,
+      "max_response_seconds": 0,
+      "cache_events": 0
+    },
+    {
+      "name": "Edenrobe",
+      "status": "done",
+      "review_required": true,
       "issue_codes": [
-        "WEBSITE_CATEGORY_UNVERIFIED",
+        "HTTP_429",
+        "RATE_LIMIT",
         "WEBSITE_ORDER_UNVERIFIED"
       ],
       "software_revision": "6ad29d707cf6535f",
+      "products": 2931,
+      "variants": 15380,
       "http_statuses": {
-        "200": 3891
+        "200": 2146,
+        "429": 2
       },
-      "network_seconds": 9460.0,
-      "max_response_seconds": 12.4,
-      "cache_events": 4064
+      "network_seconds": 5125.1,
+      "max_response_seconds": 2.6,
+      "cache_events": 75082
     }
   ]
 }
