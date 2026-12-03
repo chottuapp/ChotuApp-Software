@@ -163,7 +163,7 @@ def apply_order(rows,evidence=None,category_evidence=None):
     for row in rows:
         canonical='Category' in row
         saved_category=row.get('Category')
-        if canonical:
+        if canonical and row.get('subcategory_source')!='owner_category_listing':
             row['subcategory']=saved_category or ''
             path=str(row.get('website_category_path') or '')
             if 'category' not in row and path:row['category']=path.split(' > ')[0]
@@ -177,7 +177,7 @@ def apply_order(rows,evidence=None,category_evidence=None):
             from naheed_brand_support import authorized_brand_category
             row['subcategory']=authorized_brand_category(row)
             if canonical:row['Category']=row['subcategory']
-        else:
+        elif row.get('subcategory_source')!='owner_category_listing':
             from website_category_support import apply as apply_category
             prior_subcategory=(row.get('subcategory'),row.get('subcategory_source'),row.get('subcategory_checked_at'))
             apply_category(row,category_evidence)

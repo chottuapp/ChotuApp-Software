@@ -51,3 +51,19 @@ class GroceryTraversalScopeTests(unittest.TestCase):
    verify_traversed_listing(urlsplit('https://www.naheed.pk/catalogsearch/result/?q=Other'),expected)
   with self.assertRaises(ValueError):
    verify_traversed_listing(urlsplit('https://another.example/catalogsearch/result/?q=Nestle'),expected)
+
+class GroceryMainCategoryTests(unittest.TestCase):
+ def test_listing_heading_and_source_leaf_survive_sort_and_audit(self):
+  from grocery_owner_scope import audit
+  url='https://www.naheed.pk/example-product'
+  row={'Category':'Chiken and Frozen','subcategory':'Frozen Chicken','source_url':url,
+       'owner_scope_url':'https://www.naheed.pk/groceries-pets/frozen-food-ice-cream',
+       'website_category_path':'Groceries & Pets > Frozen > Frozen Chicken',
+       'website_category_status':'verified_product_breadcrumb',
+       'website_category_source_url':url,'subcategory_source':'owner_category_listing',
+       'source_scope_coverage_status':'complete','source_scope_review_count':0}
+  original=dict(row)
+  apply_order([row])
+  self.assertEqual(audit(row,original),[])
+  self.assertTrue(audit(dict(row,subcategory='Snacks'),original))
+  self.assertTrue(audit(row,dict(original,source_scope_coverage_status='review_required')))

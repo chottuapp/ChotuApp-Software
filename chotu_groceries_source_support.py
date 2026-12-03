@@ -115,12 +115,16 @@ def scope_supported(group,p):
 
 class PublicCatalog:
  label='Owner-selected public HTML'
- def __init__(self,g,log,brand_refresh=False):
+ def __init__(self,g,log,brand_refresh=False,category_listings=False):
   self.brand_proofs=[]
   self.g=g;self.log=log;self.products={};self.last=0;self.force_fresh=False;self.coverage_issues=[];self.coverage_status='incomplete';self.scope_count_changed=False;self.scope_totals=[]
   local=Path(__file__).with_name('chotu-groceries-request.json');local=local if local.exists() else Path(__file__).parent/'cloud/chotu-groceries-request.json'
   self.request=json.loads(local.read_text())
-  if brand_refresh:
+  self.category_listings=category_listings
+  if category_listings:
+   config=local.with_name('chotu-groceries-categories.json')
+   self.request=json.loads(config.read_text())
+  elif brand_refresh:
    from naheed_brand_support import load_request
    request=load_request()
    if request:self.request=dict(pages=request['brands'])
@@ -310,7 +314,12 @@ class PublicCatalog:
      except ProductReviewRequired as exc:
       self.record_product_review(url,[original_page,page],str(exc));continue
     scopes=urls[url]
-    if any(v.get('brand') for v in scopes):
+    if self.category_listings:
+     groups={scope['group'] for scope in scopes}
+     if len(groups)!=1:raise IncompleteProduct('Conflicting Naheed category listing membership; retained for source review')
+     p['owner_category']=scopes[0]['group'];p['owner_scope_url']=scopes[0]['url']
+     p['owner_scope_policy']='owner_category_listing'
+    elif any(v.get('brand') for v in scopes):
      from naheed_brand_support import select_brand_category
      try:p['owner_scope_url'],p['owner_category']=select_brand_category(p,scopes)
      except ValueError as exc:raise IncompleteProduct(str(exc)) from exc
@@ -362,7 +371,10 @@ def enable_chotu_groceries(g):
   if (urlsplit(base).hostname or '').removeprefix('www.')!='naheed.pk':return original(base,name,template,log)
   if name!=STORE:raise ValueError('Grocery source requires owner-selected shop identity')
   from woocommerce_source_support import export
-  provider=PublicCatalog(g,log,brand_refresh=True);export(g,BASE,STORE,template,log,provider=provider)
+  local=Path(__file__).parent
+  grocery_template=local/'ChotuApp_Groceries_Template.xlsx'
+  if not grocery_template.exists():grocery_template=local/'importer-files'/'ChotuApp_Groceries_Template.xlsx'
+  provider=PublicCatalog(g,log,category_listings=True);export(g,BASE,STORE,grocery_template,log,provider=provider)
   # Owner headings are the public Category; actual breadcrumbs remain evidence.
   from openpyxl import load_workbook
   from datetime import datetime,timezone
@@ -371,7 +383,7 @@ def enable_chotu_groceries(g):
   if not request_path.exists():request_path=Path(__file__).parent/'cloud/chotu-groceries-request.json'
   code=json.loads(request_path.read_text()).get('shop_code')
   if not isinstance(code,str) or not re.fullmatch(r'SE[0-9]{5}',code):raise ValueError('Grocery owner-confirmed shop code missing')
-  fields=['shop_code','source_scope_coverage_status','source_scope_review_count','owner_scope_url','source_manufacturer','Category','website_category_path','website_category_source_url','website_category_status','website_category_checked_at','subcategory_source','subcategory_evidence']
+  fields=['shop_code','source_scope_coverage_status','source_scope_review_count','owner_scope_url','source_manufacturer','Category','website_category_path','website_category_source_url','website_category_status','website_category_checked_at','subcategory_source','subcategory_evidence','subcategory']
   for key in fields:
    if key not in headers:headers[key]=sheet.max_column+1;sheet.cell(1,headers[key],key)
   byid={g['uid']('CP',BASE+'|'+str(p['id'])):p for p in provider.products.values()};stamp=datetime.now(timezone.utc).isoformat()
@@ -379,6 +391,7 @@ def enable_chotu_groceries(g):
    p=byid.get(str(sheet.cell(number,headers['product_id']).value))
    if p is None:raise ValueError('Grocery source/export identity mismatch')
    taxonomy=' > '.join(c['name'] for c in p['categories']);values=dict(shop_code=code,source_scope_coverage_status=provider.coverage_status,source_scope_review_count=len(provider.coverage_issues),owner_scope_url=p['owner_scope_url'],source_manufacturer=p['manufacturer'],Category=p['owner_category'],website_category_path=taxonomy,website_category_source_url=p['permalink'],website_category_status='verified_product_breadcrumb',website_category_checked_at=stamp,subcategory_source=p.get('owner_scope_policy','owner_supplied_scope'),subcategory_evidence='Owner-selected scope '+p['owner_scope_url']+'; actual source breadcrumb '+taxonomy+'; response SHA256 '+p['source_response_sha256'])
+   values['subcategory']=p['categories'][-1]['name']
    for key,value in values.items():sheet.cell(number,headers[key],value)
   book.save(path);book.close()
  g['_chotuapp_run_site_original']=run

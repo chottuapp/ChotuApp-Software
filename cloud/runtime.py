@@ -36,6 +36,8 @@ def prepare_engine(data):
         if not target.exists() or target.read_bytes()!=payload:target.write_bytes(payload)
     grocery_request=(ROOT/'cloud/chotu-groceries-request.json').read_bytes()
     (runtime/'chotu-groceries-request.json').write_bytes(grocery_request)
+    shutil.copyfile(ROOT/'cloud/chotu-groceries-categories.json',runtime/'chotu-groceries-categories.json')
+    shutil.copyfile(ROOT/'importer-files/ChotuApp_Groceries_Template.xlsx',runtime/'ChotuApp_Groceries_Template.xlsx')
     (runtime/'naheed-brand-refresh.json').write_bytes((ROOT/'cloud/naheed-brand-refresh.json').read_bytes())
     evidence=json.loads((ROOT/'cloud/audit804-reviewed-source.json').read_text(encoding='utf-8'))
     bundle_facts=[row for row in evidence['products'] if row.get('store')=='House of Tools' and row.get('bundle_components')]

@@ -8,7 +8,21 @@ STORE='ChotuApp Groceries'
 def categories():
  r=json.loads(Path(__file__).with_name('chotu-groceries-request.json').read_text())
  return {p['url']:p['group'] for p in r['pages']}
+@lru_cache(maxsize=1)
+def listing_categories():
+ r=json.loads(Path(__file__).with_name('chotu-groceries-categories.json').read_text())
+ return {p['url']:p['group'] for p in r['pages']}
+
 def authorized_category(row):
+ if row.get('subcategory_source')=='owner_category_listing':
+  url=str(row.get('source_url') or '')
+  part=urlsplit(url);label=listing_categories().get(row.get('owner_scope_url'))
+  breadcrumb=str(row.get('website_category_path') or '').rsplit(' > ',1)[-1]
+  if (part.scheme!='https' or part.netloc!='www.naheed.pk' or not label or row.get('Category')!=label
+      or not breadcrumb or row.get('subcategory')!=breadcrumb
+      or row.get('website_category_status')!='verified_product_breadcrumb'
+      or row.get('website_category_source_url')!=url):raise ValueError('Exact category listing or product breadcrumb evidence missing')
+  return label
  if row.get('subcategory_source')=='owner_brand_search':
   from naheed_brand_support import authorized_brand_category
   return authorized_brand_category(row)
@@ -22,6 +36,11 @@ def audit(row,source):
  try:expected=authorized_category(source)
  except ValueError:return ['Owner grocery category/source scope requires review']
  if row.get('source_url')!=source.get('source_url') or row.get('Category')!=expected:return ['Export Category differs from owner grocery scope']
+ if source.get('subcategory_source')=='owner_category_listing':
+  try:authorized_category(row)
+  except ValueError:return ['Export subcategory differs from exact supplier breadcrumb']
+  if any(row.get(k)!=source.get(k) for k in ('owner_scope_url','website_category_path','subcategory')):
+   return ['Export differs from exact category listing evidence']
  if source.get('subcategory_source')=='owner_brand_search':
   if any(row.get(k)!=source.get(k) for k in ('owner_scope_url','source_manufacturer','website_category_path','website_category_source_url','subcategory_source')):return ['Export differs from exact Naheed brand/category evidence']
  return []
