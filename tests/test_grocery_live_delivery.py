@@ -26,3 +26,11 @@ class GroceryLiveDeliveryTests(unittest.TestCase):
         self.assertIsNone(path)
         self.assertEqual(result, report)
         remove.assert_not_called()
+
+    def test_worker_and_monitor_share_cloud_data_path(self):
+        from chotu_groceries_source_support import live_grocery_source_path
+        values = {'CLOUD_RUNNER_GROUP': 'active-naheed-categories', 'CHOTUAPP_CLOUD_DATA': '/tmp/fetch-data'}
+        with patch.dict('os.environ', values):
+            self.assertEqual(live_grocery_source_path(), Path('/tmp/fetch-data/grocery-live-source.json'))
+        with patch.dict('os.environ', dict(values, CLOUD_RUNNER_GROUP='unrelated-store')):
+            self.assertIsNone(live_grocery_source_path())

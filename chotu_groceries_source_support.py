@@ -166,6 +166,11 @@ def scope_supported(group,p):
  if group=='Condoms Wellness':return bool(re.search(r'\b(?:condoms?|lubricants?|sexual|intimate|contracept)\b',context,re.I))
  return True
 
+def live_grocery_source_path():
+ if not os.environ.get('CLOUD_RUNNER_GROUP','').endswith('-naheed-categories'):return None
+ data=os.environ.get('CHOTUAPP_CLOUD_DATA')
+ return Path(data)/'grocery-live-source.json' if data else None
+
 class PublicCatalog:
  label='Owner-selected public HTML'
  def __init__(self,g,log,brand_refresh=False,category_listings=False):
@@ -357,7 +362,7 @@ class PublicCatalog:
   with (coverage_dir/(STORE+' - SCOPE COVERAGE.csv')).open('w',encoding='utf-8-sig',newline='') as stream:
    writer=csv.DictWriter(stream,fieldnames=['scope_url','pages','products','reported_total','coverage_status']);writer.writeheader();writer.writerows(coverage)
   covered={row['scope_url'] for row in coverage if row['coverage_status']=='complete'}
-  preview_enabled=(self.category_listings and os.environ.get('CLOUD_RUNNER_GROUP','').endswith('-naheed-categories'))
+  preview_target=live_grocery_source_path() if self.category_listings else None
   from locked_store_rules import incomplete_product_reasons,record_incomplete_product
   for index,url in enumerate(urls,1):
    page=self.read_page(url)
@@ -402,13 +407,12 @@ class PublicCatalog:
    if not p['is_in_stock']:continue
    if p['id'] in self.products:raise ValueError('Repeated grocery source product ID')
    self.products[p['id']]=p
-   if preview_enabled and time.monotonic()>=next_preview:
+   if preview_target is not None and time.monotonic()>=next_preview:
     candidates=[item for item in self.products.values() if item['owner_scope_url'] in covered]
     if candidates:
-     target=Path(self.g['OUT']).parent/'grocery-live-source.json'
-     partial=target.with_suffix('.pending')
+     partial=preview_target.with_suffix('.pending')
      partial.write_text(json.dumps(candidates,ensure_ascii=False,separators=(',',':')),encoding='utf-8')
-     partial.replace(target)
+     partial.replace(preview_target)
      next_preview=time.monotonic()+300
    self.log('GROCERY PRODUCTS: '+str(index)+'/'+str(len(urls))+' checked; '+str(len(self.products))+' complete available products')
   if self.brand_proofs:(coverage_dir/(STORE+' - BRAND SCOPE PROOF.json')).write_text(json.dumps(self.brand_proofs,indent=2))
