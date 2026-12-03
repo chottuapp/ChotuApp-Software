@@ -67,3 +67,9 @@ class GroceryMainCategoryTests(unittest.TestCase):
   self.assertEqual(audit(row,original),[])
   self.assertTrue(audit(dict(row,subcategory='Snacks'),original))
   self.assertTrue(audit(row,dict(original,source_scope_coverage_status='review_required')))
+
+ def test_exact_brand_or_blank(self):
+  from chotu_groceries_source_support import source_brand_name
+  self.assertEqual(source_brand_name('  Rose Petal  '),'Rose Petal')
+  for value in (None,'Unbranded','No Brand','N/A'):
+   self.assertEqual(source_brand_name(value),'')

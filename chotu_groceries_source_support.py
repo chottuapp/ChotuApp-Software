@@ -14,6 +14,11 @@ class GroceryScopeRedirect(ValueError):
   self.requested=requested;self.actual=actual;self.html=html
 
 def norm(value):return re.sub(r'\s+',' ',html.unescape(str(value or ''))).strip()
+def source_brand_name(value):
+ brand=norm(value)
+ if brand.casefold() in ('','unbranded','no brand','n/a','unknown','generic','-'):return ''
+ return brand
+
 def amount(value):
  try:v=Decimal(str(value))
  except InvalidOperation:raise ProductReviewRequired('Invalid source price')
@@ -383,7 +388,7 @@ def enable_chotu_groceries(g):
   if not request_path.exists():request_path=Path(__file__).parent/'cloud/chotu-groceries-request.json'
   code=json.loads(request_path.read_text()).get('shop_code')
   if not isinstance(code,str) or not re.fullmatch(r'SE[0-9]{5}',code):raise ValueError('Grocery owner-confirmed shop code missing')
-  fields=['shop_code','source_scope_coverage_status','source_scope_review_count','owner_scope_url','source_manufacturer','Category','website_category_path','website_category_source_url','website_category_status','website_category_checked_at','subcategory_source','subcategory_evidence','subcategory']
+  fields=['shop_code','source_scope_coverage_status','source_scope_review_count','owner_scope_url','source_manufacturer','Category','website_category_path','website_category_source_url','website_category_status','website_category_checked_at','subcategory_source','subcategory_evidence','subcategory','brand_name']
   for key in fields:
    if key not in headers:headers[key]=sheet.max_column+1;sheet.cell(1,headers[key],key)
   byid={g['uid']('CP',BASE+'|'+str(p['id'])):p for p in provider.products.values()};stamp=datetime.now(timezone.utc).isoformat()
@@ -392,6 +397,7 @@ def enable_chotu_groceries(g):
    if p is None:raise ValueError('Grocery source/export identity mismatch')
    taxonomy=' > '.join(c['name'] for c in p['categories']);values=dict(shop_code=code,source_scope_coverage_status=provider.coverage_status,source_scope_review_count=len(provider.coverage_issues),owner_scope_url=p['owner_scope_url'],source_manufacturer=p['manufacturer'],Category=p['owner_category'],website_category_path=taxonomy,website_category_source_url=p['permalink'],website_category_status='verified_product_breadcrumb',website_category_checked_at=stamp,subcategory_source=p.get('owner_scope_policy','owner_supplied_scope'),subcategory_evidence='Owner-selected scope '+p['owner_scope_url']+'; actual source breadcrumb '+taxonomy+'; response SHA256 '+p['source_response_sha256'])
    values['subcategory']=p['categories'][-1]['name']
+   values['brand_name']=source_brand_name(p['manufacturer'])
    for key,value in values.items():sheet.cell(number,headers[key],value)
   book.save(path);book.close()
  g['_chotuapp_run_site_original']=run
