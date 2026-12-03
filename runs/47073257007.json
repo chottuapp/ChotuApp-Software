@@ -1,0 +1,233 @@
+{
+  "run_id": "47073257007",
+  "checked_utc": "2026-12-03T09:09:59.056185+00:00",
+  "targets": [
+    {
+      "target": "47062631283",
+      "state": {
+        "conclusion": "",
+        "displayTitle": "Automatic continuation of 47053722960",
+        "headSha": "bd67f5abb40730d465585f023a82afb4553fae8f",
+        "jobs": [
+          {
+            "completedAt": "0001-01-01T00:00:00Z",
+            "conclusion": "",
+            "databaseId": 144101693140,
+            "name": "fetch",
+            "startedAt": "2026-12-03T08:00:19Z",
+            "status": "in_progress",
+            "steps": [
+              {
+                "completedAt": "2026-12-03T08:00:21Z",
+                "conclusion": "success",
+                "name": "Set up job",
+                "number": 1,
+                "startedAt": "2026-12-03T08:00:20Z",
+                "status": "completed"
+              },
+              {
+                "completedAt": "2026-12-03T08:00:30Z",
+                "conclusion": "success",
+                "name": "Run actions/checkout@v4",
+                "number": 2,
+                "startedAt": "2026-12-03T08:00:21Z",
+                "status": "completed"
+              },
+              {
+                "completedAt": "2026-12-03T08:00:30Z",
+                "conclusion": "success",
+                "name": "Run actions/setup-python@v5",
+                "number": 3,
+                "startedAt": "2026-12-03T08:00:30Z",
+                "status": "completed"
+              },
+              {
+                "completedAt": "2026-12-03T08:00:38Z",
+                "conclusion": "success",
+                "name": "Install extraction dependencies",
+                "number": 4,
+                "startedAt": "2026-12-03T08:00:30Z",
+                "status": "completed"
+              },
+              {
+                "completedAt": "2026-12-03T08:00:44Z",
+                "conclusion": "success",
+                "name": "Verify standalone continuation and owner-policy guards",
+                "number": 5,
+                "startedAt": "2026-12-03T08:00:38Z",
+                "status": "completed"
+              },
+              {
+                "completedAt": "2026-12-03T08:00:48Z",
+                "conclusion": "success",
+                "name": "Restore optional saved run",
+                "number": 6,
+                "startedAt": "2026-12-03T08:00:44Z",
+                "status": "completed"
+              },
+              {
+                "completedAt": "2026-12-03T08:00:48Z",
+                "conclusion": "skipped",
+                "name": "Install Czone browser fallback when needed",
+                "number": 7,
+                "startedAt": "2026-12-03T08:00:48Z",
+                "status": "completed"
+              },
+              {
+                "completedAt": "2026-12-03T08:01:20Z",
+                "conclusion": "success",
+                "name": "Install grocery public storefront renderer when needed",
+                "number": 8,
+                "startedAt": "2026-12-03T08:00:48Z",
+                "status": "completed"
+              },
+              {
+                "completedAt": "2026-12-03T08:01:20Z",
+                "conclusion": "skipped",
+                "name": "Install meat public storefront renderer when needed",
+                "number": 9,
+                "startedAt": "2026-12-03T08:01:20Z",
+                "status": "completed"
+              },
+              {
+                "completedAt": "2026-12-03T08:01:20Z",
+                "conclusion": "skipped",
+                "name": "Install Axis public JS renderer when needed",
+                "number": 10,
+                "startedAt": "2026-12-03T08:01:20Z",
+                "status": "completed"
+              },
+              {
+                "completedAt": "2026-12-03T08:01:20Z",
+                "conclusion": "success",
+                "name": "Start continuous fetching on the cloud runner",
+                "number": 11,
+                "startedAt": "2026-12-03T08:01:20Z",
+                "status": "completed"
+              },
+              {
+                "completedAt": "2026-12-03T08:01:21Z",
+                "conclusion": "success",
+                "name": "Install verified Drive client for the grocery progress file",
+                "number": 12,
+                "startedAt": "2026-12-03T08:01:20Z",
+                "status": "completed"
+              },
+              {
+                "completedAt": "0001-01-01T00:00:00Z",
+                "conclusion": "",
+                "name": "Live progress, logs and completed-file uploads",
+                "number": 13,
+                "startedAt": "2026-12-03T08:01:21Z",
+                "status": "in_progress"
+              },
+              {
+                "completedAt": "0001-01-01T00:00:00Z",
+                "conclusion": "",
+                "name": "Fetch result",
+                "number": 14,
+                "startedAt": "0001-01-01T00:00:00Z",
+                "status": "pending"
+              },
+              {
+                "completedAt": "0001-01-01T00:00:00Z",
+                "conclusion": "",
+                "name": "Collect diagnostic report even if fetching failed",
+                "number": 15,
+                "startedAt": "0001-01-01T00:00:00Z",
+                "status": "pending"
+              },
+              {
+                "completedAt": "0001-01-01T00:00:00Z",
+                "conclusion": "",
+                "name": "Upload diagnostic report and redacted log",
+                "number": 16,
+                "startedAt": "0001-01-01T00:00:00Z",
+                "status": "pending"
+              },
+              {
+                "completedAt": "0001-01-01T00:00:00Z",
+                "conclusion": "",
+                "name": "Upload Excel files and audits, including completed stores from a partial run",
+                "number": 17,
+                "startedAt": "0001-01-01T00:00:00Z",
+                "status": "pending"
+              },
+              {
+                "completedAt": "0001-01-01T00:00:00Z",
+                "conclusion": "",
+                "name": "Final automated Rule 804 pass for fresh batch",
+                "number": 18,
+                "startedAt": "0001-01-01T00:00:00Z",
+                "status": "pending"
+              },
+              {
+                "completedAt": "0001-01-01T00:00:00Z",
+                "conclusion": "",
+                "name": "Upload automated Rule 804 fresh workbooks",
+                "number": 19,
+                "startedAt": "0001-01-01T00:00:00Z",
+                "status": "pending"
+              },
+              {
+                "completedAt": "0001-01-01T00:00:00Z",
+                "conclusion": "",
+                "name": "Upload saved checkpoint when available",
+                "number": 20,
+                "startedAt": "0001-01-01T00:00:00Z",
+                "status": "pending"
+              },
+              {
+                "completedAt": "0001-01-01T00:00:00Z",
+                "conclusion": "",
+                "name": "Dispatch authorized continuation after verified checkpoint upload",
+                "number": 21,
+                "startedAt": "0001-01-01T00:00:00Z",
+                "status": "pending"
+              },
+              {
+                "completedAt": "0001-01-01T00:00:00Z",
+                "conclusion": "",
+                "name": "Post Live progress, logs and completed-file uploads",
+                "number": 40,
+                "startedAt": "0001-01-01T00:00:00Z",
+                "status": "pending"
+              },
+              {
+                "completedAt": "0001-01-01T00:00:00Z",
+                "conclusion": "",
+                "name": "Post Run actions/setup-python@v5",
+                "number": 41,
+                "startedAt": "0001-01-01T00:00:00Z",
+                "status": "pending"
+              },
+              {
+                "completedAt": "0001-01-01T00:00:00Z",
+                "conclusion": "",
+                "name": "Post Run actions/checkout@v4",
+                "number": 42,
+                "startedAt": "0001-01-01T00:00:00Z",
+                "status": "pending"
+              }
+            ],
+            "url": "https://github.com/chottuapp/ChotuApp-Software/actions/runs/47062631283/job/144101693140"
+          }
+        ],
+        "status": "in_progress"
+      },
+      "log_unavailable": "run 47062631283 is still in progress; logs will be available when it is complete\n",
+      "artifacts": [
+        {
+          "name": "chotuapp-live-logs",
+          "id": 15701499888,
+          "expired": false,
+          "size_in_bytes": 146547
+        }
+      ],
+      "annotations": [],
+      "console-tail.txt": "[ChotuApp Groceries] GROCERY INCOMPLETE: https://www.naheed.pk/domestos-white-rose-yea-tree-oil-toilet-block-55gm; Requested product type absent or conflicting across Naheed listings; source retained for review\n[ChotuApp Groceries] [09:06:29] STAGE: Grocery source product pages\n[ChotuApp Groceries] [09:06:29] HTTP START attempt=1 https://www.naheed.pk/the-star-drops-pink-stuff-disinfectant-cleaner-trigger-850ml\n[ChotuApp Groceries] [09:06:30] HTTP END status=200 elapsed=0.4s bytes=355516 https://www.naheed.pk/the-star-drops-pink-stuff-disinfectant-cleaner-trigger-850ml\n[ChotuApp Groceries] GROCERY INCOMPLETE: https://www.naheed.pk/the-star-drops-pink-stuff-disinfectant-cleaner-trigger-850ml; Requested product type absent or conflicting across Naheed listings; source retained for review\n[ChotuApp Groceries] [09:06:31] STAGE: Grocery source product pages\n[ChotuApp Groceries] [09:06:31] HTTP START attempt=1 https://www.naheed.pk/green-shield-anti-bacterial-floor-surface-wipes-xl-24-s\n[ChotuApp Groceries] [09:06:31] HTTP END status=200 elapsed=0.6s bytes=365165 https://www.naheed.pk/green-shield-anti-bacterial-floor-surface-wipes-xl-24-s\n[ChotuApp Groceries] GROCERY INCOMPLETE: https://www.naheed.pk/green-shield-anti-bacterial-floor-surface-wipes-xl-24-s; Requested product type absent or conflicting across Naheed listings; source retained for review\n[ChotuApp Groceries] [09:06:32] STAGE: Grocery source product pages\n[ChotuApp Groceries] [09:06:32] HTTP START attempt=1 https://www.naheed.pk/astonish-window-glass-cleaner-trigger-750ml\n[ChotuApp Groceries] [09:06:33] HTTP END status=200 elapsed=0.4s bytes=353639 https://www.naheed.pk/astonish-window-glass-cleaner-trigger-750ml\n[ChotuApp Groceries] GROCERY PRODUCTS: 3006/12860 checked; 1795 complete available products\n[ChotuApp Groceries] [09:06:34] STAGE: Grocery source product pages\n[ChotuApp Groceries] [09:06:34] HTTP START attempt=1 https://www.naheed.pk/dettol-multi-purpose-citrus-cleaner-mega-saver-pack-1000ml\n[ChotuApp Groceries] [09:06:34] HTTP END status=200 elapsed=0.5s bytes=354859 https://www.naheed.pk/dettol-multi-purpose-citrus-cleaner-mega-saver-pack-1000ml\n[ChotuApp Groceries] GROCERY INCOMPLETE: https://www.naheed.pk/dettol-multi-purpose-citrus-cleaner-mega-saver-pack-1000ml; Requested product type absent or conflicting across Naheed listings; source retained for review\n[ChotuApp Groceries] [09:06:35] STAGE: Grocery source product pages\n[ChotuApp Groceries] [09:06:35] HTTP START attempt=1 https://www.naheed.pk/harpic-active-fresh-caribbean-paradise-toilet-block-6-s\n[ChotuApp Groceries] [09:06:36] HTTP END status=200 elapsed=0.4s bytes=354174 https://www.naheed.pk/harpic-active-fresh-caribbean-paradise-toilet-block-6-s\n[ChotuApp Groceries] GROCERY INCOMPLETE: https://www.naheed.pk/harpic-active-fresh-caribbean-paradise-toilet-block-6-s; Requested product type absent or conflicting across Naheed listings; source retained for review\n[ChotuApp Groceries] [09:06:37] STAGE: Grocery source product pages\n[ChotuApp Groceries] [09:06:37] HTTP START attempt=1 https://www.naheed.pk/tide-dark-colour-protection-power-gel-1-85ltr\n[ChotuApp Groceries] [09:06:37] HTTP END status=200 elapsed=0.1s bytes=351129 https://www.naheed.pk/tide-dark-colour-protection-power-gel-1-85ltr\n[ChotuApp Groceries] GROCERY INCOMPLETE: https://www.naheed.pk/tide-dark-colour-protection-power-gel-1-85ltr; Requested product type absent or conflicting across Naheed listings; source retained for review\n[ChotuApp Groceries] [09:06:38] STAGE: Grocery source product pages\n[ChotuApp Groceries] [09:06:38] HTTP START attempt=1 https://www.naheed.pk/domex-original-toilet-expert-blue-730ml\n[ChotuApp Groceries] [09:06:39] HTTP END status=200 elapsed=0.4s bytes=352931 https://www.naheed.pk/domex-original-toilet-expert-blue-730ml\n[ChotuApp Groceries] GROCERY INCOMPLETE: https://www.naheed.pk/domex-original-toilet-expert-blue-730ml; Requested product type absent or conflicting across Naheed listings; source retained for review\n[ChotuApp Groceries] [09:06:40] STAGE: Grocery source product pages\n[ChotuApp Groceries] [09:06:40] HTTP START attempt=1 https://www.naheed.pk/spontex-sponge-cloths-3-pack\n[ChotuApp Groceries] [09:06:40] HTTP END status=200 elapsed=0.3s bytes=354747 https://www.naheed.pk/spontex-sponge-cloths-3-pack\n[ChotuApp Groceries] GROCERY INCOMPLETE: https://www.naheed.pk/spontex-sponge-cloths-3-pack; Requested product type absent or conflicting across Naheed listings; source retained for review\n[ChotuApp Groceries] [09:06:41] STAGE: Grocery source product pages\n[ChotuApp Groceries] [09:06:41] HTTP START attempt=1 https://www.naheed.pk/spontex-microfiber-mop-refill\n[ChotuApp Groceries] [09:06:42] HTTP END status=200 elapsed=0.1s bytes=351993 https://www.naheed.pk/spontex-microfiber-mop-refill\n[ChotuApp Groceries] GROCERY INCOMPLETE: https://www.naheed.pk/spontex-microfiber-mop-refill; Requested product type absent or conflicting across Naheed listings; source retained for review\n[ChotuApp Groceries] [09:06:43] STAGE: Grocery source product pages\n[ChotuApp Groceries] [09:06:43] HTTP START attempt=1 https://www.naheed.pk/vim-2-in-1-dish-wash-long-bar-lemon-pudina-230g\n[ChotuApp Groceries] [09:06:43] HTTP END status=200 elapsed=0.1s bytes=360389 https://www.naheed.pk/vim-2-in-1-dish-wash-long-bar-lemon-pudina-230g\n[ChotuApp Groceries] GROCERY PRODUCTS: 3013/12860 checked; 1796 complete available products\n[ChotuApp Groceries] [09:06:44] STAGE: Grocery source product pages\n[ChotuApp Groceries] [09:06:44] HTTP START attempt=1 https://www.naheed.pk/spontex-scouring-pad\n[ChotuApp Groceries] [09:06:45] HTTP END status=200 elapsed=0.4s bytes=351791 https://www.naheed.pk/spontex-scouring-pad\n[ChotuApp Groceries] GROCERY INCOMPLETE: https://www.naheed.pk/spontex-scouring-pad; Requested product type absent or conflicting across Naheed listings; source retained for review\n[ChotuApp Groceries] [09:06:46] STAGE: Grocery source product pages\n[ChotuApp Groceries] [09:06:46] HTTP START attempt=1 https://www.naheed.pk/clorox-toilet-bowl-cleaner-rain-709ml\n[ChotuApp Groceries] [09:06:46] HTTP END status=200 elapsed=0.4s bytes=353693 https://www.naheed.pk/clorox-toilet-bowl-cleaner-rain-709ml\n[ChotuApp Groceries] GROCERY INCOMPLETE: https://www.naheed.pk/clorox-toilet-bowl-cleaner-rain-709ml; Requested product type absent or conflicting across Naheed listings; source retained for review\n[ChotuApp Groceries] [09:06:47] STAGE: Grocery source product pages\n[ChotuApp Groceries] [09:06:47] HTTP START attempt=1 https://www.naheed.pk/dettol-antibacterial-power-floor-cleaner-citrus-3-liters\n[ChotuApp Groceries] [09:06:48] HTTP END status=200 elapsed=0.4s bytes=363189 https://www.naheed.pk/dettol-antibacterial-power-floor-cleaner-citrus-3-liters\n[ChotuApp Groceries] GROCERY PRODUCTS: 3016/12860 checked; 1797 complete available products\n[ChotuApp Groceries] [09:06:49] STAGE: Grocery source product pages\n[ChotuApp Groceries] [09:06:49] HTTP START attempt=1 https://www.naheed.pk/super-storm-double-action-starch-spray-567gm\n[ChotuApp Groceries] [09:06:49] HTTP END status=200 elapsed=0.4s bytes=362377 https://www.naheed.pk/super-storm-double-action-starch-spray-567gm\n[ChotuApp Groceries] GROCERY INCOMPLETE: https://www.naheed.pk/super-storm-double-action-starch-spray-567gm; Requested product type absent or conflicting across Naheed listings; source retained for review\n[ChotuApp Groceries] [09:06:50] STAGE: Grocery source product pages\n[ChotuApp Groceries] [09:06:50] HTTP START attempt=1 https://www.naheed.pk/lemon-max-power-cleaner-dishwash-with-lemon-juice-790g\n[ChotuApp Groceries] [09:06:51] HTTP END status=200 elapsed=0.3s bytes=352819 https://www.naheed.pk/lemon-max-power-cleaner-dishwash-with-lemon-juice-790g\n[ChotuApp Groceries] GROCERY INCOMPLETE: https://www.naheed.pk/lemon-max-power-cleaner-dishwash-with-lemon-juice-790g; Requested product type absent or conflicting across Naheed listings; source retained for review\n[ChotuApp Groceries] [09:06:52] STAGE: Grocery source product pages\n[ChotuApp Groceries] [09:06:52] HTTP START attempt=1 https://www.naheed.pk/dettol-multi-purpose-floral-cleaner-mega-saver-pack-2x1000ml\n[ChotuApp Groceries] [09:06:52] HTTP END status=200 elapsed=0.4s bytes=354779 https://www.naheed.pk/dettol-multi-purpose-floral-cleaner-mega-saver-pack-2x1000ml\n[ChotuApp Groceries] GROCERY INCOMPLETE: https://www.naheed.pk/dettol-multi-purpose-floral-cleaner-mega-saver-pack-2x1000ml; Requested product type absent or conflicting across Naheed listings; source retained for review\n[ChotuApp Groceries] [09:06:53] STAGE: Grocery source product pages\n[ChotuApp Groceries] [09:06:53] HTTP START attempt=1 https://www.naheed.pk/spontex-microfibre-flat-mop\n[ChotuApp Groceries] [09:06:54] HTTP END status=200 elapsed=0.1s bytes=353470 https://www.naheed.pk/spontex-microfibre-flat-mop\n[ChotuApp Groceries] GROCERY INCOMPLETE: https://www.naheed.pk/spontex-microfibre-flat-mop; Requested product type absent or conflicting across Naheed listings; source retained for review\n[ChotuApp Groceries] [09:06:55] STAGE: Grocery source product pages\n[ChotuApp Groceries] [09:06:55] HTTP START attempt=1 https://www.naheed.pk/max-all-purpose-cleaner-lemon-1-liter\n[ChotuApp Groceries] [09:06:55] HTTP END status=200 elapsed=0.4s bytes=354062 https://www.naheed.pk/max-all-purpose-cleaner-lemon-1-liter\n[ChotuApp Groceries] GROCERY INCOMPLETE: https://www.naheed.pk/max-all-purpose-cleaner-lemon-1-liter; Requested product type absent or conflicting across Naheed listings; source retained for review\n[ChotuApp Groceries] [09:06:56] STAGE: Grocery source product pages\n[ChotuApp Groceries] [09:06:56] HTTP START attempt=1 https://www.naheed.pk/domestos-power-foam-citrus-fresh-toilet-bathroom-cleaner-trigger-650ml\n[ChotuApp Groceries] [09:06:57] HTTP END status=200 elapsed=0.1s bytes=354744 https://www.naheed.pk/domestos-power-foam-citrus-fresh-toilet-bathroom-cleaner-trigger-650ml\n[ChotuApp Groceries] GROCERY PRODUCTS: 3022/12860 checked; 1798 complete available products\n[ChotuApp Groceries] [09:06:58] STAGE: Grocery source product pages\n[ChotuApp Groceries] [09:06:58] HTTP START attempt=1 https://www.naheed.pk/finis-daily-mop-perfumed-white-phenyle-concentrated-1-liter\n[ChotuApp Groceries] [09:06:58] HTTP END status=200 elapsed=0.4s bytes=362791 https://www.naheed.pk/finis-daily-mop-perfumed-white-phenyle-concentrated-1-liter",
+      "store-status.txt": "Updated (UTC): 2026-12-03T09:06:59.550467+00:00\nSaved Excel files: 0\nSaved means exported; review/audit warnings must still be checked.\n\nSAVED FILES\nNone yet.\n\nSTORE STATUS\nChotuApp Groceries: running\n  Stage: Grocery source product pages\n  grocery products: 3016/12860 tasks; sample age 10s\n  ETA unavailable or sample stale; not an overall completion estimate.\n  Last successful HTTP response (UTC): 2026-12-03T09:06:51.283275+00:00",
+      "fetch-log.txt": "[ChotuApp Groceries] GROCERY PRODUCTS: 2978/12860 checked; 1785 complete available products\n[ChotuApp Groceries] [09:05:52] STAGE: Grocery source product pages\n[ChotuApp Groceries] [09:05:52] HTTP START attempt=1 https://www.naheed.pk/fairy-platinum-wild-berry-quick-wash-liquid-820ml\n[ChotuApp Groceries] [09:05:52] HTTP END status=200 elapsed=0.4s bytes=362807 https://www.naheed.pk/fairy-platinum-wild-berry-quick-wash-liquid-820ml\n[ChotuApp Groceries] GROCERY PRODUCTS: 2979/12860 checked; 1786 complete available products\n[ChotuApp Groceries] [09:05:53] STAGE: Grocery source product pages\n[ChotuApp Groceries] [09:05:53] HTTP START attempt=1 https://www.naheed.pk/mr-muscle-platinum-bathroom-cleaner-750ml-trigger\n[ChotuApp Groceries] [09:05:54] HTTP END status=200 elapsed=0.4s bytes=362697 https://www.naheed.pk/mr-muscle-platinum-bathroom-cleaner-750ml-trigger\n[ChotuApp Groceries] GROCERY PRODUCTS: 2980/12860 checked; 1787 complete available products\n[ChotuApp Groceries] [09:05:55] STAGE: Grocery source product pages\n[ChotuApp Groceries] [09:05:55] HTTP START attempt=1 https://www.naheed.pk/domestos-3-in-1-citrus-toilet-block-40gm\n[ChotuApp Groceries] [09:05:55] HTTP END status=200 elapsed=0.1s bytes=350797 https://www.naheed.pk/domestos-3-in-1-citrus-toilet-block-40gm\n[ChotuApp Groceries] GROCERY INCOMPLETE: https://www.naheed.pk/domestos-3-in-1-citrus-toilet-block-40gm; Requested product type absent or conflicting across Naheed listings; source retained for review\n[ChotuApp Groceries] [09:05:56] STAGE: Grocery source product pages\n[ChotuApp Groceries] [09:05:56] HTTP START attempt=1 https://www.naheed.pk/dettol-multi-purpose-aqua-cleaner-1-8-litre\n[ChotuApp Groceries] [09:05:57] HTTP END status=200 elapsed=0.4s bytes=362199 https://www.naheed.pk/dettol-multi-purpose-aqua-cleaner-1-8-litre\n[ChotuApp Groceries] GROCERY INCOMPLETE: https://www.naheed.pk/dettol-multi-purpose-aqua-cleaner-1-8-litre; Requested product type absent or conflicting across Naheed listings; source retained for review\n[ChotuApp Groceries] [09:05:58] STAGE: Grocery source product pages\n[ChotuApp Groceries] [09:05:58] HTTP START attempt=1 https://www.naheed.pk/softline-blue-toilet-block-lemon-50gm-1-s\n[ChotuApp Groceries] [09:05:58] HTTP END status=200 elapsed=0.4s bytes=352296 https://www.naheed.pk/softline-blue-toilet-block-lemon-50gm-1-s\n[ChotuApp Groceries] GROCERY INCOMPLETE: https://www.naheed.pk/softline-blue-toilet-block-lemon-50gm-1-s; Requested product type absent or conflicting across Naheed listings; source retained for review\n[ChotuApp Groceries] [09:05:59] STAGE: Grocery source product pages\n[ChotuApp Groceries] [09:05:59] HTTP START attempt=1 https://www.naheed.pk/johnsons-automatic-toilet-cleaner-block-4x50gm\n[ChotuApp Groceries] [09:06:00] HTTP END status=200 elapsed=0.1s bytes=354212 https://www.naheed.pk/johnsons-automatic-toilet-cleaner-block-4x50gm\n[ChotuApp Groceries] GROCERY PRODUCTS: 2984/12860 checked; 1788 complete available products\n[ChotuApp Groceries] [09:06:01] STAGE: Grocery source product pages\n[ChotuApp Groceries] [09:06:01] HTTP START attempt=1 https://www.naheed.pk/spontex-rust-proof-spiral-1-piece\n[ChotuApp Groceries] [09:06:01] HTTP END status=200 elapsed=0.4s bytes=351927 https://www.naheed.pk/spontex-rust-proof-spiral-1-piece\n[ChotuApp Groceries] GROCERY INCOMPLETE: https://www.naheed.pk/spontex-rust-proof-spiral-1-piece; Requested product type absent or conflicting across Naheed listings; source retained for review\n[ChotuApp Groceries] [09:06:02] STAGE: Grocery source product pages\n[ChotuApp Groceries] [09:06:02] HTTP START attempt=1 https://www.naheed.pk/vim-vinegar-lime-dishwash-liquid-450ml\n[ChotuApp Groceries] [09:06:03] HTTP END status=200 elapsed=0.1s bytes=360644 https://www.naheed.pk/vim-vinegar-lime-dishwash-liquid-450ml\n[ChotuApp Groceries] GROCERY PRODUCTS: 2986/12860 checked; 1789 complete available products\n[ChotuApp Groceries] [09:06:04] STAGE: Grocery source product pages\n[ChotuApp Groceries] [09:06:04] HTTP START attempt=1 https://www.naheed.pk/max-all-purpose-cleaner-rose-1-liter\n[ChotuApp Groceries] [09:06:04] HTTP END status=200 elapsed=0.4s bytes=351455 https://www.naheed.pk/max-all-purpose-cleaner-rose-1-liter\n[ChotuApp Groceries] GROCERY INCOMPLETE: https://www.naheed.pk/max-all-purpose-cleaner-rose-1-liter; Requested product type absent or conflicting across Naheed listings; source retained for review\n[ChotuApp Groceries] [09:06:05] STAGE: Grocery source product pages\n[ChotuApp Groceries] [09:06:05] HTTP START attempt=1 https://www.naheed.pk/max-nail-saver-scrub-with-sponge-1-s\n[ChotuApp Groceries] [09:06:06] HTTP END status=200 elapsed=0.4s bytes=359293 https://www.naheed.pk/max-nail-saver-scrub-with-sponge-1-s\n[ChotuApp Groceries] GROCERY INCOMPLETE: https://www.naheed.pk/max-nail-saver-scrub-with-sponge-1-s; Requested product type absent or conflicting across Naheed listings; source retained for review\n[ChotuApp Groceries] [09:06:07] STAGE: Grocery source product pages\n[ChotuApp Groceries] [09:06:07] HTTP START attempt=1 https://www.naheed.pk/fairy-original-dishwashing-liquid-320ml\n[ChotuApp Groceries] [09:06:07] HTTP END status=200 elapsed=0.5s bytes=361953 https://www.naheed.pk/fairy-original-dishwashing-liquid-320ml\n[ChotuApp Groceries] GROCERY PRODUCTS: 2989/12860 checked; 1790 complete available products\n[ChotuApp Groceries] [09:06:08] STAGE: Grocery source product pages\n[ChotuApp Groceries] [09:06:08] HTTP START attempt=1 https://www.naheed.pk/brasso-metal-polish-175ml\n[ChotuApp Groceries] [09:06:09] HTTP END status=200 elapsed=0.1s bytes=352525 https://www.naheed.pk/brasso-metal-polish-175ml\n[ChotuApp Groceries] GROCERY INCOMPLETE: https://www.naheed.pk/brasso-metal-polish-175ml; Requested product type absent or conflicting across Naheed listings; source retained for review\n[ChotuApp Groceries] [09:06:10] STAGE: Grocery source product pages\n[ChotuApp Groceries] [09:06:10] HTTP START attempt=1 https://www.naheed.pk/dettol-antibacterial-power-floor-cleaner-floral-3-liters\n[ChotuApp Groceries] [09:06:10] HTTP END status=200 elapsed=0.4s bytes=363167 https://www.naheed.pk/dettol-antibacterial-power-floor-cleaner-floral-3-liters\n[ChotuApp Groceries] GROCERY PRODUCTS: 2991/12860 checked; 1791 complete available products\n[ChotuApp Groceries] [09:06:11] STAGE: Grocery source product pages\n[ChotuApp Groceries] [09:06:11] HTTP START attempt=1 https://www.naheed.pk/domestos-3in1-power-toilet-rim-ocean-35gm\n[ChotuApp Groceries] [09:06:12] HTTP END status=200 elapsed=0.4s bytes=352481 https://www.naheed.pk/domestos-3in1-power-toilet-rim-ocean-35gm\n[ChotuApp Groceries] GROCERY INCOMPLETE: https://www.naheed.pk/domestos-3in1-power-toilet-rim-ocean-35gm; Requested product type absent or conflicting across Naheed listings; source retained for review\n[ChotuApp Groceries] [09:06:13] STAGE: Grocery source product pages\n[ChotuApp Groceries] [09:06:13] HTTP START attempt=1 https://www.naheed.pk/green-shield-anti-bacterial-household-surface-wipes-70-pack\n[ChotuApp Groceries] [09:06:13] HTTP END status=200 elapsed=0.4s bytes=364608 https://www.naheed.pk/green-shield-anti-bacterial-household-surface-wipes-70-pack\n[ChotuApp Groceries] GROCERY INCOMPLETE: https://www.naheed.pk/green-shield-anti-bacterial-household-surface-wipes-70-pack; Requested product type absent or conflicting across Naheed listings; source retained for review\n[ChotuApp Groceries] [09:06:14] STAGE: Grocery source product pages\n[ChotuApp Groceries] [09:06:14] HTTP START attempt=1 https://www.naheed.pk/max-5-flush-citurs-sparkle-toilet-rim-block-2x45gm\n[ChotuApp Groceries] [09:06:15] HTTP END status=200 elapsed=0.4s bytes=359950 https://www.naheed.pk/max-5-flush-citurs-sparkle-toilet-rim-block-2x45gm\n[ChotuApp Groceries] GROCERY INCOMPLETE: https://www.naheed.pk/max-5-flush-citurs-sparkle-toilet-rim-block-2x45gm; Requested product type absent or conflicting across Naheed listings; source retained for review\n[ChotuApp Groceries] [09:06:16] STAGE: Grocery source product pages\n[ChotuApp Groceries] [09:06:16] HTTP START attempt=1 https://www.naheed.pk/vim-dish-washing-powder-with-lemon-bag-400g\n[ChotuApp Groceries] [09:06:16] HTTP END status=200 elapsed=0.4s bytes=367422 https://www.naheed.pk/vim-dish-washing-powder-with-lemon-bag-400g\n[ChotuApp Groceries] GROCERY PRODUCTS: 2995/12860 checked; 1792 complete available products\n[ChotuApp Groceries] [09:06:17] STAGE: Grocery source product pages\n[ChotuApp Groceries] [09:06:17] HTTP START attempt=1 https://www.naheed.pk/finish-rinse-shine-aid-active-spotty-glasses-80-washes-400ml\n[ChotuApp Groceries] [09:06:18] HTTP END status=200 elapsed=0.1s bytes=352267 https://www.naheed.pk/finish-rinse-shine-aid-active-spotty-glasses-80-washes-400ml\n[ChotuApp Groceries] GROCERY INCOMPLETE: https://www.naheed.pk/finish-rinse-shine-aid-active-spotty-glasses-80-washes-400ml; Requested product type absent or conflicting across Naheed listings; source retained for review\n[ChotuApp Groceries] [09:06:19] STAGE: Grocery source product pages\n[ChotuApp Groceries] [09:06:19] HTTP START attempt=1 https://www.naheed.pk/harpic-fresh-limescale-remover-gel-750ml\n[ChotuApp Groceries] [09:06:19] HTTP END status=200 elapsed=0.4s bytes=360622 https://www.naheed.pk/harpic-fresh-limescale-remover-gel-750ml\n[ChotuApp Groceries] GROCERY INCOMPLETE: https://www.naheed.pk/harpic-fresh-limescale-remover-gel-750ml; Requested product type absent or conflicting across Naheed listings; source retained for review\n[ChotuApp Groceries] [09:06:20] STAGE: Grocery source product pages\n[ChotuApp Groceries] [09:06:20] HTTP START attempt=1 https://www.naheed.pk/harpic-power-plus-original-700ml-bathroom-cleaner-floral-450ml-save-100\n[ChotuApp Groceries] [09:06:21] HTTP END status=200 elapsed=0.4s bytes=353647 https://www.naheed.pk/harpic-power-plus-original-700ml-bathroom-cleaner-floral-450ml-save-100\n[ChotuApp Groceries] GROCERY PRODUCTS: 2998/12860 checked; 1793 complete available products\n[ChotuApp Groceries] [09:06:22] STAGE: Grocery source product pages\n[ChotuApp Groceries] [09:06:22] HTTP START attempt=1 https://www.naheed.pk/sufi-safon-dish-washing-paste-200gm\n[ChotuApp Groceries] [09:06:22] HTTP END status=200 elapsed=0.4s bytes=360932 https://www.naheed.pk/sufi-safon-dish-washing-paste-200gm\n[ChotuApp Groceries] GROCERY INCOMPLETE: https://www.naheed.pk/sufi-safon-dish-washing-paste-200gm; Requested product type absent or conflicting across Naheed listings; source retained for review\n[ChotuApp Groceries] [09:06:23] STAGE: Grocery source product pages\n[ChotuApp Groceries] [09:06:23] HTTP START attempt=1 https://www.naheed.pk/lemon-max-liquid-pouch-450ml\n[ChotuApp Groceries] [09:06:24] HTTP END status=200 elapsed=0.4s bytes=356552 https://www.naheed.pk/lemon-max-liquid-pouch-450ml\n[ChotuApp Groceries] GROCERY INCOMPLETE: https://www.naheed.pk/lemon-max-liquid-pouch-450ml; Requested product type absent or conflicting across Naheed listings; source retained for review\n[ChotuApp Groceries] [09:06:25] STAGE: Grocery source product pages\n[ChotuApp Groceries] [09:06:25] HTTP START attempt=1 https://www.naheed.pk/robin-bleach-lemon-1ltr\n[ChotuApp Groceries] [09:06:25] HTTP END status=200 elapsed=0.1s bytes=353852 https://www.naheed.pk/robin-bleach-lemon-1ltr\n[ChotuApp Groceries] GROCERY PRODUCTS: 3001/12860 checked; 1794 complete available products\n[ChotuApp Groceries] [09:06:26] STAGE: Grocery source product pages\n[ChotuApp Groceries] [09:06:26] HTTP START attempt=1 https://www.naheed.pk/tyfon-white-phenyle-concentrated-225ml\n[ChotuApp Groceries] [09:06:27] HTTP END status=200 elapsed=0.4s bytes=353142 https://www.naheed.pk/tyfon-white-phenyle-concentrated-225ml\n[ChotuApp Groceries] GROCERY INCOMPLETE: https://www.naheed.pk/tyfon-white-phenyle-concentrated-225ml; Requested product type absent or conflicting across Naheed listings; source retained for review\n[ChotuApp Groceries] [09:06:28] STAGE: Grocery source product pages\n[ChotuApp Groceries] [09:06:28] HTTP START attempt=1 https://www.naheed.pk/domestos-white-rose-yea-tree-oil-toilet-block-55gm\n[ChotuApp Groceries] [09:06:28] HTTP END status=200 elapsed=0.4s bytes=353790 https://www.naheed.pk/domestos-white-rose-yea-tree-oil-toilet-block-55gm\n[ChotuApp Groceries] GROCERY INCOMPLETE: https://www.naheed.pk/domestos-white-rose-yea-tree-oil-toilet-block-55gm; Requested product type absent or conflicting across Naheed listings; source retained for review\n[ChotuApp Groceries] [09:06:29] STAGE: Grocery source product pages\n[ChotuApp Groceries] [09:06:29] HTTP START attempt=1 https://www.naheed.pk/the-star-drops-pink-stuff-disinfectant-cleaner-trigger-850ml\n[ChotuApp Groceries] [09:06:30] HTTP END status=200 elapsed=0.4s bytes=355516 https://www.naheed.pk/the-star-drops-pink-stuff-disinfectant-cleaner-trigger-850ml\n[ChotuApp Groceries] GROCERY INCOMPLETE: https://www.naheed.pk/the-star-drops-pink-stuff-disinfectant-cleaner-trigger-850ml; Requested product type absent or conflicting across Naheed listings; source retained for review\n[ChotuApp Groceries] [09:06:31] STAGE: Grocery source product pages\n[ChotuApp Groceries] [09:06:31] HTTP START attempt=1 https://www.naheed.pk/green-shield-anti-bacterial-floor-surface-wipes-xl-24-s\n[ChotuApp Groceries] [09:06:31] HTTP END status=200 elapsed=0.6s bytes=365165 https://www.naheed.pk/green-shield-anti-bacterial-floor-surface-wipes-xl-24-s\n[ChotuApp Groceries] GROCERY INCOMPLETE: https://www.naheed.pk/green-shield-anti-bacterial-floor-surface-wipes-xl-24-s; Requested product type absent or conflicting across Naheed listings; source retained for review\n[ChotuApp Groceries] [09:06:32] STAGE: Grocery source product pages\n[ChotuApp Groceries] [09:06:32] HTTP START attempt=1 https://www.naheed.pk/astonish-window-glass-cleaner-trigger-750ml\n[ChotuApp Groceries] [09:06:33] HTTP END status=200 elapsed=0.4s bytes=353639 https://www.naheed.pk/astonish-window-glass-cleaner-trigger-750ml\n[ChotuApp Groceries] GROCERY PRODUCTS: 3006/12860 checked; 1795 complete available products\n[ChotuApp Groceries] [09:06:34] STAGE: Grocery source product pages\n[ChotuApp Groceries] [09:06:34] HTTP START attempt=1 https://www.naheed.pk/dettol-multi-purpose-citrus-cleaner-mega-saver-pack-1000ml\n[ChotuApp Groceries] [09:06:34] HTTP END status=200 elapsed=0.5s bytes=354859 https://www.naheed.pk/dettol-multi-purpose-citrus-cleaner-mega-saver-pack-1000ml\n[ChotuApp Groceries] GROCERY INCOMPLETE: https://www.naheed.pk/dettol-multi-purpose-citrus-cleaner-mega-saver-pack-1000ml; Requested product type absent or conflicting across Naheed listings; source retained for review\n[ChotuApp Groceries] [09:06:35] STAGE: Grocery source product pages\n[ChotuApp Groceries] [09:06:35] HTTP START attempt=1 https://www.naheed.pk/harpic-active-fresh-caribbean-paradise-toilet-block-6-s\n[ChotuApp Groceries] [09:06:36] HTTP END status=200 elapsed=0.4s bytes=354174 https://www.naheed.pk/harpic-active-fresh-caribbean-paradise-toilet-block-6-s\n[ChotuApp Groceries] GROCERY INCOMPLETE: https://www.naheed.pk/harpic-active-fresh-caribbean-paradise-toilet-block-6-s; Requested product type absent or conflicting across Naheed listings; source retained for review\n[ChotuApp Groceries] [09:06:37] STAGE: Grocery source product pages\n[ChotuApp Groceries] [09:06:37] HTTP START attempt=1 https://www.naheed.pk/tide-dark-colour-protection-power-gel-1-85ltr\n[ChotuApp Groceries] [09:06:37] HTTP END status=200 elapsed=0.1s bytes=351129 https://www.naheed.pk/tide-dark-colour-protection-power-gel-1-85ltr\n[ChotuApp Groceries] GROCERY INCOMPLETE: https://www.naheed.pk/tide-dark-colour-protection-power-gel-1-85ltr; Requested product type absent or conflicting across Naheed listings; source retained for review\n[ChotuApp Groceries] [09:06:38] STAGE: Grocery source product pages\n[ChotuApp Groceries] [09:06:38] HTTP START attempt=1 https://www.naheed.pk/domex-original-toilet-expert-blue-730ml\n[ChotuApp Groceries] [09:06:39] HTTP END status=200 elapsed=0.4s bytes=352931 https://www.naheed.pk/domex-original-toilet-expert-blue-730ml\n[ChotuApp Groceries] GROCERY INCOMPLETE: https://www.naheed.pk/domex-original-toilet-expert-blue-730ml; Requested product type absent or conflicting across Naheed listings; source retained for review\n[ChotuApp Groceries] [09:06:40] STAGE: Grocery source product pages\n[ChotuApp Groceries] [09:06:40] HTTP START attempt=1 https://www.naheed.pk/spontex-sponge-cloths-3-pack\n[ChotuApp Groceries] [09:06:40] HTTP END status=200 elapsed=0.3s bytes=354747 https://www.naheed.pk/spontex-sponge-cloths-3-pack\n[ChotuApp Groceries] GROCERY INCOMPLETE: https://www.naheed.pk/spontex-sponge-cloths-3-pack; Requested product type absent or conflicting across Naheed listings; source retained for review\n[ChotuApp Groceries] [09:06:41] STAGE: Grocery source product pages\n[ChotuApp Groceries] [09:06:41] HTTP START attempt=1 https://www.naheed.pk/spontex-microfiber-mop-refill\n[ChotuApp Groceries] [09:06:42] HTTP END status=200 elapsed=0.1s bytes=351993 https://www.naheed.pk/spontex-microfiber-mop-refill\n[ChotuApp Groceries] GROCERY INCOMPLETE: https://www.naheed.pk/spontex-microfiber-mop-refill; Requested product type absent or conflicting across Naheed listings; source retained for review\n[ChotuApp Groceries] [09:06:43] STAGE: Grocery source product pages\n[ChotuApp Groceries] [09:06:43] HTTP START attempt=1 https://www.naheed.pk/vim-2-in-1-dish-wash-long-bar-lemon-pudina-230g\n[ChotuApp Groceries] [09:06:43] HTTP END status=200 elapsed=0.1s bytes=360389 https://www.naheed.pk/vim-2-in-1-dish-wash-long-bar-lemon-pudina-230g\n[ChotuApp Groceries] GROCERY PRODUCTS: 3013/12860 checked; 1796 complete available products\n[ChotuApp Groceries] [09:06:44] STAGE: Grocery source product pages\n[ChotuApp Groceries] [09:06:44] HTTP START attempt=1 https://www.naheed.pk/spontex-scouring-pad\n[ChotuApp Groceries] [09:06:45] HTTP END status=200 elapsed=0.4s bytes=351791 https://www.naheed.pk/spontex-scouring-pad\n[ChotuApp Groceries] GROCERY INCOMPLETE: https://www.naheed.pk/spontex-scouring-pad; Requested product type absent or conflicting across Naheed listings; source retained for review\n[ChotuApp Groceries] [09:06:46] STAGE: Grocery source product pages\n[ChotuApp Groceries] [09:06:46] HTTP START attempt=1 https://www.naheed.pk/clorox-toilet-bowl-cleaner-rain-709ml\n[ChotuApp Groceries] [09:06:46] HTTP END status=200 elapsed=0.4s bytes=353693 https://www.naheed.pk/clorox-toilet-bowl-cleaner-rain-709ml\n[ChotuApp Groceries] GROCERY INCOMPLETE: https://www.naheed.pk/clorox-toilet-bowl-cleaner-rain-709ml; Requested product type absent or conflicting across Naheed listings; source retained for review\n[ChotuApp Groceries] [09:06:47] STAGE: Grocery source product pages\n[ChotuApp Groceries] [09:06:47] HTTP START attempt=1 https://www.naheed.pk/dettol-antibacterial-power-floor-cleaner-citrus-3-liters\n[ChotuApp Groceries] [09:06:48] HTTP END status=200 elapsed=0.4s bytes=363189 https://www.naheed.pk/dettol-antibacterial-power-floor-cleaner-citrus-3-liters\n[ChotuApp Groceries] GROCERY PRODUCTS: 3016/12860 checked; 1797 complete available products\n[ChotuApp Groceries] [09:06:49] STAGE: Grocery source product pages\n[ChotuApp Groceries] [09:06:49] HTTP START attempt=1 https://www.naheed.pk/super-storm-double-action-starch-spray-567gm\n[ChotuApp Groceries] [09:06:49] HTTP END status=200 elapsed=0.4s bytes=362377 https://www.naheed.pk/super-storm-double-action-starch-spray-567gm\n[ChotuApp Groceries] GROCERY INCOMPLETE: https://www.naheed.pk/super-storm-double-action-starch-spray-567gm; Requested product type absent or conflicting across Naheed listings; source retained for review\n[ChotuApp Groceries] [09:06:50] STAGE: Grocery source product pages\n[ChotuApp Groceries] [09:06:50] HTTP START attempt=1 https://www.naheed.pk/lemon-max-power-cleaner-dishwash-with-lemon-juice-790g\n[ChotuApp Groceries] [09:06:51] HTTP END status=200 elapsed=0.3s bytes=352819 https://www.naheed.pk/lemon-max-power-cleaner-dishwash-with-lemon-juice-790g\n[ChotuApp Groceries] GROCERY INCOMPLETE: https://www.naheed.pk/lemon-max-power-cleaner-dishwash-with-lemon-juice-790g; Requested product type absent or conflicting across Naheed listings; source retained for review\n[ChotuApp Groceries] [09:06:52] STAGE: Grocery source product pages\n[ChotuApp Groceries] [09:06:52] HTTP START attempt=1 https://www.naheed.pk/dettol-multi-purpose-floral-cleaner-mega-saver-pack-2x1000ml\n[ChotuApp Groceries] [09:06:52] HTTP END status=200 elapsed=0.4s bytes=354779 https://www.naheed.pk/dettol-multi-purpose-floral-cleaner-mega-saver-pack-2x1000ml\n[ChotuApp Groceries] GROCERY INCOMPLETE: https://www.naheed.pk/dettol-multi-purpose-floral-cleaner-mega-saver-pack-2x1000ml; Requested product type absent or conflicting across Naheed listings; source retained for review\n[ChotuApp Groceries] [09:06:53] STAGE: Grocery source product pages\n[ChotuApp Groceries] [09:06:53] HTTP START attempt=1 https://www.naheed.pk/spontex-microfibre-flat-mop\n[ChotuApp Groceries] [09:06:54] HTTP END status=200 elapsed=0.1s bytes=353470 https://www.naheed.pk/spontex-microfibre-flat-mop\n[ChotuApp Groceries] GROCERY INCOMPLETE: https://www.naheed.pk/spontex-microfibre-flat-mop; Requested product type absent or conflicting across Naheed listings; source retained for review\n[ChotuApp Groceries] [09:06:55] STAGE: Grocery source product pages\n[ChotuApp Groceries] [09:06:55] HTTP START attempt=1 https://www.naheed.pk/max-all-purpose-cleaner-lemon-1-liter\n[ChotuApp Groceries] [09:06:55] HTTP END status=200 elapsed=0.4s bytes=354062 https://www.naheed.pk/max-all-purpose-cleaner-lemon-1-liter\n[ChotuApp Groceries] GROCERY INCOMPLETE: https://www.naheed.pk/max-all-purpose-cleaner-lemon-1-liter; Requested product type absent or conflicting across Naheed listings; source retained for review\n[ChotuApp Groceries] [09:06:56] STAGE: Grocery source product pages\n[ChotuApp Groceries] [09:06:56] HTTP START attempt=1 https://www.naheed.pk/domestos-power-foam-citrus-fresh-toilet-bathroom-cleaner-trigger-650ml\n[ChotuApp Groceries] [09:06:57] HTTP END status=200 elapsed=0.1s bytes=354744 https://www.naheed.pk/domestos-power-foam-citrus-fresh-toilet-bathroom-cleaner-trigger-650ml\n[ChotuApp Groceries] GROCERY PRODUCTS: 3022/12860 checked; 1798 complete available products\n[ChotuApp Groceries] [09:06:58] STAGE: Grocery source product pages\n[ChotuApp Groceries] [09:06:58] HTTP START attempt=1 https://www.naheed.pk/finis-daily-mop-perfumed-white-phenyle-concentrated-1-liter\n[ChotuApp Groceries] [09:06:58] HTTP END status=200 elapsed=0.4s bytes=362791 https://www.naheed.pk/finis-daily-mop-perfumed-white-phenyle-concentrated-1-liter"
+    }
+  ]
+}
