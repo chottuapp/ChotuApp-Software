@@ -18,6 +18,32 @@ from woocommerce_source_support import export
 
 ROOT = Path(__file__).resolve().parents[1]
 UPDATE_INTERVAL_SECONDS = 30 * 60
+TEMPLATE = ROOT / 'importer-files/ChotuApp_Groceries_Template.xlsx'
+LIVE_FILENAME = f'{STORE} - Live Progress.xlsx'
+
+
+def drive_destination(stage):
+    folder = load_config()['destination_folder']
+    if not folder or any(mark in folder for mark in '/'+chr(92)+':'):
+        raise ValueError('Invalid Drive destination')
+    cfg = stage / 'rclone.conf'
+    cfg.write_text(config_text(os.environ['CHOTU_DRIVE_RCLONE_CONFIG']), encoding='utf-8')
+    cfg.chmod(0o600)
+    return cfg, 'chotudrive:' + folder
+
+
+def seed_template(data):
+    marker = data / 'grocery-live-template-ready.json'
+    if marker.exists():
+        return
+    with tempfile.TemporaryDirectory() as directory:
+        stage = Path(directory)
+        cfg, remote = drive_destination(stage)
+        # The stable progress workbook starts from the approved blank template.
+        # Existing audited rows may already be present after a checkpoint resume.
+        drive_command(cfg, 'copyto', str(TEMPLATE), remote + '/' + LIVE_FILENAME, '--ignore-existing')
+    atomic_json(marker, {'file_name': LIVE_FILENAME})
+    print('Grocery live progress template available on Drive', flush=True)
 
 
 def audit_preview(source, output, codes, stage):
@@ -47,6 +73,7 @@ def deliver(data):
     source_state = data / 'grocery-live-source.json'
     receipt = data / 'grocery-live-delivery.json'
     if not source_state.exists():
+        seed_template(data)
         return
     try:
         previous = json.loads(receipt.read_text())
@@ -62,10 +89,6 @@ def deliver(data):
     run_id = os.environ['GITHUB_RUN_ID']
     if not run_id.isascii() or not run_id.isdecimal():
         raise ValueError('Expected numeric GitHub run identity')
-    config = load_config()
-    folder = config['destination_folder']
-    if not folder or any(mark in folder for mark in '/\\:'):
-        raise ValueError('Invalid Drive destination')
     rows = json.loads(payload)
     codes = json.loads((ROOT / 'cloud/confirmed-shop-codes.json').read_text())
     with tempfile.TemporaryDirectory() as directory:
@@ -77,24 +100,22 @@ def deliver(data):
             raise ValueError('Empty or duplicate grocery progress product identities')
         g = runpy.run_path(str(ROOT / 'main.py'), run_name='chotu_grocery_preview')
         g.update(OUT=stage / 'raw', _chotu_wait=lambda: None)
-        export(g, BASE, STORE, ROOT / 'importer-files/ChotuApp_Groceries_Template.xlsx', lambda _: None,
+        export(g, BASE, STORE, TEMPLATE, lambda _: None,
                provider=provider)
         source = g['OUT'] / (STORE + ' - REFRESH REVIEW.xlsx')
         write_grocery_metadata(source, g, provider)
-        name = f'{STORE} - Live Progress {run_id}.xlsx'
+        name = LIVE_FILENAME
         checked, report = audit_preview(source, stage / 'checked' / name, codes, stage)
         if checked is None:
             print('Grocery live preview: no fully audited rows ready', flush=True)
             return
-        cfg = stage / 'rclone.conf'
-        cfg.write_text(config_text(os.environ['CHOTU_DRIVE_RCLONE_CONFIG']), encoding='utf-8')
-        cfg.chmod(0o600)
-        remote = 'chotudrive:' + folder + '/ChotuApp Groceries - Live Progress'
-        incoming = remote + '/.incoming-' + run_id
+        cfg, remote = drive_destination(stage)
+        incoming = remote + '/.grocery-live-incoming-' + run_id
         drive_command(cfg, 'copyto', str(checked), incoming + '/' + name, '--checksum')
         drive_command(cfg, 'check', str(checked.parent), incoming, '--include', name, '--one-way')
         drive_command(cfg, 'copyto', incoming + '/' + name, remote + '/' + name, '--checksum')
         drive_command(cfg, 'check', str(checked.parent), remote, '--include', name, '--one-way')
+        atomic_json(data / 'grocery-live-template-ready.json', {'file_name': LIVE_FILENAME})
         atomic_json(receipt, {'source_sha256': digest, 'attempt_epoch': time.time(),
                               'products': report['products_checked'], 'workbook_sha256': report['workbook_sha256']})
         print(f'Grocery live preview verified on Drive: {report["products_checked"]} products', flush=True)
