@@ -125,9 +125,14 @@ jobs:
       - name: Start continuous fetching on the cloud runner
         id: launch
         run: python cloud/background_run.py start .cloud-data
+      - name: Install verified Drive client for the grocery progress file
+        if: endsWith(env.CLOUD_RUNNER_GROUP, '-naheed-categories')
+        continue-on-error: true
+        run: bash cloud/install_verified_rclone.sh
       - name: Live progress, logs and completed-file uploads
         env:
           GH_TOKEN: ${{ github.token }}
+          CHOTU_DRIVE_RCLONE_CONFIG: ${{ endsWith(env.CLOUD_RUNNER_GROUP, '-naheed-categories') && secrets.CHOTU_DRIVE_RCLONE_CONFIG || '' }}
         uses: ./.github/actions/monitor-cloud
       - name: Fetch result
         if: always() && steps.launch.outcome == 'success'

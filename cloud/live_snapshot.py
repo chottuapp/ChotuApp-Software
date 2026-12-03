@@ -90,6 +90,14 @@ def wait_and_snapshot(data,seconds=300):
         except (OSError,ValueError,KeyError):pass
         time.sleep(min(2,max(0,deadline-time.monotonic())))
     result=snapshot(data)
+    if os.environ.get('CLOUD_RUNNER_GROUP','').endswith('-naheed-categories') and os.environ.get('CHOTU_DRIVE_RCLONE_CONFIG'):
+        try:
+            from grocery_live_delivery import deliver
+            deliver(data)
+        except Exception as exc:
+            # A failed preview must leave both the running fetch and final file alone.
+            from diagnostics import redact
+            print('Grocery live preview pending: '+redact(str(exc))[:400],flush=True)
     print('Live snapshot:',json.dumps(result),flush=True)
     state=saved_state(data)
     for site in state.get('sites',[]):print(site.get('name','Store')+': '+str(site.get('status'))+' — '+str(site.get('progress',0))+'%',flush=True)
