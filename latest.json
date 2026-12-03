@@ -1,28 +1,30 @@
 {
   "schema_version": 1,
-  "generated_utc": "2026-12-03T14:23:01.580117+00:00",
-  "run_id": "47074871147",
+  "generated_utc": "2026-12-03T17:41:51.337546+00:00",
+  "run_id": "47126128781",
   "attempt": "1",
   "source_commit": "319886111ce6156636ae1772d9c16922f4a3c507",
-  "status": "incomplete",
+  "status": "complete",
   "checkpoint_saved": true,
   "python": "3.12.16",
-  "elapsed_seconds": 18001.6,
+  "elapsed_seconds": 11196.3,
   "stores": [
     {
       "name": "ChotuApp Groceries",
-      "status": "pending",
-      "review_required": false,
+      "status": "done",
+      "review_required": true,
       "issue_codes": [
         "SCHEMA_CHECK",
         "WEBSITE_ORDER_UNVERIFIED"
       ],
       "software_revision": "92a6f6d8ef38e62b",
+      "products": 5888,
+      "variants": 5888,
       "http_statuses": {
-        "200": 8617
+        "200": 868
       },
-      "network_seconds": 4518.7,
-      "max_response_seconds": 65.0,
+      "network_seconds": 397.8,
+      "max_response_seconds": 1.3,
       "cache_events": 0
     }
   ]
