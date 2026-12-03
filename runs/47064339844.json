@@ -1,0 +1,233 @@
+{
+  "run_id": "47064339844",
+  "checked_utc": "2026-12-03T08:12:12.930336+00:00",
+  "targets": [
+    {
+      "target": "47062631283",
+      "state": {
+        "conclusion": "",
+        "displayTitle": "Automatic continuation of 47053722960",
+        "headSha": "bd67f5abb40730d465585f023a82afb4553fae8f",
+        "jobs": [
+          {
+            "completedAt": "0001-01-01T00:00:00Z",
+            "conclusion": "",
+            "databaseId": 144101693140,
+            "name": "fetch",
+            "startedAt": "2026-12-03T08:00:19Z",
+            "status": "in_progress",
+            "steps": [
+              {
+                "completedAt": "2026-12-03T08:00:21Z",
+                "conclusion": "success",
+                "name": "Set up job",
+                "number": 1,
+                "startedAt": "2026-12-03T08:00:20Z",
+                "status": "completed"
+              },
+              {
+                "completedAt": "2026-12-03T08:00:30Z",
+                "conclusion": "success",
+                "name": "Run actions/checkout@v4",
+                "number": 2,
+                "startedAt": "2026-12-03T08:00:21Z",
+                "status": "completed"
+              },
+              {
+                "completedAt": "2026-12-03T08:00:30Z",
+                "conclusion": "success",
+                "name": "Run actions/setup-python@v5",
+                "number": 3,
+                "startedAt": "2026-12-03T08:00:30Z",
+                "status": "completed"
+              },
+              {
+                "completedAt": "2026-12-03T08:00:38Z",
+                "conclusion": "success",
+                "name": "Install extraction dependencies",
+                "number": 4,
+                "startedAt": "2026-12-03T08:00:30Z",
+                "status": "completed"
+              },
+              {
+                "completedAt": "2026-12-03T08:00:44Z",
+                "conclusion": "success",
+                "name": "Verify standalone continuation and owner-policy guards",
+                "number": 5,
+                "startedAt": "2026-12-03T08:00:38Z",
+                "status": "completed"
+              },
+              {
+                "completedAt": "2026-12-03T08:00:48Z",
+                "conclusion": "success",
+                "name": "Restore optional saved run",
+                "number": 6,
+                "startedAt": "2026-12-03T08:00:44Z",
+                "status": "completed"
+              },
+              {
+                "completedAt": "2026-12-03T08:00:48Z",
+                "conclusion": "skipped",
+                "name": "Install Czone browser fallback when needed",
+                "number": 7,
+                "startedAt": "2026-12-03T08:00:48Z",
+                "status": "completed"
+              },
+              {
+                "completedAt": "2026-12-03T08:01:20Z",
+                "conclusion": "success",
+                "name": "Install grocery public storefront renderer when needed",
+                "number": 8,
+                "startedAt": "2026-12-03T08:00:48Z",
+                "status": "completed"
+              },
+              {
+                "completedAt": "2026-12-03T08:01:20Z",
+                "conclusion": "skipped",
+                "name": "Install meat public storefront renderer when needed",
+                "number": 9,
+                "startedAt": "2026-12-03T08:01:20Z",
+                "status": "completed"
+              },
+              {
+                "completedAt": "2026-12-03T08:01:20Z",
+                "conclusion": "skipped",
+                "name": "Install Axis public JS renderer when needed",
+                "number": 10,
+                "startedAt": "2026-12-03T08:01:20Z",
+                "status": "completed"
+              },
+              {
+                "completedAt": "2026-12-03T08:01:20Z",
+                "conclusion": "success",
+                "name": "Start continuous fetching on the cloud runner",
+                "number": 11,
+                "startedAt": "2026-12-03T08:01:20Z",
+                "status": "completed"
+              },
+              {
+                "completedAt": "2026-12-03T08:01:21Z",
+                "conclusion": "success",
+                "name": "Install verified Drive client for the grocery progress file",
+                "number": 12,
+                "startedAt": "2026-12-03T08:01:20Z",
+                "status": "completed"
+              },
+              {
+                "completedAt": "0001-01-01T00:00:00Z",
+                "conclusion": "",
+                "name": "Live progress, logs and completed-file uploads",
+                "number": 13,
+                "startedAt": "2026-12-03T08:01:21Z",
+                "status": "in_progress"
+              },
+              {
+                "completedAt": "0001-01-01T00:00:00Z",
+                "conclusion": "",
+                "name": "Fetch result",
+                "number": 14,
+                "startedAt": "0001-01-01T00:00:00Z",
+                "status": "pending"
+              },
+              {
+                "completedAt": "0001-01-01T00:00:00Z",
+                "conclusion": "",
+                "name": "Collect diagnostic report even if fetching failed",
+                "number": 15,
+                "startedAt": "0001-01-01T00:00:00Z",
+                "status": "pending"
+              },
+              {
+                "completedAt": "0001-01-01T00:00:00Z",
+                "conclusion": "",
+                "name": "Upload diagnostic report and redacted log",
+                "number": 16,
+                "startedAt": "0001-01-01T00:00:00Z",
+                "status": "pending"
+              },
+              {
+                "completedAt": "0001-01-01T00:00:00Z",
+                "conclusion": "",
+                "name": "Upload Excel files and audits, including completed stores from a partial run",
+                "number": 17,
+                "startedAt": "0001-01-01T00:00:00Z",
+                "status": "pending"
+              },
+              {
+                "completedAt": "0001-01-01T00:00:00Z",
+                "conclusion": "",
+                "name": "Final automated Rule 804 pass for fresh batch",
+                "number": 18,
+                "startedAt": "0001-01-01T00:00:00Z",
+                "status": "pending"
+              },
+              {
+                "completedAt": "0001-01-01T00:00:00Z",
+                "conclusion": "",
+                "name": "Upload automated Rule 804 fresh workbooks",
+                "number": 19,
+                "startedAt": "0001-01-01T00:00:00Z",
+                "status": "pending"
+              },
+              {
+                "completedAt": "0001-01-01T00:00:00Z",
+                "conclusion": "",
+                "name": "Upload saved checkpoint when available",
+                "number": 20,
+                "startedAt": "0001-01-01T00:00:00Z",
+                "status": "pending"
+              },
+              {
+                "completedAt": "0001-01-01T00:00:00Z",
+                "conclusion": "",
+                "name": "Dispatch authorized continuation after verified checkpoint upload",
+                "number": 21,
+                "startedAt": "0001-01-01T00:00:00Z",
+                "status": "pending"
+              },
+              {
+                "completedAt": "0001-01-01T00:00:00Z",
+                "conclusion": "",
+                "name": "Post Live progress, logs and completed-file uploads",
+                "number": 40,
+                "startedAt": "0001-01-01T00:00:00Z",
+                "status": "pending"
+              },
+              {
+                "completedAt": "0001-01-01T00:00:00Z",
+                "conclusion": "",
+                "name": "Post Run actions/setup-python@v5",
+                "number": 41,
+                "startedAt": "0001-01-01T00:00:00Z",
+                "status": "pending"
+              },
+              {
+                "completedAt": "0001-01-01T00:00:00Z",
+                "conclusion": "",
+                "name": "Post Run actions/checkout@v4",
+                "number": 42,
+                "startedAt": "0001-01-01T00:00:00Z",
+                "status": "pending"
+              }
+            ],
+            "url": "https://github.com/chottuapp/ChotuApp-Software/actions/runs/47062631283/job/144101693140"
+          }
+        ],
+        "status": "in_progress"
+      },
+      "log_unavailable": "run 47062631283 is still in progress; logs will be available when it is complete\n",
+      "artifacts": [
+        {
+          "name": "chotuapp-live-logs",
+          "id": 15699091218,
+          "expired": false,
+          "size_in_bytes": 52509
+        }
+      ],
+      "annotations": [],
+      "console-tail.txt": "[ChotuApp Groceries] [08:11:09] HTTP END status=200 elapsed=0.4s bytes=363112 https://www.naheed.pk/peek-freans-cake-up-milky-chocolate-twin-pack-36gm\n[ChotuApp Groceries] GROCERY PRODUCTS: 728/12860 checked; 470 complete available products\n[ChotuApp Groceries] [08:11:10] STAGE: Grocery source product pages\n[ChotuApp Groceries] [08:11:10] HTTP START attempt=1 https://www.naheed.pk/shahi-munchy-mix-200g\n[ChotuApp Groceries] [08:11:10] HTTP END status=200 elapsed=0.4s bytes=353186 https://www.naheed.pk/shahi-munchy-mix-200g\n[ChotuApp Groceries] GROCERY INCOMPLETE: https://www.naheed.pk/shahi-munchy-mix-200g; Requested product type absent or conflicting across Naheed listings; source retained for review\n[ChotuApp Groceries] [08:11:11] STAGE: Grocery source product pages\n[ChotuApp Groceries] [08:11:11] HTTP START attempt=1 https://www.naheed.pk/bisconi-chip-hop-chocolate-cookies-36gm\n[ChotuApp Groceries] [08:11:12] HTTP END status=200 elapsed=0.4s bytes=365748 https://www.naheed.pk/bisconi-chip-hop-chocolate-cookies-36gm\n[ChotuApp Groceries] GROCERY PRODUCTS: 730/12860 checked; 471 complete available products\n[ChotuApp Groceries] [08:11:13] STAGE: Grocery source product pages\n[ChotuApp Groceries] [08:11:13] HTTP START attempt=1 https://www.naheed.pk/lals-chocolate-roasted-almonds-sea-salt-dark-chocolate-pouch-150g\n[ChotuApp Groceries] [08:11:13] HTTP END status=200 elapsed=0.1s bytes=355483 https://www.naheed.pk/lals-chocolate-roasted-almonds-sea-salt-dark-chocolate-pouch-150g\n[ChotuApp Groceries] GROCERY PRODUCTS: 731/12860 checked; 472 complete available products\n[ChotuApp Groceries] [08:11:14] STAGE: Grocery source product pages\n[ChotuApp Groceries] [08:11:14] HTTP START attempt=1 https://www.naheed.pk/pringles-barbeque-165gm\n[ChotuApp Groceries] [08:11:15] HTTP END status=200 elapsed=0.4s bytes=363536 https://www.naheed.pk/pringles-barbeque-165gm\n[ChotuApp Groceries] GROCERY PRODUCTS: 732/12860 checked; 473 complete available products\n[ChotuApp Groceries] [08:11:16] STAGE: Grocery source product pages\n[ChotuApp Groceries] [08:11:16] HTTP START attempt=1 https://www.naheed.pk/lotte-choco-pie-strawberry-cream-12-pack\n[ChotuApp Groceries] [08:11:16] HTTP END status=200 elapsed=0.4s bytes=354389 https://www.naheed.pk/lotte-choco-pie-strawberry-cream-12-pack\n[ChotuApp Groceries] GROCERY PRODUCTS: 733/12860 checked; 474 complete available products\n[ChotuApp Groceries] [08:11:17] STAGE: Grocery source product pages\n[ChotuApp Groceries] [08:11:17] HTTP START attempt=1 https://www.naheed.pk/fresh-basket-macadamia-nuts-chabi-wala-akhrot-cheese-250g\n[ChotuApp Groceries] [08:11:18] HTTP END status=200 elapsed=0.4s bytes=353123 https://www.naheed.pk/fresh-basket-macadamia-nuts-chabi-wala-akhrot-cheese-250g\n[ChotuApp Groceries] GROCERY INCOMPLETE: https://www.naheed.pk/fresh-basket-macadamia-nuts-chabi-wala-akhrot-cheese-250g; Requested product type absent or conflicting across Naheed listings; source retained for review\n[ChotuApp Groceries] [08:11:19] STAGE: Grocery source product pages\n[ChotuApp Groceries] [08:11:19] HTTP START attempt=1 https://www.naheed.pk/balocco-wafers-cocao-250gm\n[ChotuApp Groceries] [08:11:19] HTTP END status=200 elapsed=0.5s bytes=360138 https://www.naheed.pk/balocco-wafers-cocao-250gm\n[ChotuApp Groceries] GROCERY PRODUCTS: 735/12860 checked; 475 complete available products\n[ChotuApp Groceries] [08:11:20] STAGE: Grocery source product pages\n[ChotuApp Groceries] [08:11:20] HTTP START attempt=1 https://www.naheed.pk/bisconni-digestive-biscuits-270g\n[ChotuApp Groceries] [08:11:21] HTTP END status=200 elapsed=0.4s bytes=354433 https://www.naheed.pk/bisconni-digestive-biscuits-270g\n[ChotuApp Groceries] GROCERY PRODUCTS: 736/12860 checked; 476 complete available products\n[ChotuApp Groceries] [08:11:22] STAGE: Grocery source product pages\n[ChotuApp Groceries] [08:11:22] HTTP START attempt=1 https://www.naheed.pk/fresh-basket-raisins-kishmish-munakka-250g\n[ChotuApp Groceries] [08:11:22] HTTP END status=200 elapsed=0.4s bytes=352484 https://www.naheed.pk/fresh-basket-raisins-kishmish-munakka-250g\n[ChotuApp Groceries] GROCERY INCOMPLETE: https://www.naheed.pk/fresh-basket-raisins-kishmish-munakka-250g; Requested product type absent or conflicting across Naheed listings; source retained for review\n[ChotuApp Groceries] [08:11:23] STAGE: Grocery source product pages\n[ChotuApp Groceries] [08:11:23] HTTP START attempt=1 https://www.naheed.pk/fresh-basket-almonds-badam-american-big-250g\n[ChotuApp Groceries] [08:11:24] HTTP END status=200 elapsed=0.4s bytes=350023 https://www.naheed.pk/fresh-basket-almonds-badam-american-big-250g\n[ChotuApp Groceries] GROCERY INCOMPLETE: https://www.naheed.pk/fresh-basket-almonds-badam-american-big-250g; Requested product type absent or conflicting across Naheed listings; source retained for review\n[ChotuApp Groceries] [08:11:25] STAGE: Grocery source product pages\n[ChotuApp Groceries] [08:11:25] HTTP START attempt=1 https://www.naheed.pk/lays-masala-twist-chips-17gm\n[ChotuApp Groceries] [08:11:25] HTTP END status=200 elapsed=0.4s bytes=351816 https://www.naheed.pk/lays-masala-twist-chips-17gm\n[ChotuApp Groceries] GROCERY PRODUCTS: 739/12860 checked; 477 complete available products\n[ChotuApp Groceries] [08:11:26] STAGE: Grocery source product pages\n[ChotuApp Groceries] [08:11:26] HTTP START attempt=1 https://www.naheed.pk/pringles-orignal-40gm\n[ChotuApp Groceries] [08:11:27] HTTP END status=200 elapsed=0.4s bytes=362169 https://www.naheed.pk/pringles-orignal-40gm\n[ChotuApp Groceries] GROCERY PRODUCTS: 740/12860 checked; 478 complete available products\n[ChotuApp Groceries] [08:11:28] STAGE: Grocery source product pages\n[ChotuApp Groceries] [08:11:28] HTTP START attempt=1 https://www.naheed.pk/peek-freans-sooper-the-original-16-snack-pack\n[ChotuApp Groceries] [08:11:28] HTTP END status=200 elapsed=0.5s bytes=352372 https://www.naheed.pk/peek-freans-sooper-the-original-16-snack-pack\n[ChotuApp Groceries] GROCERY INCOMPLETE: https://www.naheed.pk/peek-freans-sooper-the-original-16-snack-pack; Description lacks enough product-specific content for review\n[ChotuApp Groceries] [08:11:29] STAGE: Grocery source product pages\n[ChotuApp Groceries] [08:11:29] HTTP START attempt=1 https://www.naheed.pk/ferrero-rocher-chocolate-t16-200g\n[ChotuApp Groceries] [08:11:30] HTTP END status=200 elapsed=0.4s bytes=352362 https://www.naheed.pk/ferrero-rocher-chocolate-t16-200g\n[ChotuApp Groceries] GROCERY PRODUCTS: 742/12860 checked; 479 complete available products\n[ChotuApp Groceries] [08:11:30] STAGE: Grocery source product pages\n[ChotuApp Groceries] [08:11:30] HTTP START attempt=1 https://www.naheed.pk/godiva-belgium-milk-chocolate-90gm\n[ChotuApp Groceries] [08:11:30] CACHE HIT status=200 elapsed=0.0s bytes=352778 https://www.naheed.pk/godiva-belgium-milk-chocolate-90gm\n[ChotuApp Groceries] GROCERY PRODUCTS: 743/12860 checked; 480 complete available products\n[ChotuApp Groceries] [08:11:31] STAGE: Grocery source product pages\n[ChotuApp Groceries] [08:11:31] HTTP START attempt=1 https://www.naheed.pk/poppin-taxos-tomato-ketchup-chips-45g\n[ChotuApp Groceries] [08:11:31] CACHE HIT status=200 elapsed=0.0s bytes=354429 https://www.naheed.pk/poppin-taxos-tomato-ketchup-chips-45g\n[ChotuApp Groceries] GROCERY PRODUCTS: 744/12860 checked; 481 complete available products\n[ChotuApp Groceries] [08:11:32] STAGE: Grocery source product pages\n[ChotuApp Groceries] [08:11:32] HTTP START attempt=1 https://www.naheed.pk/biscotto-chocolate-hazel-nut-wafer-sticks-370gm\n[ChotuApp Groceries] [08:11:32] HTTP END status=200 elapsed=0.4s bytes=354003 https://www.naheed.pk/biscotto-chocolate-hazel-nut-wafer-sticks-370gm\n[ChotuApp Groceries] GROCERY PRODUCTS: 745/12860 checked; 482 complete available products\n[ChotuApp Groceries] [08:11:33] STAGE: Grocery source product pages\n[ChotuApp Groceries] [08:11:33] HTTP START attempt=1 https://www.naheed.pk/cadbury-dairy-milk-oreo-chocolate-bar-local-95g\n[ChotuApp Groceries] [08:11:33] HTTP END status=200 elapsed=0.1s bytes=354725 https://www.naheed.pk/cadbury-dairy-milk-oreo-chocolate-bar-local-95g\n[ChotuApp Groceries] GROCERY PRODUCTS: 746/12860 checked; 483 complete available products\n[ChotuApp Groceries] [08:11:35] STAGE: Grocery source product pages\n[ChotuApp Groceries] [08:11:35] HTTP START attempt=1 https://www.naheed.pk/naheed-bhunnay-channa-chilka-chickpeas-250g\n[ChotuApp Groceries] [08:11:35] HTTP END status=200 elapsed=0.4s bytes=352676 https://www.naheed.pk/naheed-bhunnay-channa-chilka-chickpeas-250g\n[ChotuApp Groceries] GROCERY INCOMPLETE: https://www.naheed.pk/naheed-bhunnay-channa-chilka-chickpeas-250g; Retailer-branded product excluded; original brand is not renamed\n[ChotuApp Groceries] [08:11:36] STAGE: Grocery source product pages\n[ChotuApp Groceries] [08:11:36] HTTP START attempt=1 https://www.naheed.pk/naheed-dry-fruit-snack-minis-badam-pista-and-kishmish",
+      "store-status.txt": "Updated (UTC): 2026-12-03T08:11:37.209890+00:00\nSaved Excel files: 0\nSaved means exported; review/audit warnings must still be checked.\n\nSAVED FILES\nNone yet.\n\nSTORE STATUS\nChotuApp Groceries: running\n  Stage: Grocery source product pages\n  grocery products: 740/12860 tasks; sample age 9s\n  ETA unavailable or sample stale; not an overall completion estimate.\n  Last successful HTTP response (UTC): 2026-12-03T08:11:28.879874+00:00",
+      "fetch-log.txt": "[ChotuApp Groceries] GROCERY PRODUCTS: 703/12860 checked; 454 complete available products\n[ChotuApp Groceries] [08:10:37] STAGE: Grocery source product pages\n[ChotuApp Groceries] [08:10:37] HTTP START attempt=1 https://www.naheed.pk/m-m-chocolate-150gm\n[ChotuApp Groceries] [08:10:38] HTTP END status=200 elapsed=0.4s bytes=353530 https://www.naheed.pk/m-m-chocolate-150gm\n[ChotuApp Groceries] GROCERY PRODUCTS: 704/12860 checked; 455 complete available products\n[ChotuApp Groceries] [08:10:38] STAGE: Grocery source product pages\n[ChotuApp Groceries] [08:10:38] HTTP START attempt=1 https://www.naheed.pk/tiffany-orange-cream-wafer-135gm\n[ChotuApp Groceries] [08:10:38] CACHE HIT status=200 elapsed=0.0s bytes=352979 https://www.naheed.pk/tiffany-orange-cream-wafer-135gm\n[ChotuApp Groceries] GROCERY PRODUCTS: 705/12860 checked; 456 complete available products\n[ChotuApp Groceries] [08:10:39] STAGE: Grocery source product pages\n[ChotuApp Groceries] [08:10:39] HTTP START attempt=1 https://www.naheed.pk/fresh-basket-cashew-kajoo-bbq-200g\n[ChotuApp Groceries] [08:10:39] HTTP END status=200 elapsed=0.4s bytes=352053 https://www.naheed.pk/fresh-basket-cashew-kajoo-bbq-200g\n[ChotuApp Groceries] GROCERY INCOMPLETE: https://www.naheed.pk/fresh-basket-cashew-kajoo-bbq-200g; Requested product type absent or conflicting across Naheed listings; source retained for review\n[ChotuApp Groceries] [08:10:40] STAGE: Grocery source product pages\n[ChotuApp Groceries] [08:10:40] HTTP START attempt=1 https://www.naheed.pk/naheed-healthy-snack-pack-makhanay-and-bhunnay-channa\n[ChotuApp Groceries] [08:10:41] HTTP END status=200 elapsed=0.1s bytes=367716 https://www.naheed.pk/naheed-healthy-snack-pack-makhanay-and-bhunnay-channa\n[ChotuApp Groceries] GROCERY INCOMPLETE: https://www.naheed.pk/naheed-healthy-snack-pack-makhanay-and-bhunnay-channa; Retailer-branded product excluded; original brand is not renamed\n[ChotuApp Groceries] [08:10:42] STAGE: Grocery source product pages\n[ChotuApp Groceries] [08:10:42] HTTP START attempt=1 https://www.naheed.pk/bismark-digestive-flax-seeds-160g\n[ChotuApp Groceries] [08:10:42] HTTP END status=200 elapsed=0.4s bytes=353945 https://www.naheed.pk/bismark-digestive-flax-seeds-160g\n[ChotuApp Groceries] GROCERY PRODUCTS: 708/12860 checked; 457 complete available products\n[ChotuApp Groceries] [08:10:43] STAGE: Grocery source product pages\n[ChotuApp Groceries] [08:10:43] HTTP START attempt=1 https://www.naheed.pk/krunchee-s-sugar-free-cranberry-biscuit-100g\n[ChotuApp Groceries] [08:10:44] HTTP END status=200 elapsed=0.4s bytes=363304 https://www.naheed.pk/krunchee-s-sugar-free-cranberry-biscuit-100g\n[ChotuApp Groceries] GROCERY PRODUCTS: 709/12860 checked; 458 complete available products\n[ChotuApp Groceries] [08:10:45] STAGE: Grocery source product pages\n[ChotuApp Groceries] [08:10:45] HTTP START attempt=1 https://www.naheed.pk/skittles-red-fruits-38g\n[ChotuApp Groceries] [08:10:45] HTTP END status=200 elapsed=0.4s bytes=349811 https://www.naheed.pk/skittles-red-fruits-38g\n[ChotuApp Groceries] GROCERY INCOMPLETE: https://www.naheed.pk/skittles-red-fruits-38g; Description lacks enough product-specific content for review\n[ChotuApp Groceries] [08:10:46] STAGE: Grocery source product pages\n[ChotuApp Groceries] [08:10:46] HTTP START attempt=1 https://www.naheed.pk/wah-potato-sticks-red-chilli-150g\n[ChotuApp Groceries] [08:10:47] HTTP END status=200 elapsed=0.1s bytes=354144 https://www.naheed.pk/wah-potato-sticks-red-chilli-150g\n[ChotuApp Groceries] GROCERY PRODUCTS: 711/12860 checked; 459 complete available products\n[ChotuApp Groceries] [08:10:48] STAGE: Grocery source product pages\n[ChotuApp Groceries] [08:10:48] HTTP START attempt=1 https://www.naheed.pk/choco-soft-chocolate-cookies-176g\n[ChotuApp Groceries] [08:10:48] HTTP END status=200 elapsed=0.4s bytes=353380 https://www.naheed.pk/choco-soft-chocolate-cookies-176g\n[ChotuApp Groceries] GROCERY PRODUCTS: 712/12860 checked; 460 complete available products\n[ChotuApp Groceries] [08:10:49] STAGE: Grocery source product pages\n[ChotuApp Groceries] [08:10:49] HTTP START attempt=1 https://www.naheed.pk/nature-gran-chocolate-brownie-granola-bar-45gm\n[ChotuApp Groceries] [08:10:50] HTTP END status=200 elapsed=0.1s bytes=361179 https://www.naheed.pk/nature-gran-chocolate-brownie-granola-bar-45gm\n[ChotuApp Groceries] GROCERY INCOMPLETE: https://www.naheed.pk/nature-gran-chocolate-brownie-granola-bar-45gm; Description lacks enough product-specific content for review\n[ChotuApp Groceries] [08:10:50] STAGE: Grocery source product pages\n[ChotuApp Groceries] [08:10:50] HTTP START attempt=1 https://www.naheed.pk/kolson-slanty-jalapeno-65g\n[ChotuApp Groceries] [08:10:50] CACHE HIT status=200 elapsed=0.0s bytes=352969 https://www.naheed.pk/kolson-slanty-jalapeno-65g\n[ChotuApp Groceries] GROCERY PRODUCTS: 714/12860 checked; 461 complete available products\n[ChotuApp Groceries] [08:10:51] STAGE: Grocery source product pages\n[ChotuApp Groceries] [08:10:51] HTTP START attempt=1 https://www.naheed.pk/lay-s-paprika-21g\n[ChotuApp Groceries] [08:10:51] HTTP END status=200 elapsed=0.4s bytes=349162 https://www.naheed.pk/lay-s-paprika-21g\n[ChotuApp Groceries] GROCERY INCOMPLETE: https://www.naheed.pk/lay-s-paprika-21g; Description lacks enough product-specific content for review\n[ChotuApp Groceries] [08:10:52] STAGE: Grocery source product pages\n[ChotuApp Groceries] [08:10:52] HTTP START attempt=1 https://www.naheed.pk/peek-freans-click-12-munch-pack\n[ChotuApp Groceries] [08:10:53] HTTP END status=200 elapsed=0.5s bytes=351483 https://www.naheed.pk/peek-freans-click-12-munch-pack\n[ChotuApp Groceries] GROCERY INCOMPLETE: https://www.naheed.pk/peek-freans-click-12-munch-pack; Description lacks enough product-specific content for review\n[ChotuApp Groceries] [08:10:54] STAGE: Grocery source product pages\n[ChotuApp Groceries] [08:10:54] HTTP START attempt=1 https://www.naheed.pk/bergen-dubai-pistachio-cream-in-milk-chocolate-cookies-128gm\n[ChotuApp Groceries] [08:10:54] HTTP END status=200 elapsed=0.4s bytes=363569 https://www.naheed.pk/bergen-dubai-pistachio-cream-in-milk-chocolate-cookies-128gm\n[ChotuApp Groceries] GROCERY PRODUCTS: 717/12860 checked; 462 complete available products\n[ChotuApp Groceries] [08:10:55] STAGE: Grocery source product pages\n[ChotuApp Groceries] [08:10:55] HTTP START attempt=1 https://www.naheed.pk/emperor-pan-masala-flavour-coconut-05-220g\n[ChotuApp Groceries] [08:10:56] HTTP END status=200 elapsed=0.4s bytes=353213 https://www.naheed.pk/emperor-pan-masala-flavour-coconut-05-220g\n[ChotuApp Groceries] GROCERY INCOMPLETE: https://www.naheed.pk/emperor-pan-masala-flavour-coconut-05-220g; Requested product type absent or conflicting across Naheed listings; source retained for review\n[ChotuApp Groceries] [08:10:57] STAGE: Grocery source product pages\n[ChotuApp Groceries] [08:10:57] HTTP START attempt=1 https://www.naheed.pk/choco-lake-diamond-twist-white-hazelnut-milk-chocolate-650gm-tub\n[ChotuApp Groceries] [08:10:57] HTTP END status=200 elapsed=0.4s bytes=365808 https://www.naheed.pk/choco-lake-diamond-twist-white-hazelnut-milk-chocolate-650gm-tub\n[ChotuApp Groceries] GROCERY PRODUCTS: 719/12860 checked; 463 complete available products\n[ChotuApp Groceries] [08:10:58] STAGE: Grocery source product pages\n[ChotuApp Groceries] [08:10:58] HTTP START attempt=1 https://www.naheed.pk/choco-lake-diamond-twist-kunafa-pistachio-milk-chocolate-650gm-tub\n[ChotuApp Groceries] [08:10:59] HTTP END status=200 elapsed=0.5s bytes=365869 https://www.naheed.pk/choco-lake-diamond-twist-kunafa-pistachio-milk-chocolate-650gm-tub\n[ChotuApp Groceries] GROCERY PRODUCTS: 720/12860 checked; 464 complete available products\n[ChotuApp Groceries] [08:11:00] STAGE: Grocery source product pages\n[ChotuApp Groceries] [08:11:00] HTTP START attempt=1 https://www.naheed.pk/cheetos-ocean-safari-cheese-11gm\n[ChotuApp Groceries] [08:11:00] HTTP END status=200 elapsed=0.4s bytes=350094 https://www.naheed.pk/cheetos-ocean-safari-cheese-11gm\n[ChotuApp Groceries] GROCERY INCOMPLETE: https://www.naheed.pk/cheetos-ocean-safari-cheese-11gm; Description lacks enough product-specific content for review\n[ChotuApp Groceries] [08:11:01] STAGE: Grocery source product pages\n[ChotuApp Groceries] [08:11:01] HTTP START attempt=1 https://www.naheed.pk/fresh-basket-dried-blueberry-150g\n[ChotuApp Groceries] [08:11:02] HTTP END status=200 elapsed=0.4s bytes=351940 https://www.naheed.pk/fresh-basket-dried-blueberry-150g\n[ChotuApp Groceries] GROCERY INCOMPLETE: https://www.naheed.pk/fresh-basket-dried-blueberry-150g; Requested product type absent or conflicting across Naheed listings; source retained for review\n[ChotuApp Groceries] [08:11:03] STAGE: Grocery source product pages\n[ChotuApp Groceries] [08:11:03] HTTP START attempt=1 https://www.naheed.pk/krunchee-s-digestive-original-biscuits-150gm\n[ChotuApp Groceries] [08:11:03] CACHE HIT status=200 elapsed=0.0s bytes=362723 https://www.naheed.pk/krunchee-s-digestive-original-biscuits-150gm\n[ChotuApp Groceries] GROCERY PRODUCTS: 723/12860 checked; 465 complete available products\n[ChotuApp Groceries] [08:11:03] STAGE: Grocery source product pages\n[ChotuApp Groceries] [08:11:03] HTTP START attempt=1 https://www.naheed.pk/cadbury-bubble-oreo-dairy-milk-chocolate-13-7g\n[ChotuApp Groceries] [08:11:03] CACHE HIT status=200 elapsed=0.0s bytes=363845 https://www.naheed.pk/cadbury-bubble-oreo-dairy-milk-chocolate-13-7g\n[ChotuApp Groceries] GROCERY PRODUCTS: 724/12860 checked; 466 complete available products\n[ChotuApp Groceries] [08:11:04] STAGE: Grocery source product pages\n[ChotuApp Groceries] [08:11:04] HTTP START attempt=1 https://www.naheed.pk/balocco-wafers-cocao-125gm\n[ChotuApp Groceries] [08:11:04] HTTP END status=200 elapsed=0.4s bytes=360114 https://www.naheed.pk/balocco-wafers-cocao-125gm\n[ChotuApp Groceries] GROCERY PRODUCTS: 725/12860 checked; 467 complete available products\n[ChotuApp Groceries] [08:11:05] STAGE: Grocery source product pages\n[ChotuApp Groceries] [08:11:05] HTTP START attempt=1 https://www.naheed.pk/krunchee-s-sugar-free-vanilla-biscuit-100g\n[ChotuApp Groceries] [08:11:06] HTTP END status=200 elapsed=0.4s bytes=362681 https://www.naheed.pk/krunchee-s-sugar-free-vanilla-biscuit-100g\n[ChotuApp Groceries] GROCERY PRODUCTS: 726/12860 checked; 468 complete available products\n[ChotuApp Groceries] [08:11:07] STAGE: Grocery source product pages\n[ChotuApp Groceries] [08:11:07] HTTP START attempt=1 https://www.naheed.pk/danisa-traditional-butter-cookies-200g\n[ChotuApp Groceries] [08:11:07] HTTP END status=200 elapsed=0.1s bytes=352936 https://www.naheed.pk/danisa-traditional-butter-cookies-200g\n[ChotuApp Groceries] GROCERY PRODUCTS: 727/12860 checked; 469 complete available products\n[ChotuApp Groceries] [08:11:08] STAGE: Grocery source product pages\n[ChotuApp Groceries] [08:11:08] HTTP START attempt=1 https://www.naheed.pk/peek-freans-cake-up-milky-chocolate-twin-pack-36gm\n[ChotuApp Groceries] [08:11:09] HTTP END status=200 elapsed=0.4s bytes=363112 https://www.naheed.pk/peek-freans-cake-up-milky-chocolate-twin-pack-36gm\n[ChotuApp Groceries] GROCERY PRODUCTS: 728/12860 checked; 470 complete available products\n[ChotuApp Groceries] [08:11:10] STAGE: Grocery source product pages\n[ChotuApp Groceries] [08:11:10] HTTP START attempt=1 https://www.naheed.pk/shahi-munchy-mix-200g\n[ChotuApp Groceries] [08:11:10] HTTP END status=200 elapsed=0.4s bytes=353186 https://www.naheed.pk/shahi-munchy-mix-200g\n[ChotuApp Groceries] GROCERY INCOMPLETE: https://www.naheed.pk/shahi-munchy-mix-200g; Requested product type absent or conflicting across Naheed listings; source retained for review\n[ChotuApp Groceries] [08:11:11] STAGE: Grocery source product pages\n[ChotuApp Groceries] [08:11:11] HTTP START attempt=1 https://www.naheed.pk/bisconi-chip-hop-chocolate-cookies-36gm\n[ChotuApp Groceries] [08:11:12] HTTP END status=200 elapsed=0.4s bytes=365748 https://www.naheed.pk/bisconi-chip-hop-chocolate-cookies-36gm\n[ChotuApp Groceries] GROCERY PRODUCTS: 730/12860 checked; 471 complete available products\n[ChotuApp Groceries] [08:11:13] STAGE: Grocery source product pages\n[ChotuApp Groceries] [08:11:13] HTTP START attempt=1 https://www.naheed.pk/lals-chocolate-roasted-almonds-sea-salt-dark-chocolate-pouch-150g\n[ChotuApp Groceries] [08:11:13] HTTP END status=200 elapsed=0.1s bytes=355483 https://www.naheed.pk/lals-chocolate-roasted-almonds-sea-salt-dark-chocolate-pouch-150g\n[ChotuApp Groceries] GROCERY PRODUCTS: 731/12860 checked; 472 complete available products\n[ChotuApp Groceries] [08:11:14] STAGE: Grocery source product pages\n[ChotuApp Groceries] [08:11:14] HTTP START attempt=1 https://www.naheed.pk/pringles-barbeque-165gm\n[ChotuApp Groceries] [08:11:15] HTTP END status=200 elapsed=0.4s bytes=363536 https://www.naheed.pk/pringles-barbeque-165gm\n[ChotuApp Groceries] GROCERY PRODUCTS: 732/12860 checked; 473 complete available products\n[ChotuApp Groceries] [08:11:16] STAGE: Grocery source product pages\n[ChotuApp Groceries] [08:11:16] HTTP START attempt=1 https://www.naheed.pk/lotte-choco-pie-strawberry-cream-12-pack\n[ChotuApp Groceries] [08:11:16] HTTP END status=200 elapsed=0.4s bytes=354389 https://www.naheed.pk/lotte-choco-pie-strawberry-cream-12-pack\n[ChotuApp Groceries] GROCERY PRODUCTS: 733/12860 checked; 474 complete available products\n[ChotuApp Groceries] [08:11:17] STAGE: Grocery source product pages\n[ChotuApp Groceries] [08:11:17] HTTP START attempt=1 https://www.naheed.pk/fresh-basket-macadamia-nuts-chabi-wala-akhrot-cheese-250g\n[ChotuApp Groceries] [08:11:18] HTTP END status=200 elapsed=0.4s bytes=353123 https://www.naheed.pk/fresh-basket-macadamia-nuts-chabi-wala-akhrot-cheese-250g\n[ChotuApp Groceries] GROCERY INCOMPLETE: https://www.naheed.pk/fresh-basket-macadamia-nuts-chabi-wala-akhrot-cheese-250g; Requested product type absent or conflicting across Naheed listings; source retained for review\n[ChotuApp Groceries] [08:11:19] STAGE: Grocery source product pages\n[ChotuApp Groceries] [08:11:19] HTTP START attempt=1 https://www.naheed.pk/balocco-wafers-cocao-250gm\n[ChotuApp Groceries] [08:11:19] HTTP END status=200 elapsed=0.5s bytes=360138 https://www.naheed.pk/balocco-wafers-cocao-250gm\n[ChotuApp Groceries] GROCERY PRODUCTS: 735/12860 checked; 475 complete available products\n[ChotuApp Groceries] [08:11:20] STAGE: Grocery source product pages\n[ChotuApp Groceries] [08:11:20] HTTP START attempt=1 https://www.naheed.pk/bisconni-digestive-biscuits-270g\n[ChotuApp Groceries] [08:11:21] HTTP END status=200 elapsed=0.4s bytes=354433 https://www.naheed.pk/bisconni-digestive-biscuits-270g\n[ChotuApp Groceries] GROCERY PRODUCTS: 736/12860 checked; 476 complete available products\n[ChotuApp Groceries] [08:11:22] STAGE: Grocery source product pages\n[ChotuApp Groceries] [08:11:22] HTTP START attempt=1 https://www.naheed.pk/fresh-basket-raisins-kishmish-munakka-250g\n[ChotuApp Groceries] [08:11:22] HTTP END status=200 elapsed=0.4s bytes=352484 https://www.naheed.pk/fresh-basket-raisins-kishmish-munakka-250g\n[ChotuApp Groceries] GROCERY INCOMPLETE: https://www.naheed.pk/fresh-basket-raisins-kishmish-munakka-250g; Requested product type absent or conflicting across Naheed listings; source retained for review\n[ChotuApp Groceries] [08:11:23] STAGE: Grocery source product pages\n[ChotuApp Groceries] [08:11:23] HTTP START attempt=1 https://www.naheed.pk/fresh-basket-almonds-badam-american-big-250g\n[ChotuApp Groceries] [08:11:24] HTTP END status=200 elapsed=0.4s bytes=350023 https://www.naheed.pk/fresh-basket-almonds-badam-american-big-250g\n[ChotuApp Groceries] GROCERY INCOMPLETE: https://www.naheed.pk/fresh-basket-almonds-badam-american-big-250g; Requested product type absent or conflicting across Naheed listings; source retained for review\n[ChotuApp Groceries] [08:11:25] STAGE: Grocery source product pages\n[ChotuApp Groceries] [08:11:25] HTTP START attempt=1 https://www.naheed.pk/lays-masala-twist-chips-17gm\n[ChotuApp Groceries] [08:11:25] HTTP END status=200 elapsed=0.4s bytes=351816 https://www.naheed.pk/lays-masala-twist-chips-17gm\n[ChotuApp Groceries] GROCERY PRODUCTS: 739/12860 checked; 477 complete available products\n[ChotuApp Groceries] [08:11:26] STAGE: Grocery source product pages\n[ChotuApp Groceries] [08:11:26] HTTP START attempt=1 https://www.naheed.pk/pringles-orignal-40gm\n[ChotuApp Groceries] [08:11:27] HTTP END status=200 elapsed=0.4s bytes=362169 https://www.naheed.pk/pringles-orignal-40gm\n[ChotuApp Groceries] GROCERY PRODUCTS: 740/12860 checked; 478 complete available products\n[ChotuApp Groceries] [08:11:28] STAGE: Grocery source product pages\n[ChotuApp Groceries] [08:11:28] HTTP START attempt=1 https://www.naheed.pk/peek-freans-sooper-the-original-16-snack-pack\n[ChotuApp Groceries] [08:11:28] HTTP END status=200 elapsed=0.5s bytes=352372 https://www.naheed.pk/peek-freans-sooper-the-original-16-snack-pack\n[ChotuApp Groceries] GROCERY INCOMPLETE: https://www.naheed.pk/peek-freans-sooper-the-original-16-snack-pack; Description lacks enough product-specific content for review\n[ChotuApp Groceries] [08:11:29] STAGE: Grocery source product pages\n[ChotuApp Groceries] [08:11:29] HTTP START attempt=1 https://www.naheed.pk/ferrero-rocher-chocolate-t16-200g\n[ChotuApp Groceries] [08:11:30] HTTP END status=200 elapsed=0.4s bytes=352362 https://www.naheed.pk/ferrero-rocher-chocolate-t16-200g\n[ChotuApp Groceries] GROCERY PRODUCTS: 742/12860 checked; 479 complete available products\n[ChotuApp Groceries] [08:11:30] STAGE: Grocery source product pages\n[ChotuApp Groceries] [08:11:30] HTTP START attempt=1 https://www.naheed.pk/godiva-belgium-milk-chocolate-90gm\n[ChotuApp Groceries] [08:11:30] CACHE HIT status=200 elapsed=0.0s bytes=352778 https://www.naheed.pk/godiva-belgium-milk-chocolate-90gm\n[ChotuApp Groceries] GROCERY PRODUCTS: 743/12860 checked; 480 complete available products\n[ChotuApp Groceries] [08:11:31] STAGE: Grocery source product pages\n[ChotuApp Groceries] [08:11:31] HTTP START attempt=1 https://www.naheed.pk/poppin-taxos-tomato-ketchup-chips-45g\n[ChotuApp Groceries] [08:11:31] CACHE HIT status=200 elapsed=0.0s bytes=354429 https://www.naheed.pk/poppin-taxos-tomato-ketchup-chips-45g\n[ChotuApp Groceries] GROCERY PRODUCTS: 744/12860 checked; 481 complete available products\n[ChotuApp Groceries] [08:11:32] STAGE: Grocery source product pages\n[ChotuApp Groceries] [08:11:32] HTTP START attempt=1 https://www.naheed.pk/biscotto-chocolate-hazel-nut-wafer-sticks-370gm\n[ChotuApp Groceries] [08:11:32] HTTP END status=200 elapsed=0.4s bytes=354003 https://www.naheed.pk/biscotto-chocolate-hazel-nut-wafer-sticks-370gm\n[ChotuApp Groceries] GROCERY PRODUCTS: 745/12860 checked; 482 complete available products\n[ChotuApp Groceries] [08:11:33] STAGE: Grocery source product pages\n[ChotuApp Groceries] [08:11:33] HTTP START attempt=1 https://www.naheed.pk/cadbury-dairy-milk-oreo-chocolate-bar-local-95g\n[ChotuApp Groceries] [08:11:33] HTTP END status=200 elapsed=0.1s bytes=354725 https://www.naheed.pk/cadbury-dairy-milk-oreo-chocolate-bar-local-95g\n[ChotuApp Groceries] GROCERY PRODUCTS: 746/12860 checked; 483 complete available products\n[ChotuApp Groceries] [08:11:35] STAGE: Grocery source product pages\n[ChotuApp Groceries] [08:11:35] HTTP START attempt=1 https://www.naheed.pk/naheed-bhunnay-channa-chilka-chickpeas-250g\n[ChotuApp Groceries] [08:11:35] HTTP END status=200 elapsed=0.4s bytes=352676 https://www.naheed.pk/naheed-bhunnay-channa-chilka-chickpeas-250g\n[ChotuApp Groceries] GROCERY INCOMPLETE: https://www.naheed.pk/naheed-bhunnay-channa-chilka-chickpeas-250g; Retailer-branded product excluded; original brand is not renamed\n[ChotuApp Groceries] [08:11:36] STAGE: Grocery source product pages\n[ChotuApp Groceries] [08:11:36] HTTP START attempt=1 https://www.naheed.pk/naheed-dry-fruit-snack-minis-badam-pista-and-kishmish\n[ChotuApp Groceries] [08:11:36] HTTP END status=200 elapsed=0.5s bytes=367716 https://www.naheed.pk/naheed-dry-fruit-snack-minis-badam-pista-and-kishmish"
+    }
+  ]
+}

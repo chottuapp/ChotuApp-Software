@@ -1,993 +1,233 @@
 {
-  "run_id": "46727195120",
-  "checked_utc": "2026-12-01T19:31:25.238399+00:00",
+  "run_id": "47064339844",
+  "checked_utc": "2026-12-03T08:12:12.930336+00:00",
   "targets": [
     {
-      "target": "46619475366",
+      "target": "47062631283",
       "state": {
-        "conclusion": "failure",
-        "displayTitle": "Cloud group audit804-fresh804-20261026-5d42fe35-refresh20261201-63280dde-18",
-        "headSha": "c058933132f17342283ab20e66c331b02ea74ec5",
+        "conclusion": "",
+        "displayTitle": "Automatic continuation of 47053722960",
+        "headSha": "bd67f5abb40730d465585f023a82afb4553fae8f",
         "jobs": [
           {
-            "completedAt": "2026-12-01T10:10:13Z",
-            "conclusion": "failure",
-            "databaseId": 142545130322,
+            "completedAt": "0001-01-01T00:00:00Z",
+            "conclusion": "",
+            "databaseId": 144101693140,
             "name": "fetch",
-            "startedAt": "2026-12-01T09:44:17Z",
-            "status": "completed",
+            "startedAt": "2026-12-03T08:00:19Z",
+            "status": "in_progress",
             "steps": [
               {
-                "completedAt": "2026-12-01T09:44:19Z",
+                "completedAt": "2026-12-03T08:00:21Z",
                 "conclusion": "success",
                 "name": "Set up job",
                 "number": 1,
-                "startedAt": "2026-12-01T09:44:18Z",
+                "startedAt": "2026-12-03T08:00:20Z",
                 "status": "completed"
               },
               {
-                "completedAt": "2026-12-01T09:44:28Z",
+                "completedAt": "2026-12-03T08:00:30Z",
                 "conclusion": "success",
                 "name": "Run actions/checkout@v4",
                 "number": 2,
-                "startedAt": "2026-12-01T09:44:19Z",
+                "startedAt": "2026-12-03T08:00:21Z",
                 "status": "completed"
               },
               {
-                "completedAt": "2026-12-01T09:44:28Z",
+                "completedAt": "2026-12-03T08:00:30Z",
                 "conclusion": "success",
                 "name": "Run actions/setup-python@v5",
                 "number": 3,
-                "startedAt": "2026-12-01T09:44:28Z",
+                "startedAt": "2026-12-03T08:00:30Z",
                 "status": "completed"
               },
               {
-                "completedAt": "2026-12-01T09:44:33Z",
+                "completedAt": "2026-12-03T08:00:38Z",
                 "conclusion": "success",
                 "name": "Install extraction dependencies",
                 "number": 4,
-                "startedAt": "2026-12-01T09:44:28Z",
+                "startedAt": "2026-12-03T08:00:30Z",
                 "status": "completed"
               },
               {
-                "completedAt": "2026-12-01T09:44:43Z",
+                "completedAt": "2026-12-03T08:00:44Z",
                 "conclusion": "success",
                 "name": "Verify standalone continuation and owner-policy guards",
                 "number": 5,
-                "startedAt": "2026-12-01T09:44:33Z",
+                "startedAt": "2026-12-03T08:00:38Z",
                 "status": "completed"
               },
               {
-                "completedAt": "2026-12-01T09:44:43Z",
-                "conclusion": "skipped",
+                "completedAt": "2026-12-03T08:00:48Z",
+                "conclusion": "success",
                 "name": "Restore optional saved run",
                 "number": 6,
-                "startedAt": "2026-12-01T09:44:43Z",
+                "startedAt": "2026-12-03T08:00:44Z",
                 "status": "completed"
               },
               {
-                "completedAt": "2026-12-01T09:44:43Z",
+                "completedAt": "2026-12-03T08:00:48Z",
                 "conclusion": "skipped",
                 "name": "Install Czone browser fallback when needed",
                 "number": 7,
-                "startedAt": "2026-12-01T09:44:43Z",
+                "startedAt": "2026-12-03T08:00:48Z",
                 "status": "completed"
               },
               {
-                "completedAt": "2026-12-01T09:44:43Z",
-                "conclusion": "skipped",
+                "completedAt": "2026-12-03T08:01:20Z",
+                "conclusion": "success",
                 "name": "Install grocery public storefront renderer when needed",
                 "number": 8,
-                "startedAt": "2026-12-01T09:44:43Z",
+                "startedAt": "2026-12-03T08:00:48Z",
                 "status": "completed"
               },
               {
-                "completedAt": "2026-12-01T09:44:43Z",
+                "completedAt": "2026-12-03T08:01:20Z",
                 "conclusion": "skipped",
                 "name": "Install meat public storefront renderer when needed",
                 "number": 9,
-                "startedAt": "2026-12-01T09:44:43Z",
+                "startedAt": "2026-12-03T08:01:20Z",
                 "status": "completed"
               },
               {
-                "completedAt": "2026-12-01T09:44:43Z",
+                "completedAt": "2026-12-03T08:01:20Z",
                 "conclusion": "skipped",
                 "name": "Install Axis public JS renderer when needed",
                 "number": 10,
-                "startedAt": "2026-12-01T09:44:43Z",
+                "startedAt": "2026-12-03T08:01:20Z",
                 "status": "completed"
               },
               {
-                "completedAt": "2026-12-01T09:44:43Z",
+                "completedAt": "2026-12-03T08:01:20Z",
                 "conclusion": "success",
                 "name": "Start continuous fetching on the cloud runner",
                 "number": 11,
-                "startedAt": "2026-12-01T09:44:43Z",
+                "startedAt": "2026-12-03T08:01:20Z",
                 "status": "completed"
               },
               {
-                "completedAt": "2026-12-01T10:10:04Z",
+                "completedAt": "2026-12-03T08:01:21Z",
                 "conclusion": "success",
-                "name": "Live progress, logs and completed-file uploads",
+                "name": "Install verified Drive client for the grocery progress file",
                 "number": 12,
-                "startedAt": "2026-12-01T09:44:43Z",
+                "startedAt": "2026-12-03T08:01:20Z",
                 "status": "completed"
               },
               {
-                "completedAt": "2026-12-01T10:10:04Z",
-                "conclusion": "failure",
-                "name": "Fetch result",
+                "completedAt": "0001-01-01T00:00:00Z",
+                "conclusion": "",
+                "name": "Live progress, logs and completed-file uploads",
                 "number": 13,
-                "startedAt": "2026-12-01T10:10:04Z",
-                "status": "completed"
+                "startedAt": "2026-12-03T08:01:21Z",
+                "status": "in_progress"
               },
               {
-                "completedAt": "2026-12-01T10:10:04Z",
-                "conclusion": "success",
-                "name": "Collect diagnostic report even if fetching failed",
+                "completedAt": "0001-01-01T00:00:00Z",
+                "conclusion": "",
+                "name": "Fetch result",
                 "number": 14,
-                "startedAt": "2026-12-01T10:10:04Z",
-                "status": "completed"
+                "startedAt": "0001-01-01T00:00:00Z",
+                "status": "pending"
               },
               {
-                "completedAt": "2026-12-01T10:10:05Z",
-                "conclusion": "success",
-                "name": "Upload diagnostic report and redacted log",
+                "completedAt": "0001-01-01T00:00:00Z",
+                "conclusion": "",
+                "name": "Collect diagnostic report even if fetching failed",
                 "number": 15,
-                "startedAt": "2026-12-01T10:10:04Z",
-                "status": "completed"
+                "startedAt": "0001-01-01T00:00:00Z",
+                "status": "pending"
               },
               {
-                "completedAt": "2026-12-01T10:10:07Z",
-                "conclusion": "success",
-                "name": "Upload Excel files and audits, including completed stores from a partial run",
+                "completedAt": "0001-01-01T00:00:00Z",
+                "conclusion": "",
+                "name": "Upload diagnostic report and redacted log",
                 "number": 16,
-                "startedAt": "2026-12-01T10:10:05Z",
-                "status": "completed"
+                "startedAt": "0001-01-01T00:00:00Z",
+                "status": "pending"
               },
               {
-                "completedAt": "2026-12-01T10:10:07Z",
-                "conclusion": "skipped",
-                "name": "Final automated Rule 804 pass for fresh batch",
+                "completedAt": "0001-01-01T00:00:00Z",
+                "conclusion": "",
+                "name": "Upload Excel files and audits, including completed stores from a partial run",
                 "number": 17,
-                "startedAt": "2026-12-01T10:10:07Z",
-                "status": "completed"
+                "startedAt": "0001-01-01T00:00:00Z",
+                "status": "pending"
               },
               {
-                "completedAt": "2026-12-01T10:10:07Z",
-                "conclusion": "skipped",
-                "name": "Upload automated Rule 804 fresh workbooks",
+                "completedAt": "0001-01-01T00:00:00Z",
+                "conclusion": "",
+                "name": "Final automated Rule 804 pass for fresh batch",
                 "number": 18,
-                "startedAt": "2026-12-01T10:10:07Z",
-                "status": "completed"
+                "startedAt": "0001-01-01T00:00:00Z",
+                "status": "pending"
               },
               {
-                "completedAt": "2026-12-01T10:10:10Z",
-                "conclusion": "success",
-                "name": "Upload saved checkpoint when available",
+                "completedAt": "0001-01-01T00:00:00Z",
+                "conclusion": "",
+                "name": "Upload automated Rule 804 fresh workbooks",
                 "number": 19,
-                "startedAt": "2026-12-01T10:10:07Z",
-                "status": "completed"
+                "startedAt": "0001-01-01T00:00:00Z",
+                "status": "pending"
               },
               {
-                "completedAt": "2026-12-01T10:10:11Z",
-                "conclusion": "success",
-                "name": "Dispatch authorized continuation after verified checkpoint upload",
+                "completedAt": "0001-01-01T00:00:00Z",
+                "conclusion": "",
+                "name": "Upload saved checkpoint when available",
                 "number": 20,
-                "startedAt": "2026-12-01T10:10:10Z",
-                "status": "completed"
+                "startedAt": "0001-01-01T00:00:00Z",
+                "status": "pending"
               },
               {
-                "completedAt": "2026-12-01T10:10:11Z",
-                "conclusion": "success",
+                "completedAt": "0001-01-01T00:00:00Z",
+                "conclusion": "",
+                "name": "Dispatch authorized continuation after verified checkpoint upload",
+                "number": 21,
+                "startedAt": "0001-01-01T00:00:00Z",
+                "status": "pending"
+              },
+              {
+                "completedAt": "0001-01-01T00:00:00Z",
+                "conclusion": "",
                 "name": "Post Live progress, logs and completed-file uploads",
-                "number": 38,
-                "startedAt": "2026-12-01T10:10:11Z",
-                "status": "completed"
-              },
-              {
-                "completedAt": "2026-12-01T10:10:11Z",
-                "conclusion": "skipped",
-                "name": "Post Run actions/setup-python@v5",
-                "number": 39,
-                "startedAt": "2026-12-01T10:10:11Z",
-                "status": "completed"
-              },
-              {
-                "completedAt": "2026-12-01T10:10:11Z",
-                "conclusion": "success",
-                "name": "Post Run actions/checkout@v4",
                 "number": 40,
-                "startedAt": "2026-12-01T10:10:11Z",
-                "status": "completed"
+                "startedAt": "0001-01-01T00:00:00Z",
+                "status": "pending"
               },
               {
-                "completedAt": "2026-12-01T10:10:11Z",
-                "conclusion": "success",
-                "name": "Complete job",
-                "number": 41,
-                "startedAt": "2026-12-01T10:10:11Z",
-                "status": "completed"
-              }
-            ],
-            "url": "https://github.com/chottuapp/ChotuApp-Software/actions/runs/46619475366/job/142545130322"
-          },
-          {
-            "completedAt": "2026-12-01T13:02:35Z",
-            "conclusion": "success",
-            "databaseId": 142560316061,
-            "name": "Archive structured diagnostics",
-            "startedAt": "2026-12-01T13:02:10Z",
-            "status": "completed",
-            "steps": [
-              {
-                "completedAt": "2026-12-01T13:02:14Z",
-                "conclusion": "success",
-                "name": "Set up job",
-                "number": 1,
-                "startedAt": "2026-12-01T13:02:11Z",
-                "status": "completed"
-              },
-              {
-                "completedAt": "2026-12-01T13:02:26Z",
-                "conclusion": "success",
-                "name": "Run actions/checkout@v4",
-                "number": 2,
-                "startedAt": "2026-12-01T13:02:14Z",
-                "status": "completed"
-              },
-              {
-                "completedAt": "2026-12-01T13:02:26Z",
-                "conclusion": "success",
-                "name": "Run actions/setup-python@v5",
-                "number": 3,
-                "startedAt": "2026-12-01T13:02:26Z",
-                "status": "completed"
-              },
-              {
-                "completedAt": "2026-12-01T13:02:28Z",
-                "conclusion": "success",
-                "name": "Run actions/download-artifact@v4",
-                "number": 4,
-                "startedAt": "2026-12-01T13:02:26Z",
-                "status": "completed"
-              },
-              {
-                "completedAt": "2026-12-01T13:02:32Z",
-                "conclusion": "success",
-                "name": "Archive credential-free JSON on the cloud-reports branch",
-                "number": 5,
-                "startedAt": "2026-12-01T13:02:28Z",
-                "status": "completed"
-              },
-              {
-                "completedAt": "2026-12-01T13:02:33Z",
-                "conclusion": "success",
+                "completedAt": "0001-01-01T00:00:00Z",
+                "conclusion": "",
                 "name": "Post Run actions/setup-python@v5",
-                "number": 9,
-                "startedAt": "2026-12-01T13:02:32Z",
-                "status": "completed"
+                "number": 41,
+                "startedAt": "0001-01-01T00:00:00Z",
+                "status": "pending"
               },
               {
-                "completedAt": "2026-12-01T13:02:33Z",
-                "conclusion": "success",
+                "completedAt": "0001-01-01T00:00:00Z",
+                "conclusion": "",
                 "name": "Post Run actions/checkout@v4",
-                "number": 10,
-                "startedAt": "2026-12-01T13:02:33Z",
-                "status": "completed"
-              },
-              {
-                "completedAt": "2026-12-01T13:02:33Z",
-                "conclusion": "success",
-                "name": "Complete job",
-                "number": 11,
-                "startedAt": "2026-12-01T13:02:33Z",
-                "status": "completed"
+                "number": 42,
+                "startedAt": "0001-01-01T00:00:00Z",
+                "status": "pending"
               }
             ],
-            "url": "https://github.com/chottuapp/ChotuApp-Software/actions/runs/46619475366/job/142560316061"
+            "url": "https://github.com/chottuapp/ChotuApp-Software/actions/runs/47062631283/job/144101693140"
           }
         ],
-        "status": "completed"
+        "status": "in_progress"
       },
-      "failed_log": "fetch\tUNKNOWN STEP\t2026-12-01T10:10:04.5627042Z [Xcessories Hub] [10:09:58] HTTP START attempt=1 https://xcessorieshub.com/wp-json/wc/store/v1/products/201103\nfetch\tUNKNOWN STEP\t2026-12-01T10:10:04.5628192Z [Xcessories Hub] [10:09:59] HTTP END status=200 elapsed=0.7s bytes=87309 https://xcessorieshub.com/wp-json/wc/store/v1/products/201103\nfetch\tUNKNOWN STEP\t2026-12-01T10:10:04.5629223Z [Xcessories Hub] [10:09:59] STAGE: WooCommerce public product prices and pages\nfetch\tUNKNOWN STEP\t2026-12-01T10:10:04.5630268Z [Xcessories Hub] [10:09:59] GET_JSON: https://xcessorieshub.com/wp-json/wc/store/v1/products/201104\nfetch\tUNKNOWN STEP\t2026-12-01T10:10:04.5631299Z [Xcessories Hub] [10:09:59] HTTP START attempt=1 https://xcessorieshub.com/wp-json/wc/store/v1/products/201104\nfetch\tUNKNOWN STEP\t2026-12-01T10:10:04.5632455Z [Xcessories Hub] [10:10:00] HTTP END status=200 elapsed=0.7s bytes=87352 https://xcessorieshub.com/wp-json/wc/store/v1/products/201104\nfetch\tUNKNOWN STEP\t2026-12-01T10:10:04.5633372Z __CHOTU_PROGRESS__|50|Active: Xcessories Hub\nfetch\tUNKNOWN STEP\t2026-12-01T10:10:04.5634278Z [Xcessories Hub] [10:10:00] EXCEPTION: ValueError('Overlapping source variation rules disagree; exact storefront resolution required')\nfetch\tUNKNOWN STEP\t2026-12-01T10:10:04.5635255Z [Xcessories Hub] [10:10:00] Traceback (most recent call last):\nfetch\tUNKNOWN STEP\t2026-12-01T10:10:04.5647214Z   File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/.cloud-data/runtime/main.py\", line 2064, in _run_checked\nfetch\tUNKNOWN STEP\t2026-12-01T10:10:04.5648378Z     run_site(site['url'], name, template, log_line)\nfetch\tUNKNOWN STEP\t2026-12-01T10:10:04.5649647Z   File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/.cloud-data/runtime/farda_source_support.py\", line 27, in run_site\nfetch\tUNKNOWN STEP\t2026-12-01T10:10:04.5651372Z     if host not in ('fardafoods.com','shop.fardafoods.com'):return original(base,name,template,log)\nfetch\tUNKNOWN STEP\t2026-12-01T10:10:04.5652518Z                                                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nfetch\tUNKNOWN STEP\t2026-12-01T10:10:04.5653714Z   File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/.cloud-data/runtime/main.py\", line 1557, in run_site\nfetch\tUNKNOWN STEP\t2026-12-01T10:10:04.5654821Z     _chotuapp_run_site_original(base, name, template, intercept)\nfetch\tUNKNOWN STEP\t2026-12-01T10:10:04.5656064Z   File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/.cloud-data/runtime/khaadi_source_support.py\", line 203, in run\nfetch\tUNKNOWN STEP\t2026-12-01T10:10:04.5657457Z     if (urlsplit(base).hostname or '').lower().removeprefix('www.') not in ('khaadi.com','pk.khaadi.com'):return original(base,name,template,log)\nfetch\tUNKNOWN STEP\t2026-12-01T10:10:04.5658546Z                                                                                                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nfetch\tUNKNOWN STEP\t2026-12-01T10:10:04.5659927Z   File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/.cloud-data/runtime/sapphire_source_support.py\", line 255, in run\nfetch\tUNKNOWN STEP\t2026-12-01T10:10:04.5698570Z            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nfetch\tUNKNOWN STEP\t2026-12-01T10:10:04.5699728Z   File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/.cloud-data/runtime/woocommerce_source_support.py\", line 306, in export\nfetch\tUNKNOWN STEP\t2026-12-01T10:10:04.5700816Z     vs=variants(p,get);offers=[(v,a,offer(v)) for v,a in vs]\nfetch\tUNKNOWN STEP\t2026-12-01T10:10:04.5701360Z        ^^^^^^^^^^^^^^^\nfetch\tUNKNOWN STEP\t2026-12-01T10:10:04.5702256Z   File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/.cloud-data/runtime/woocommerce_source_support.py\", line 70, in variants\nfetch\tUNKNOWN STEP\t2026-12-01T10:10:04.5703628Z     if signature(old)!=signature(v):raise ValueError('Overlapping source variation rules disagree; exact storefront resolution required')\nfetch\tUNKNOWN STEP\t2026-12-01T10:10:04.5704619Z                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nfetch\tUNKNOWN STEP\t2026-12-01T10:10:04.5705507Z ValueError: Overlapping source variation rules disagree; exact storefront resolution required\nfetch\tUNKNOWN STEP\t2026-12-01T10:10:04.5706103Z \nfetch\tUNKNOWN STEP\t2026-12-01T10:10:04.5706603Z [Xcessories Hub] FAILED: Xcessories Hub: Overlapping source variation rules disagree; exact storefront resolution required\nfetch\tUNKNOWN STEP\t2026-12-01T10:10:04.5707298Z [Xcessories Hub] [10:10:00] STAGE: Idle\nfetch\tUNKNOWN STEP\t2026-12-01T10:10:04.5708059Z FAILED: Xcessories Hub: FAILED: Xcessories Hub: Overlapping source variation rules disagree; exact storefront resolution required\nfetch\tUNKNOWN STEP\t2026-12-01T10:10:04.5708823Z False\nfetch\tUNKNOWN STEP\t2026-12-01T10:10:04.5709591Z Checkpoint lossless cache migration: 110 legacy responses compressed; all source bytes and hashes remain verifiable.\nfetch\tUNKNOWN STEP\t2026-12-01T10:10:04.5710586Z Checkpoint packaging: excluding request caches for 1 completed stores; Excel files and audits retained.\nfetch\tUNKNOWN STEP\t2026-12-01T10:10:04.5711496Z Checkpoint saved: /home/runner/work/ChotuApp-Software/ChotuApp-Software/checkpoint.zip\nfetch\tUNKNOWN STEP\t2026-12-01T10:10:04.5712074Z RUN SUMMARY:\nfetch\tUNKNOWN STEP\t2026-12-01T10:10:04.5712870Z Hilm Chapals: DONE \u2014 101 products, 654 variants; Hilm Chapals.xlsx (REVIEW)\nfetch\tUNKNOWN STEP\t2026-12-01T10:10:04.5713996Z Xcessories Hub: FAILED \u2014 FAILED: Xcessories Hub: Overlapping source variation rules disagree; exact storefront resolution required\nfetch\tUNKNOWN STEP\t2026-12-01T10:10:04.5714883Z Checkpoint: saved\nfetch\tUNKNOWN STEP\t2026-12-01T10:10:04.5715614Z Run finished. Excel files: /home/runner/work/ChotuApp-Software/ChotuApp-Software/.cloud-data/ANAS_DATA_FETCH\nfetch\tUNKNOWN STEP\t2026-12-01T10:10:04.5734990Z ##[error]Process completed with exit code 2.\nfetch\tUNKNOWN STEP\t2026-12-01T10:10:04.5782294Z ##[group]Run python cloud/diagnostics.py --data .cloud-data --output .cloud-data/diagnostics\nfetch\tUNKNOWN STEP\t2026-12-01T10:10:04.5782911Z ^[[36;1mpython cloud/diagnostics.py --data .cloud-data --output .cloud-data/diagnostics^[[0m\nfetch\tUNKNOWN STEP\t2026-12-01T10:10:04.5811502Z shell: /usr/bin/bash -e {0}\nfetch\tUNKNOWN STEP\t2026-12-01T10:10:04.5811837Z env:\nfetch\tUNKNOWN STEP\t2026-12-01T10:10:04.5812247Z   CHOTUAPP_CLOUD_DATA: /home/runner/work/ChotuApp-Software/ChotuApp-Software/.cloud-data\nfetch\tUNKNOWN STEP\t2026-12-01T10:10:04.5812836Z   CLOUD_RUNNER_GROUP: audit804-fresh804-20261026-5d42fe35-refresh20261201-63280dde-18\nfetch\tUNKNOWN STEP\t2026-12-01T10:10:04.5813272Z   CLOUD_PARTITION_RESUME: false\nfetch\tUNKNOWN STEP\t2026-12-01T10:10:04.5813834Z   CLOUD_STORES: [{\"name\":\"Hilm Chapals\",\"url\":\"https://www.hilmchapals.com\"},{\"name\":\"Xcessories Hub\",\"url\":\"https://xcessorieshub.com\"}]\nfetch\tUNKNOWN STEP\t2026-12-01T10:10:04.5814378Z   CLOUD_MINUTES: 300\nfetch\tUNKNOWN STEP\t2026-12-01T10:10:04.5814635Z   RESUME_RUN_ID: \nfetch\tUNKNOWN STEP\t2026-12-01T10:10:04.5814884Z   SAVE_CHECKPOINT: true\nfetch\tUNKNOWN STEP\t2026-12-01T10:10:10.1037277Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib/pkgconfig\nfetch\tUNKNOWN STEP\t2026-12-01T10:10:10.1037741Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64\nfetch\tUNKNOWN STEP\t2026-12-01T10:10:10.1038173Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64\nfetch\tUNKNOWN STEP\t2026-12-01T10:10:10.1038602Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64\nfetch\tUNKNOWN STEP\t2026-12-01T10:10:10.1039029Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib\n[credential-bearing log line removed]\nfetch\tUNKNOWN STEP\t2026-12-01T10:10:10.1042115Z ##[endgroup]\nfetch\tUNKNOWN STEP\t2026-12-01T10:10:11.0731096Z No continuation: completed, stopped manually, unauthorized or not a time-budget stop.\nfetch\tUNKNOWN STEP\t2026-12-01T10:10:11.1010323Z Post job cleanup.\nfetch\tUNKNOWN STEP\t2026-12-01T10:10:11.1096604Z Post job cleanup.\nfetch\tUNKNOWN STEP\t2026-12-01T10:10:11.1937921Z [command]/usr/bin/git version\nfetch\tUNKNOWN STEP\t2026-12-01T10:10:11.1975626Z git version 2.56.1\nfetch\tUNKNOWN STEP\t2026-12-01T10:10:11.2008666Z Temporarily overriding HOME='/home/runner/work/_temp/89bcfae2-f6e7-431e-9dad-e222f84a9e90' before making global git config changes\nfetch\tUNKNOWN STEP\t2026-12-01T10:10:11.2010468Z Adding repository directory to the temporary git global config as a safe directory\nfetch\tUNKNOWN STEP\t2026-12-01T10:10:11.2014302Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/ChotuApp-Software/ChotuApp-Software\nfetch\tUNKNOWN STEP\t2026-12-01T10:10:11.2052139Z [command]/usr/bin/git config --local --name-only --get-regexp core\\.sshCommand\nfetch\tUNKNOWN STEP\t2026-12-01T10:10:11.2085878Z [command]/usr/bin/git submodule foreach --recursive sh -c \"git config --local --name-only --get-regexp 'core\\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :\"\nfetch\tUNKNOWN STEP\t2026-12-01T10:10:11.2316195Z [command]/usr/bin/git config --local --name-only --get-regexp http\\.https\\:\\/\\/github\\.com\\/\\.extraheader\nfetch\tUNKNOWN STEP\t2026-12-01T10:10:11.2338848Z http.https://github.com/.extraheader",
+      "log_unavailable": "run 47062631283 is still in progress; logs will be available when it is complete\n",
       "artifacts": [
         {
           "name": "chotuapp-live-logs",
-          "id": 15474770967,
+          "id": 15699091218,
           "expired": false,
-          "size_in_bytes": 69771
-        },
-        {
-          "name": "chotuapp-excel-files",
-          "id": 15474675848,
-          "expired": false,
-          "size_in_bytes": 226300
-        },
-        {
-          "name": "chotuapp-diagnostics",
-          "id": 15474381467,
-          "expired": false,
-          "size_in_bytes": 67920
-        },
-        {
-          "name": "chotuapp-checkpoint",
-          "id": 15474296712,
-          "expired": false,
-          "size_in_bytes": 27166990
+          "size_in_bytes": 52509
         }
       ],
-      "annotations": [
-        {
-          "level": "warning",
-          "message": "Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4, actions/setup-python@v5, actions/upload-artifact@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/"
-        },
-        {
-          "level": "failure",
-          "message": "Process completed with exit code 2."
-        }
-      ],
-      "console-tail.txt": "[Xcessories Hub] [10:09:57] GET_JSON: https://xcessorieshub.com/wp-json/wc/store/v1/products/201088\n[Xcessories Hub] [10:09:57] HTTP START attempt=1 https://xcessorieshub.com/wp-json/wc/store/v1/products/201088\n[Xcessories Hub] [10:09:58] HTTP END status=200 elapsed=1.0s bytes=98847 https://xcessorieshub.com/wp-json/wc/store/v1/products/201088\n[Xcessories Hub] [10:09:58] STAGE: WooCommerce public product prices and pages\n[Xcessories Hub] [10:09:58] GET_JSON: https://xcessorieshub.com/wp-json/wc/store/v1/products/201103\n[Xcessories Hub] [10:09:58] HTTP START attempt=1 https://xcessorieshub.com/wp-json/wc/store/v1/products/201103\n[Xcessories Hub] [10:09:59] HTTP END status=200 elapsed=0.7s bytes=87309 https://xcessorieshub.com/wp-json/wc/store/v1/products/201103\n[Xcessories Hub] [10:09:59] STAGE: WooCommerce public product prices and pages\n[Xcessories Hub] [10:09:59] GET_JSON: https://xcessorieshub.com/wp-json/wc/store/v1/products/201104\n[Xcessories Hub] [10:09:59] HTTP START attempt=1 https://xcessorieshub.com/wp-json/wc/store/v1/products/201104\n[Xcessories Hub] [10:10:00] HTTP END status=200 elapsed=0.7s bytes=87352 https://xcessorieshub.com/wp-json/wc/store/v1/products/201104\n__CHOTU_PROGRESS__|50|Active: Xcessories Hub\n[Xcessories Hub] [10:10:00] EXCEPTION: ValueError('Overlapping source variation rules disagree; exact storefront resolution required')\n[Xcessories Hub] [10:10:00] Traceback (most recent call last):\n  File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/.cloud-data/runtime/main.py\", line 2064, in _run_checked\n    run_site(site['url'], name, template, log_line)\n  File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/.cloud-data/runtime/farda_source_support.py\", line 27, in run_site\n    if host not in ('fardafoods.com','shop.fardafoods.com'):return original(base,name,template,log)\n                                                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/.cloud-data/runtime/main.py\", line 1557, in run_site\n    _chotuapp_run_site_original(base, name, template, intercept)\n  File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/.cloud-data/runtime/khaadi_source_support.py\", line 203, in run\n    if (urlsplit(base).hostname or '').lower().removeprefix('www.') not in ('khaadi.com','pk.khaadi.com'):return original(base,name,template,log)\n                                                                                                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/.cloud-data/runtime/sapphire_source_support.py\", line 255, in run\n    if (urlsplit(base).hostname or '').lower().removeprefix('www.') not in ('sapphireonline.pk','pk.sapphireonline.pk'):return original(base,name,template,log)\n                                                                                                                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/.cloud-data/runtime/alfateh_source_support.py\", line 128, in run\n    if (urlsplit(base).hostname or '').removeprefix('www.')!='alfatehgarments.com':return original(base,name,template,log)\n                                                                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/.cloud-data/runtime/public_catalog_support.py\", line 56, in run\n    if (urlsplit(url).hostname or '').removeprefix('www.')!=urlsplit(base).hostname.removeprefix('www.'):return original(url,store,template,log)\n                                                                                                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/.cloud-data/runtime/public_catalog_support.py\", line 56, in run\n    if (urlsplit(url).hostname or '').removeprefix('www.')!=urlsplit(base).hostname.removeprefix('www.'):return original(url,store,template,log)\n                                                                                                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/.cloud-data/runtime/breakout_source_support.py\", line 7, in run\n    if (urlsplit(base).hostname or '').removeprefix('www.')!='breakout.com.pk':return original(base,name,template,log)\n                                                                                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/.cloud-data/runtime/website_order_support.py\", line 221, in run\n    try:return original(base,name,template,log)\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/.cloud-data/runtime/collection_scope_support.py\", line 25, in run\n    if not scope:return original(base,name,template,log)\n                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/.cloud-data/runtime/axis_source_support.py\", line 223, in run\n    if base.rstrip('/')!=BASE:return original(base,name,template,log)\n                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/.cloud-data/runtime/chotu_groceries_source_support.py\", line 362, in run\n    if (urlsplit(base).hostname or '').removeprefix('www.')!='naheed.pk':return original(base,name,template,log)\n                                                                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/.cloud-data/runtime/magento_source_support.py\", line 191, in run\n    if base.rstrip('/')!=BASE:return original(base,name,template,log)\n                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/.cloud-data/runtime/meat_source_support.py\", line 146, in run\n    if (urlsplit(base).hostname or '').removeprefix('www.')!='barkatmeathouse.com':return original(base,name,template,log)\n                                                                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/.cloud-data/runtime/woocommerce_source_support.py\", line 402, in run\n    return export(g,base,name,template,log)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/.cloud-data/runtime/woocommerce_source_support.py\", line 306, in export\n    vs=variants(p,get);offers=[(v,a,offer(v)) for v,a in vs]\n       ^^^^^^^^^^^^^^^\n  File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/.cloud-data/runtime/woocommerce_source_support.py\", line 70, in variants\n    if signature(old)!=signature(v):raise ValueError('Overlapping source variation rules disagree; exact storefront resolution required')\n                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nValueError: Overlapping source variation rules disagree; exact storefront resolution required\n\n[Xcessories Hub] FAILED: Xcessories Hub: Overlapping source variation rules disagree; exact storefront resolution required\n[Xcessories Hub] [10:10:00] STAGE: Idle\nFAILED: Xcessories Hub: FAILED: Xcessories Hub: Overlapping source variation rules disagree; exact storefront resolution required\nFalse\nCheckpoint lossless cache migration: 110 legacy responses compressed; all source bytes and hashes remain verifiable.\nCheckpoint packaging: excluding request caches for 1 completed stores; Excel files and audits retained.\nCheckpoint saved: /home/runner/work/ChotuApp-Software/ChotuApp-Software/checkpoint.zip\nRUN SUMMARY:\nHilm Chapals: DONE \u2014 101 products, 654 variants; Hilm Chapals.xlsx (REVIEW)\nXcessories Hub: FAILED \u2014 FAILED: Xcessories Hub: Overlapping source variation rules disagree; exact storefront resolution required\nCheckpoint: saved\nRun finished. Excel files: /home/runner/work/ChotuApp-Software/ChotuApp-Software/.cloud-data/ANAS_DATA_FETCH",
-      "store-status.txt": "Updated (UTC): 2026-12-01T10:10:02.620683+00:00\nSaved Excel files: 1\nSaved means exported; review/audit warnings must still be checked.\n\nSAVED FILES\n1. Hilm Chapals.xlsx\n\nSTORE STATUS\nHilm Chapals: done\n  Last successful HTTP response (UTC): 2026-12-01T09:52:45.214768+00:00\nXcessories Hub: failed\n  Stage: Idle\n  Last successful HTTP response (UTC): 2026-12-01T10:10:00.179633+00:00",
-      "fetch-log.txt": "[Xcessories Hub] [10:09:31] HTTP END status=200 elapsed=1.0s bytes=100528 https://xcessorieshub.com/wp-json/wc/store/v1/products/201399\n[Xcessories Hub] WOO PRODUCT PROGRESS: 602/3156 checked; 600 retained\n[Xcessories Hub] [10:09:31] STAGE: WooCommerce public product prices and pages\n[Xcessories Hub] [10:09:31] GET_JSON: https://xcessorieshub.com/wp-json/wc/store/v1/products/201388\n[Xcessories Hub] [10:09:31] HTTP START attempt=1 https://xcessorieshub.com/wp-json/wc/store/v1/products/201388\n[Xcessories Hub] [10:09:33] HTTP END status=200 elapsed=1.6s bytes=95890 https://xcessorieshub.com/wp-json/wc/store/v1/products/201388\n[Xcessories Hub] WOO PRODUCT PROGRESS: 603/3156 checked; 601 retained\n[Xcessories Hub] [10:09:33] STAGE: WooCommerce public product prices and pages\n[Xcessories Hub] [10:09:33] GET_JSON: https://xcessorieshub.com/wp-json/wc/store/v1/products/201383\n[Xcessories Hub] [10:09:33] HTTP START attempt=1 https://xcessorieshub.com/wp-json/wc/store/v1/products/201383\n[Xcessories Hub] [10:09:34] HTTP END status=200 elapsed=1.2s bytes=89779 https://xcessorieshub.com/wp-json/wc/store/v1/products/201383\n[Xcessories Hub] WOO PRODUCT PROGRESS: 604/3156 checked; 602 retained\n[Xcessories Hub] [10:09:35] STAGE: WooCommerce public product prices and pages\n[Xcessories Hub] [10:09:35] GET_JSON: https://xcessorieshub.com/wp-json/wc/store/v1/products/201322\n[Xcessories Hub] [10:09:35] HTTP START attempt=1 https://xcessorieshub.com/wp-json/wc/store/v1/products/201322\n[Xcessories Hub] [10:09:36] HTTP END status=200 elapsed=1.0s bytes=96035 https://xcessorieshub.com/wp-json/wc/store/v1/products/201322\n[Xcessories Hub] WOO PRODUCT PROGRESS: 605/3156 checked; 603 retained\n[Xcessories Hub] [10:09:36] STAGE: WooCommerce public product prices and pages\n[Xcessories Hub] [10:09:36] GET_JSON: https://xcessorieshub.com/wp-json/wc/store/v1/products/201311\n[Xcessories Hub] [10:09:36] HTTP START attempt=1 https://xcessorieshub.com/wp-json/wc/store/v1/products/201311\n[Xcessories Hub] [10:09:37] HTTP END status=200 elapsed=1.1s bytes=100759 https://xcessorieshub.com/wp-json/wc/store/v1/products/201311\n[Xcessories Hub] WOO PRODUCT PROGRESS: 606/3156 checked; 604 retained\n[Xcessories Hub] [10:09:38] STAGE: WooCommerce public product prices and pages\n[Xcessories Hub] [10:09:38] GET_JSON: https://xcessorieshub.com/wp-json/wc/store/v1/products/201303\n[Xcessories Hub] [10:09:38] HTTP START attempt=1 https://xcessorieshub.com/wp-json/wc/store/v1/products/201303\n[Xcessories Hub] [10:09:39] HTTP END status=200 elapsed=1.3s bytes=90944 https://xcessorieshub.com/wp-json/wc/store/v1/products/201303\n[Xcessories Hub] WOO PRODUCT PROGRESS: 607/3156 checked; 605 retained\n[Xcessories Hub] [10:09:39] STAGE: WooCommerce public product prices and pages\n[Xcessories Hub] [10:09:39] GET_JSON: https://xcessorieshub.com/wp-json/wc/store/v1/products/201299\n[Xcessories Hub] [10:09:39] HTTP START attempt=1 https://xcessorieshub.com/wp-json/wc/store/v1/products/201299\n[Xcessories Hub] [10:09:40] HTTP END status=200 elapsed=1.2s bytes=97664 https://xcessorieshub.com/wp-json/wc/store/v1/products/201299\n[Xcessories Hub] WOO PRODUCT PROGRESS: 608/3156 checked; 606 retained\n[Xcessories Hub] [10:09:41] STAGE: WooCommerce public product prices and pages\n[Xcessories Hub] [10:09:41] GET_JSON: https://xcessorieshub.com/wp-json/wc/store/v1/products/201287\n[Xcessories Hub] [10:09:41] HTTP START attempt=1 https://xcessorieshub.com/wp-json/wc/store/v1/products/201287\n[Xcessories Hub] [10:09:42] HTTP END status=200 elapsed=1.2s bytes=98751 https://xcessorieshub.com/wp-json/wc/store/v1/products/201287\n[Xcessories Hub] [10:09:42] STAGE: WooCommerce public product prices and pages\n[Xcessories Hub] [10:09:42] GET_JSON: https://xcessorieshub.com/wp-json/wc/store/v1/products/201294\n[Xcessories Hub] [10:09:42] HTTP START attempt=1 https://xcessorieshub.com/wp-json/wc/store/v1/products/201294\n[Xcessories Hub] [10:09:43] HTTP END status=200 elapsed=0.8s bytes=87666 https://xcessorieshub.com/wp-json/wc/store/v1/products/201294\n[Xcessories Hub] [10:09:43] STAGE: WooCommerce public product prices and pages\n[Xcessories Hub] [10:09:43] GET_JSON: https://xcessorieshub.com/wp-json/wc/store/v1/products/201295\n[Xcessories Hub] [10:09:43] HTTP START attempt=1 https://xcessorieshub.com/wp-json/wc/store/v1/products/201295\n[Xcessories Hub] [10:09:43] HTTP END status=200 elapsed=0.8s bytes=87710 https://xcessorieshub.com/wp-json/wc/store/v1/products/201295\n[Xcessories Hub] WOO PRODUCT PROGRESS: 609/3156 checked; 607 retained\n[Xcessories Hub] [10:09:44] STAGE: WooCommerce public product prices and pages\n[Xcessories Hub] [10:09:44] GET_JSON: https://xcessorieshub.com/wp-json/wc/store/v1/products/201268\n[Xcessories Hub] [10:09:44] HTTP START attempt=1 https://xcessorieshub.com/wp-json/wc/store/v1/products/201268\n[Xcessories Hub] [10:09:45] HTTP END status=200 elapsed=0.9s bytes=95251 https://xcessorieshub.com/wp-json/wc/store/v1/products/201268\n[Xcessories Hub] [10:09:45] STAGE: WooCommerce public product prices and pages\n[Xcessories Hub] [10:09:45] GET_JSON: https://xcessorieshub.com/wp-json/wc/store/v1/products/201278\n[Xcessories Hub] [10:09:45] HTTP START attempt=1 https://xcessorieshub.com/wp-json/wc/store/v1/products/201278\n[Xcessories Hub] [10:09:45] HTTP END status=200 elapsed=0.8s bytes=88107 https://xcessorieshub.com/wp-json/wc/store/v1/products/201278\n[Xcessories Hub] [10:09:45] STAGE: WooCommerce public product prices and pages\n[Xcessories Hub] [10:09:45] GET_JSON: https://xcessorieshub.com/wp-json/wc/store/v1/products/201277\n[Xcessories Hub] [10:09:45] HTTP START attempt=1 https://xcessorieshub.com/wp-json/wc/store/v1/products/201277\n[Xcessories Hub] [10:09:46] HTTP END status=200 elapsed=0.8s bytes=88102 https://xcessorieshub.com/wp-json/wc/store/v1/products/201277\n[Xcessories Hub] [10:09:46] STAGE: WooCommerce public product prices and pages\n[Xcessories Hub] [10:09:46] GET_JSON: https://xcessorieshub.com/wp-json/wc/store/v1/products/201279\n[Xcessories Hub] [10:09:46] HTTP START attempt=1 https://xcessorieshub.com/wp-json/wc/store/v1/products/201279\n[Xcessories Hub] [10:09:47] HTTP END status=200 elapsed=0.7s bytes=88150 https://xcessorieshub.com/wp-json/wc/store/v1/products/201279\n[Xcessories Hub] [10:09:47] STAGE: WooCommerce public product prices and pages\n[Xcessories Hub] [10:09:47] GET_JSON: https://xcessorieshub.com/wp-json/wc/store/v1/products/201280\n[Xcessories Hub] [10:09:47] HTTP START attempt=1 https://xcessorieshub.com/wp-json/wc/store/v1/products/201280\n[Xcessories Hub] [10:09:48] HTTP END status=200 elapsed=0.7s bytes=88155 https://xcessorieshub.com/wp-json/wc/store/v1/products/201280\n[Xcessories Hub] WOO PRODUCT PROGRESS: 610/3156 checked; 608 retained\n[Xcessories Hub] [10:09:48] STAGE: WooCommerce public product prices and pages\n[Xcessories Hub] [10:09:48] GET_JSON: https://xcessorieshub.com/wp-json/wc/store/v1/products/201170\n[Xcessories Hub] [10:09:48] HTTP START attempt=1 https://xcessorieshub.com/wp-json/wc/store/v1/products/201170\n[Xcessories Hub] [10:09:49] HTTP END status=200 elapsed=0.9s bytes=90824 https://xcessorieshub.com/wp-json/wc/store/v1/products/201170\n[Xcessories Hub] WOO PRODUCT PROGRESS: 611/3156 checked; 609 retained\n[Xcessories Hub] [10:09:49] STAGE: WooCommerce public product prices and pages\n[Xcessories Hub] [10:09:49] GET_JSON: https://xcessorieshub.com/wp-json/wc/store/v1/products/201147\n[Xcessories Hub] [10:09:49] HTTP START attempt=1 https://xcessorieshub.com/wp-json/wc/store/v1/products/201147\n[Xcessories Hub] [10:09:50] HTTP END status=200 elapsed=1.0s bytes=93105 https://xcessorieshub.com/wp-json/wc/store/v1/products/201147\n[Xcessories Hub] [10:09:50] STAGE: WooCommerce public product prices and pages\n[Xcessories Hub] [10:09:50] GET_JSON: https://xcessorieshub.com/wp-json/wc/store/v1/products/201152\n[Xcessories Hub] [10:09:50] HTTP START attempt=1 https://xcessorieshub.com/wp-json/wc/store/v1/products/201152\n[Xcessories Hub] [10:09:51] HTTP END status=200 elapsed=0.8s bytes=87639 https://xcessorieshub.com/wp-json/wc/store/v1/products/201152\n[Xcessories Hub] [10:09:51] STAGE: WooCommerce public product prices and pages\n[Xcessories Hub] [10:09:51] GET_JSON: https://xcessorieshub.com/wp-json/wc/store/v1/products/201153\n[Xcessories Hub] [10:09:51] HTTP START attempt=1 https://xcessorieshub.com/wp-json/wc/store/v1/products/201153\n[Xcessories Hub] [10:09:52] HTTP END status=200 elapsed=0.8s bytes=87639 https://xcessorieshub.com/wp-json/wc/store/v1/products/201153\n[Xcessories Hub] WOO PRODUCT PROGRESS: 612/3156 checked; 610 retained\n[Xcessories Hub] [10:09:52] STAGE: WooCommerce public product prices and pages\n[Xcessories Hub] [10:09:52] GET_JSON: https://xcessorieshub.com/wp-json/wc/store/v1/products/201143\n[Xcessories Hub] [10:09:52] HTTP START attempt=1 https://xcessorieshub.com/wp-json/wc/store/v1/products/201143\n[Xcessories Hub] [10:09:53] HTTP END status=200 elapsed=0.9s bytes=92724 https://xcessorieshub.com/wp-json/wc/store/v1/products/201143\n[Xcessories Hub] WOO PRODUCT PROGRESS: 613/3156 checked; 611 retained\n[Xcessories Hub] [10:09:53] STAGE: WooCommerce public product prices and pages\n[Xcessories Hub] [10:09:53] GET_JSON: https://xcessorieshub.com/wp-json/wc/store/v1/products/201136\n[Xcessories Hub] [10:09:53] HTTP START attempt=1 https://xcessorieshub.com/wp-json/wc/store/v1/products/201136\n[Xcessories Hub] [10:09:54] HTTP END status=200 elapsed=1.0s bytes=92111 https://xcessorieshub.com/wp-json/wc/store/v1/products/201136\n[Xcessories Hub] [10:09:54] STAGE: WooCommerce public product prices and pages\n[Xcessories Hub] [10:09:54] GET_JSON: https://xcessorieshub.com/wp-json/wc/store/v1/products/201139\n[Xcessories Hub] [10:09:54] HTTP START attempt=1 https://xcessorieshub.com/wp-json/wc/store/v1/products/201139\n[Xcessories Hub] [10:09:55] HTTP END status=200 elapsed=0.7s bytes=87336 https://xcessorieshub.com/wp-json/wc/store/v1/products/201139\n[Xcessories Hub] [10:09:55] STAGE: WooCommerce public product prices and pages\n[Xcessories Hub] [10:09:55] GET_JSON: https://xcessorieshub.com/wp-json/wc/store/v1/products/201140\n[Xcessories Hub] [10:09:55] HTTP START attempt=1 https://xcessorieshub.com/wp-json/wc/store/v1/products/201140\n[Xcessories Hub] [10:09:56] HTTP END status=200 elapsed=0.7s bytes=87356 https://xcessorieshub.com/wp-json/wc/store/v1/products/201140\n[Xcessories Hub] WOO PRODUCT PROGRESS: 614/3156 checked; 612 retained\n[Xcessories Hub] [10:09:56] STAGE: WooCommerce public product prices and pages\n[Xcessories Hub] [10:09:56] GET_JSON: https://xcessorieshub.com/wp-json/wc/store/v1/products/201112\n[Xcessories Hub] [10:09:56] HTTP START attempt=1 https://xcessorieshub.com/wp-json/wc/store/v1/products/201112\n[Xcessories Hub] [10:09:57] HTTP END status=200 elapsed=0.9s bytes=94213 https://xcessorieshub.com/wp-json/wc/store/v1/products/201112\n[Xcessories Hub] WOO PRODUCT PROGRESS: 615/3156 checked; 613 retained\n[Xcessories Hub] [10:09:57] STAGE: WooCommerce public product prices and pages\n[Xcessories Hub] [10:09:57] GET_JSON: https://xcessorieshub.com/wp-json/wc/store/v1/products/201088\n[Xcessories Hub] [10:09:57] HTTP START attempt=1 https://xcessorieshub.com/wp-json/wc/store/v1/products/201088\n[Xcessories Hub] [10:09:58] HTTP END status=200 elapsed=1.0s bytes=98847 https://xcessorieshub.com/wp-json/wc/store/v1/products/201088\n[Xcessories Hub] [10:09:58] STAGE: WooCommerce public product prices and pages\n[Xcessories Hub] [10:09:58] GET_JSON: https://xcessorieshub.com/wp-json/wc/store/v1/products/201103\n[Xcessories Hub] [10:09:58] HTTP START attempt=1 https://xcessorieshub.com/wp-json/wc/store/v1/products/201103\n[Xcessories Hub] [10:09:59] HTTP END status=200 elapsed=0.7s bytes=87309 https://xcessorieshub.com/wp-json/wc/store/v1/products/201103\n[Xcessories Hub] [10:09:59] STAGE: WooCommerce public product prices and pages\n[Xcessories Hub] [10:09:59] GET_JSON: https://xcessorieshub.com/wp-json/wc/store/v1/products/201104\n[Xcessories Hub] [10:09:59] HTTP START attempt=1 https://xcessorieshub.com/wp-json/wc/store/v1/products/201104\n[Xcessories Hub] [10:10:00] HTTP END status=200 elapsed=0.7s bytes=87352 https://xcessorieshub.com/wp-json/wc/store/v1/products/201104\n__CHOTU_PROGRESS__|50|Active: Xcessories Hub\n[Xcessories Hub] [10:10:00] EXCEPTION: ValueError('Overlapping source variation rules disagree; exact storefront resolution required')\n[Xcessories Hub] [10:10:00] Traceback (most recent call last):\n  File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/.cloud-data/runtime/main.py\", line 2064, in _run_checked\n    run_site(site['url'], name, template, log_line)\n  File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/.cloud-data/runtime/farda_source_support.py\", line 27, in run_site\n    if host not in ('fardafoods.com','shop.fardafoods.com'):return original(base,name,template,log)\n                                                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/.cloud-data/runtime/main.py\", line 1557, in run_site\n    _chotuapp_run_site_original(base, name, template, intercept)\n  File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/.cloud-data/runtime/khaadi_source_support.py\", line 203, in run\n    if (urlsplit(base).hostname or '').lower().removeprefix('www.') not in ('khaadi.com','pk.khaadi.com'):return original(base,name,template,log)\n                                                                                                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/.cloud-data/runtime/sapphire_source_support.py\", line 255, in run\n    if (urlsplit(base).hostname or '').lower().removeprefix('www.') not in ('sapphireonline.pk','pk.sapphireonline.pk'):return original(base,name,template,log)\n                                                                                                                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/.cloud-data/runtime/alfateh_source_support.py\", line 128, in run\n    if (urlsplit(base).hostname or '').removeprefix('www.')!='alfatehgarments.com':return original(base,name,template,log)\n                                                                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/.cloud-data/runtime/public_catalog_support.py\", line 56, in run\n    if (urlsplit(url).hostname or '').removeprefix('www.')!=urlsplit(base).hostname.removeprefix('www.'):return original(url,store,template,log)\n                                                                                                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/.cloud-data/runtime/public_catalog_support.py\", line 56, in run\n    if (urlsplit(url).hostname or '').removeprefix('www.')!=urlsplit(base).hostname.removeprefix('www.'):return original(url,store,template,log)\n                                                                                                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/.cloud-data/runtime/breakout_source_support.py\", line 7, in run\n    if (urlsplit(base).hostname or '').removeprefix('www.')!='breakout.com.pk':return original(base,name,template,log)\n                                                                                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/.cloud-data/runtime/website_order_support.py\", line 221, in run\n    try:return original(base,name,template,log)\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/.cloud-data/runtime/collection_scope_support.py\", line 25, in run\n    if not scope:return original(base,name,template,log)\n                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/.cloud-data/runtime/axis_source_support.py\", line 223, in run\n    if base.rstrip('/')!=BASE:return original(base,name,template,log)\n                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/.cloud-data/runtime/chotu_groceries_source_support.py\", line 362, in run\n    if (urlsplit(base).hostname or '').removeprefix('www.')!='naheed.pk':return original(base,name,template,log)\n                                                                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/.cloud-data/runtime/magento_source_support.py\", line 191, in run\n    if base.rstrip('/')!=BASE:return original(base,name,template,log)\n                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/.cloud-data/runtime/meat_source_support.py\", line 146, in run\n    if (urlsplit(base).hostname or '').removeprefix('www.')!='barkatmeathouse.com':return original(base,name,template,log)\n                                                                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/.cloud-data/runtime/woocommerce_source_support.py\", line 402, in run\n    return export(g,base,name,template,log)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/.cloud-data/runtime/woocommerce_source_support.py\", line 306, in export\n    vs=variants(p,get);offers=[(v,a,offer(v)) for v,a in vs]\n       ^^^^^^^^^^^^^^^\n  File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/.cloud-data/runtime/woocommerce_source_support.py\", line 70, in variants\n    if signature(old)!=signature(v):raise ValueError('Overlapping source variation rules disagree; exact storefront resolution required')\n                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nValueError: Overlapping source variation rules disagree; exact storefront resolution required\n\n[Xcessories Hub] FAILED: Xcessories Hub: Overlapping source variation rules disagree; exact storefront resolution required\n[Xcessories Hub] [10:10:00] STAGE: Idle\nFAILED: Xcessories Hub: FAILED: Xcessories Hub: Overlapping source variation rules disagree; exact storefront resolution required\nFalse"
-    },
-    {
-      "target": "46619428246",
-      "state": {
-        "conclusion": "failure",
-        "displayTitle": "Cloud group audit804-fresh804-20261026-5d42fe35-refresh20261201-63280dde-8",
-        "headSha": "c058933132f17342283ab20e66c331b02ea74ec5",
-        "jobs": [
-          {
-            "completedAt": "2026-12-01T09:50:03Z",
-            "conclusion": "failure",
-            "databaseId": 142544985288,
-            "name": "fetch",
-            "startedAt": "2026-12-01T09:44:03Z",
-            "status": "completed",
-            "steps": [
-              {
-                "completedAt": "2026-12-01T09:44:05Z",
-                "conclusion": "success",
-                "name": "Set up job",
-                "number": 1,
-                "startedAt": "2026-12-01T09:44:03Z",
-                "status": "completed"
-              },
-              {
-                "completedAt": "2026-12-01T09:44:14Z",
-                "conclusion": "success",
-                "name": "Run actions/checkout@v4",
-                "number": 2,
-                "startedAt": "2026-12-01T09:44:05Z",
-                "status": "completed"
-              },
-              {
-                "completedAt": "2026-12-01T09:44:15Z",
-                "conclusion": "success",
-                "name": "Run actions/setup-python@v5",
-                "number": 3,
-                "startedAt": "2026-12-01T09:44:14Z",
-                "status": "completed"
-              },
-              {
-                "completedAt": "2026-12-01T09:44:22Z",
-                "conclusion": "success",
-                "name": "Install extraction dependencies",
-                "number": 4,
-                "startedAt": "2026-12-01T09:44:15Z",
-                "status": "completed"
-              },
-              {
-                "completedAt": "2026-12-01T09:44:28Z",
-                "conclusion": "success",
-                "name": "Verify standalone continuation and owner-policy guards",
-                "number": 5,
-                "startedAt": "2026-12-01T09:44:22Z",
-                "status": "completed"
-              },
-              {
-                "completedAt": "2026-12-01T09:44:28Z",
-                "conclusion": "skipped",
-                "name": "Restore optional saved run",
-                "number": 6,
-                "startedAt": "2026-12-01T09:44:28Z",
-                "status": "completed"
-              },
-              {
-                "completedAt": "2026-12-01T09:45:05Z",
-                "conclusion": "success",
-                "name": "Install Czone browser fallback when needed",
-                "number": 7,
-                "startedAt": "2026-12-01T09:44:28Z",
-                "status": "completed"
-              },
-              {
-                "completedAt": "2026-12-01T09:45:05Z",
-                "conclusion": "skipped",
-                "name": "Install grocery public storefront renderer when needed",
-                "number": 8,
-                "startedAt": "2026-12-01T09:45:05Z",
-                "status": "completed"
-              },
-              {
-                "completedAt": "2026-12-01T09:45:05Z",
-                "conclusion": "skipped",
-                "name": "Install meat public storefront renderer when needed",
-                "number": 9,
-                "startedAt": "2026-12-01T09:45:05Z",
-                "status": "completed"
-              },
-              {
-                "completedAt": "2026-12-01T09:45:05Z",
-                "conclusion": "skipped",
-                "name": "Install Axis public JS renderer when needed",
-                "number": 10,
-                "startedAt": "2026-12-01T09:45:05Z",
-                "status": "completed"
-              },
-              {
-                "completedAt": "2026-12-01T09:45:05Z",
-                "conclusion": "success",
-                "name": "Start continuous fetching on the cloud runner",
-                "number": 11,
-                "startedAt": "2026-12-01T09:45:05Z",
-                "status": "completed"
-              },
-              {
-                "completedAt": "2026-12-01T09:49:57Z",
-                "conclusion": "success",
-                "name": "Live progress, logs and completed-file uploads",
-                "number": 12,
-                "startedAt": "2026-12-01T09:45:05Z",
-                "status": "completed"
-              },
-              {
-                "completedAt": "2026-12-01T09:49:57Z",
-                "conclusion": "failure",
-                "name": "Fetch result",
-                "number": 13,
-                "startedAt": "2026-12-01T09:49:57Z",
-                "status": "completed"
-              },
-              {
-                "completedAt": "2026-12-01T09:49:58Z",
-                "conclusion": "success",
-                "name": "Collect diagnostic report even if fetching failed",
-                "number": 14,
-                "startedAt": "2026-12-01T09:49:57Z",
-                "status": "completed"
-              },
-              {
-                "completedAt": "2026-12-01T09:49:58Z",
-                "conclusion": "success",
-                "name": "Upload diagnostic report and redacted log",
-                "number": 15,
-                "startedAt": "2026-12-01T09:49:58Z",
-                "status": "completed"
-              },
-              {
-                "completedAt": "2026-12-01T09:50:00Z",
-                "conclusion": "success",
-                "name": "Upload Excel files and audits, including completed stores from a partial run",
-                "number": 16,
-                "startedAt": "2026-12-01T09:49:58Z",
-                "status": "completed"
-              },
-              {
-                "completedAt": "2026-12-01T09:50:00Z",
-                "conclusion": "skipped",
-                "name": "Final automated Rule 804 pass for fresh batch",
-                "number": 17,
-                "startedAt": "2026-12-01T09:50:00Z",
-                "status": "completed"
-              },
-              {
-                "completedAt": "2026-12-01T09:50:00Z",
-                "conclusion": "skipped",
-                "name": "Upload automated Rule 804 fresh workbooks",
-                "number": 18,
-                "startedAt": "2026-12-01T09:50:00Z",
-                "status": "completed"
-              },
-              {
-                "completedAt": "2026-12-01T09:50:00Z",
-                "conclusion": "success",
-                "name": "Upload saved checkpoint when available",
-                "number": 19,
-                "startedAt": "2026-12-01T09:50:00Z",
-                "status": "completed"
-              },
-              {
-                "completedAt": "2026-12-01T09:50:01Z",
-                "conclusion": "success",
-                "name": "Dispatch authorized continuation after verified checkpoint upload",
-                "number": 20,
-                "startedAt": "2026-12-01T09:50:00Z",
-                "status": "completed"
-              },
-              {
-                "completedAt": "2026-12-01T09:50:01Z",
-                "conclusion": "success",
-                "name": "Post Live progress, logs and completed-file uploads",
-                "number": 38,
-                "startedAt": "2026-12-01T09:50:01Z",
-                "status": "completed"
-              },
-              {
-                "completedAt": "2026-12-01T09:50:01Z",
-                "conclusion": "skipped",
-                "name": "Post Run actions/setup-python@v5",
-                "number": 39,
-                "startedAt": "2026-12-01T09:50:01Z",
-                "status": "completed"
-              },
-              {
-                "completedAt": "2026-12-01T09:50:01Z",
-                "conclusion": "success",
-                "name": "Post Run actions/checkout@v4",
-                "number": 40,
-                "startedAt": "2026-12-01T09:50:01Z",
-                "status": "completed"
-              },
-              {
-                "completedAt": "2026-12-01T09:50:01Z",
-                "conclusion": "success",
-                "name": "Complete job",
-                "number": 41,
-                "startedAt": "2026-12-01T09:50:01Z",
-                "status": "completed"
-              }
-            ],
-            "url": "https://github.com/chottuapp/ChotuApp-Software/actions/runs/46619428246/job/142544985288"
-          },
-          {
-            "completedAt": "2026-12-01T12:54:20Z",
-            "conclusion": "success",
-            "databaseId": 142548553622,
-            "name": "Archive structured diagnostics",
-            "startedAt": "2026-12-01T12:54:01Z",
-            "status": "completed",
-            "steps": [
-              {
-                "completedAt": "2026-12-01T12:54:04Z",
-                "conclusion": "success",
-                "name": "Set up job",
-                "number": 1,
-                "startedAt": "2026-12-01T12:54:01Z",
-                "status": "completed"
-              },
-              {
-                "completedAt": "2026-12-01T12:54:13Z",
-                "conclusion": "success",
-                "name": "Run actions/checkout@v4",
-                "number": 2,
-                "startedAt": "2026-12-01T12:54:04Z",
-                "status": "completed"
-              },
-              {
-                "completedAt": "2026-12-01T12:54:14Z",
-                "conclusion": "success",
-                "name": "Run actions/setup-python@v5",
-                "number": 3,
-                "startedAt": "2026-12-01T12:54:13Z",
-                "status": "completed"
-              },
-              {
-                "completedAt": "2026-12-01T12:54:15Z",
-                "conclusion": "success",
-                "name": "Run actions/download-artifact@v4",
-                "number": 4,
-                "startedAt": "2026-12-01T12:54:14Z",
-                "status": "completed"
-              },
-              {
-                "completedAt": "2026-12-01T12:54:18Z",
-                "conclusion": "success",
-                "name": "Archive credential-free JSON on the cloud-reports branch",
-                "number": 5,
-                "startedAt": "2026-12-01T12:54:15Z",
-                "status": "completed"
-              },
-              {
-                "completedAt": "2026-12-01T12:54:18Z",
-                "conclusion": "success",
-                "name": "Post Run actions/setup-python@v5",
-                "number": 9,
-                "startedAt": "2026-12-01T12:54:18Z",
-                "status": "completed"
-              },
-              {
-                "completedAt": "2026-12-01T12:54:18Z",
-                "conclusion": "success",
-                "name": "Post Run actions/checkout@v4",
-                "number": 10,
-                "startedAt": "2026-12-01T12:54:18Z",
-                "status": "completed"
-              },
-              {
-                "completedAt": "2026-12-01T12:54:18Z",
-                "conclusion": "success",
-                "name": "Complete job",
-                "number": 11,
-                "startedAt": "2026-12-01T12:54:18Z",
-                "status": "completed"
-              }
-            ],
-            "url": "https://github.com/chottuapp/ChotuApp-Software/actions/runs/46619428246/job/142548553622"
-          }
-        ],
-        "status": "completed"
-      },
-      "failed_log": "fetch\tUNKNOWN STEP\t2026-12-01T09:49:57.9778524Z [Nisa Naturals] [09:49:51] STAGE: Idle\nfetch\tUNKNOWN STEP\t2026-12-01T09:49:57.9778867Z [Nisa Naturals] AUDIT FILES: 9 CSV reports exported alongside workbook.\nfetch\tUNKNOWN STEP\t2026-12-01T09:49:57.9779874Z FILE SAVED NOW: /home/runner/work/ChotuApp-Software/ChotuApp-Software/.cloud-data/ANAS_DATA_FETCH/Nisa Naturals.xlsx \u2014 other store processes continue.\nfetch\tUNKNOWN STEP\t2026-12-01T09:49:57.9780551Z True\nfetch\tUNKNOWN STEP\t2026-12-01T09:49:57.9781005Z Checkpoint lossless cache migration: 66 legacy responses compressed; all source bytes and hashes remain verifiable.\nfetch\tUNKNOWN STEP\t2026-12-01T09:49:57.9781659Z Checkpoint packaging: excluding request caches for 1 completed stores; Excel files and audits retained.\nfetch\tUNKNOWN STEP\t2026-12-01T09:49:57.9782139Z Checkpoint saved: /home/runner/work/ChotuApp-Software/ChotuApp-Software/checkpoint.zip\nfetch\tUNKNOWN STEP\t2026-12-01T09:49:57.9782474Z RUN SUMMARY:\nfetch\tUNKNOWN STEP\t2026-12-01T09:49:57.9782796Z Nisa Naturals: DONE \u2014 55 products, 55 variants; Nisa Naturals.xlsx (REVIEW)\nfetch\tUNKNOWN STEP\t2026-12-01T09:49:57.9783417Z Computer Zone: FAILED \u2014 FAILED: Computer Zone: 403 Client Error: Forbidden for url: https://www.czone.com.pk/products\nfetch\tUNKNOWN STEP\t2026-12-01T09:49:57.9784066Z Checkpoint: saved\nfetch\tUNKNOWN STEP\t2026-12-01T09:49:57.9784699Z Run finished. Excel files: /home/runner/work/ChotuApp-Software/ChotuApp-Software/.cloud-data/ANAS_DATA_FETCH\nfetch\tUNKNOWN STEP\t2026-12-01T09:49:57.9794545Z ##[error]Process completed with exit code 2.\nfetch\tUNKNOWN STEP\t2026-12-01T09:49:57.9827635Z ##[group]Run python cloud/diagnostics.py --data .cloud-data --output .cloud-data/diagnostics\nfetch\tUNKNOWN STEP\t2026-12-01T09:49:57.9828138Z ^[[36;1mpython cloud/diagnostics.py --data .cloud-data --output .cloud-data/diagnostics^[[0m\nfetch\tUNKNOWN STEP\t2026-12-01T09:49:57.9851595Z shell: /usr/bin/bash -e {0}\nfetch\tUNKNOWN STEP\t2026-12-01T09:49:57.9851841Z env:\nfetch\tUNKNOWN STEP\t2026-12-01T09:49:57.9852133Z   CHOTUAPP_CLOUD_DATA: /home/runner/work/ChotuApp-Software/ChotuApp-Software/.cloud-data\nfetch\tUNKNOWN STEP\t2026-12-01T09:49:57.9852575Z   CLOUD_RUNNER_GROUP: audit804-fresh804-20261026-5d42fe35-refresh20261201-63280dde-8\nfetch\tUNKNOWN STEP\t2026-12-01T09:49:57.9852898Z   CLOUD_PARTITION_RESUME: false\nfetch\tUNKNOWN STEP\t2026-12-01T09:49:57.9853315Z   CLOUD_STORES: [{\"name\":\"Computer Zone\",\"url\":\"https://www.czone.com.pk\"},{\"name\":\"Nisa Naturals\",\"url\":\"https://nisanaturals.pk\"}]\nfetch\tUNKNOWN STEP\t2026-12-01T09:49:57.9853715Z   CLOUD_MINUTES: 300\nfetch\tUNKNOWN STEP\t2026-12-01T09:49:57.9853912Z   RESUME_RUN_ID: \nfetch\tUNKNOWN STEP\t2026-12-01T09:49:57.9854077Z   SAVE_CHECKPOINT: true\nfetch\tUNKNOWN STEP\t2026-12-01T09:50:00.8226172Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib/pkgconfig\nfetch\tUNKNOWN STEP\t2026-12-01T09:50:00.8226516Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64\nfetch\tUNKNOWN STEP\t2026-12-01T09:50:00.8226830Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64\nfetch\tUNKNOWN STEP\t2026-12-01T09:50:00.8227139Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64\nfetch\tUNKNOWN STEP\t2026-12-01T09:50:00.8227461Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib\n[credential-bearing log line removed]\nfetch\tUNKNOWN STEP\t2026-12-01T09:50:00.8230006Z ##[endgroup]\nfetch\tUNKNOWN STEP\t2026-12-01T09:50:01.4914658Z No continuation: completed, stopped manually, unauthorized or not a time-budget stop.\nfetch\tUNKNOWN STEP\t2026-12-01T09:50:01.5135807Z Post job cleanup.\nfetch\tUNKNOWN STEP\t2026-12-01T09:50:01.5198919Z Post job cleanup.\nfetch\tUNKNOWN STEP\t2026-12-01T09:50:01.5842514Z [command]/usr/bin/git version\nfetch\tUNKNOWN STEP\t2026-12-01T09:50:01.5874496Z git version 2.56.1\nfetch\tUNKNOWN STEP\t2026-12-01T09:50:01.5901010Z Temporarily overriding HOME='/home/runner/work/_temp/623a22f5-d166-443e-bde3-7c20d58ff7c2' before making global git config changes\nfetch\tUNKNOWN STEP\t2026-12-01T09:50:01.5901898Z Adding repository directory to the temporary git global config as a safe directory\nfetch\tUNKNOWN STEP\t2026-12-01T09:50:01.5905337Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/ChotuApp-Software/ChotuApp-Software\nfetch\tUNKNOWN STEP\t2026-12-01T09:50:01.5934827Z [command]/usr/bin/git config --local --name-only --get-regexp core\\.sshCommand\nfetch\tUNKNOWN STEP\t2026-12-01T09:50:01.5959722Z [command]/usr/bin/git submodule foreach --recursive sh -c \"git config --local --name-only --get-regexp 'core\\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :\"\nfetch\tUNKNOWN STEP\t2026-12-01T09:50:01.6176013Z [command]/usr/bin/git config --local --name-only --get-regexp http\\.https\\:\\/\\/github\\.com\\/\\.extraheader\nfetch\tUNKNOWN STEP\t2026-12-01T09:50:01.6204483Z http.https://github.com/.extraheader",
-      "artifacts": [
-        {
-          "name": "chotuapp-diagnostics",
-          "id": 15472951529,
-          "expired": false,
-          "size_in_bytes": 19613
-        },
-        {
-          "name": "chotuapp-checkpoint",
-          "id": 15472632139,
-          "expired": false,
-          "size_in_bytes": 147379
-        },
-        {
-          "name": "chotuapp-excel-files",
-          "id": 15472612317,
-          "expired": false,
-          "size_in_bytes": 98062
-        },
-        {
-          "name": "chotuapp-live-logs",
-          "id": 15472557015,
-          "expired": false,
-          "size_in_bytes": 21777
-        }
-      ],
-      "annotations": [
-        {
-          "level": "warning",
-          "message": "Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4, actions/setup-python@v5, actions/upload-artifact@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/"
-        },
-        {
-          "level": "failure",
-          "message": "Process completed with exit code 2."
-        }
-      ],
-      "console-tail.txt": "[Nisa Naturals] [09:49:50] GET_JSON: https://nisanaturals.pk/products/nisa-naturals-hand-and-body-glycerin-lotion-400ml.js\n[Nisa Naturals] [09:49:50] CACHE HIT: https://nisanaturals.pk/products/nisa-naturals-hand-and-body-glycerin-lotion-400ml.js\n[Nisa Naturals] [09:49:50] GET_JSON: https://nisanaturals.pk/products/cucumber-shampoo-large-400-ml.js\n[Nisa Naturals] [09:49:50] CACHE HIT: https://nisanaturals.pk/products/cucumber-shampoo-large-400-ml.js\n[Nisa Naturals] [09:49:50] GET_JSON: https://nisanaturals.pk/products/ginger-shampoo-large-400-ml.js\n[Nisa Naturals] [09:49:50] CACHE HIT: https://nisanaturals.pk/products/ginger-shampoo-large-400-ml.js\n[Nisa Naturals] [09:49:50] GET_JSON: https://nisanaturals.pk/products/onion-shampoo-large-400-ml.js\n[Nisa Naturals] [09:49:50] CACHE HIT: https://nisanaturals.pk/products/onion-shampoo-large-400-ml.js\n[Nisa Naturals] [09:49:50] GET_JSON: https://nisanaturals.pk/products/nisa-naturals-blue-ocean-luffa-soap.js\n[Nisa Naturals] [09:49:50] CACHE HIT: https://nisanaturals.pk/products/nisa-naturals-blue-ocean-luffa-soap.js\n[Nisa Naturals] [09:49:50] GET_JSON: https://nisanaturals.pk/products/nisa-naturals-neem-luffa-soap.js\n[Nisa Naturals] [09:49:50] CACHE HIT: https://nisanaturals.pk/products/nisa-naturals-neem-luffa-soap.js\n[Nisa Naturals] [09:49:50] GET_JSON: https://nisanaturals.pk/products/nisa-naturals-turmeric-luffa-soap.js\n[Nisa Naturals] [09:49:50] CACHE HIT: https://nisanaturals.pk/products/nisa-naturals-turmeric-luffa-soap.js\n[Nisa Naturals] [09:49:50] GET_JSON: https://nisanaturals.pk/products/onion-shampoo.js\n[Nisa Naturals] [09:49:50] CACHE HIT: https://nisanaturals.pk/products/onion-shampoo.js\n[Nisa Naturals] [09:49:50] GET_JSON: https://nisanaturals.pk/products/ginger-shampoo.js\n[Nisa Naturals] [09:49:50] CACHE HIT: https://nisanaturals.pk/products/ginger-shampoo.js\n[Nisa Naturals] [09:49:50] GET_JSON: https://nisanaturals.pk/products/cucumber-shampoo.js\n[Nisa Naturals] [09:49:50] CACHE HIT: https://nisanaturals.pk/products/cucumber-shampoo.js\n[Nisa Naturals] [09:49:50] GET_JSON: https://nisanaturals.pk/products/4-nisa-naturals-aloe-vera-luffa-soap.js\n[Nisa Naturals] [09:49:50] CACHE HIT: https://nisanaturals.pk/products/4-nisa-naturals-aloe-vera-luffa-soap.js\n[Nisa Naturals] [09:49:50] GET_JSON: https://nisanaturals.pk/products/3-nisa-naturals-black-seed-luffa-soap.js\n[Nisa Naturals] [09:49:50] CACHE HIT: https://nisanaturals.pk/products/3-nisa-naturals-black-seed-luffa-soap.js\n[Nisa Naturals] [09:49:50] GET_JSON: https://nisanaturals.pk/products/2-nisa-naturals-mist-rose-water-luffa-soap.js\n[Nisa Naturals] [09:49:50] CACHE HIT: https://nisanaturals.pk/products/2-nisa-naturals-mist-rose-water-luffa-soap.js\n[Nisa Naturals] [09:49:50] GET_JSON: https://nisanaturals.pk/products/nisa-naturals-turmeric-and-moringa-rejuvenating-soap-1.js\n[Nisa Naturals] [09:49:50] CACHE HIT: https://nisanaturals.pk/products/nisa-naturals-turmeric-and-moringa-rejuvenating-soap-1.js\n[Nisa Naturals] [09:49:50] GET_JSON: https://nisanaturals.pk/products/nisa-naturals-herbal-face-wash-150-ml.js\n[Nisa Naturals] [09:49:50] CACHE HIT: https://nisanaturals.pk/products/nisa-naturals-herbal-face-wash-150-ml.js\n[Nisa Naturals] [09:49:50] GET_JSON: https://nisanaturals.pk/products/nisa-naturals-cooling-face-wash-150-ml.js\n[Nisa Naturals] [09:49:50] CACHE HIT: https://nisanaturals.pk/products/nisa-naturals-cooling-face-wash-150-ml.js\n[Nisa Naturals] [09:49:50] GET_JSON: https://nisanaturals.pk/products/nisa-naturals-whitening-face-wash-150-ml.js\n[Nisa Naturals] [09:49:50] CACHE HIT: https://nisanaturals.pk/products/nisa-naturals-whitening-face-wash-150-ml.js\n[Nisa Naturals] [09:49:50] GET_JSON: https://nisanaturals.pk/products/nisa-naturals-hair-removal-cream-rose.js\n[Nisa Naturals] [09:49:50] CACHE HIT: https://nisanaturals.pk/products/nisa-naturals-hair-removal-cream-rose.js\n[Nisa Naturals] [09:49:50] GET_JSON: https://nisanaturals.pk/products/nisa-naturals-hair-removal-cream-lavender.js\n[Nisa Naturals] [09:49:50] CACHE HIT: https://nisanaturals.pk/products/nisa-naturals-hair-removal-cream-lavender.js\n[Nisa Naturals] [09:49:50] GET_JSON: https://nisanaturals.pk/products/copy-of-nisa-naturals-hair-removal-cream-rose-120ml.js\n[Nisa Naturals] [09:49:50] CACHE HIT: https://nisanaturals.pk/products/copy-of-nisa-naturals-hair-removal-cream-rose-120ml.js\n[Nisa Naturals] [09:49:50] GET_JSON: https://nisanaturals.pk/products/nisa-naturals-hair-removal-cream-lavender-120ml.js\n[Nisa Naturals] [09:49:50] CACHE HIT: https://nisanaturals.pk/products/nisa-naturals-hair-removal-cream-lavender-120ml.js\n[Nisa Naturals] [09:49:50] GET_JSON: https://nisanaturals.pk/products/nisa-naturals-hair-removal-cream-aloe-vera-120ml.js\n[Nisa Naturals] [09:49:50] CACHE HIT: https://nisanaturals.pk/products/nisa-naturals-hair-removal-cream-aloe-vera-120ml.js\n[Nisa Naturals] [09:49:50] GET_JSON: https://nisanaturals.pk/products/nisa-naturals-hair-removal-cream-aloe-vera-60ml.js\n[Nisa Naturals] [09:49:50] CACHE HIT: https://nisanaturals.pk/products/nisa-naturals-hair-removal-cream-aloe-vera-60ml.js\n[Nisa Naturals] PRICE AUDIT: /home/runner/work/ChotuApp-Software/ChotuApp-Software/.cloud-data/runtime/_build_temp/chotu_0cbps8a2/Nisa Naturals - PRICE AUDIT.csv (55 products checked; 0 review/mismatch rows; REVIEW=0, MISMATCH=0)\n__CHOTU_PROGRESS__|40|Active: Nisa Naturals\n[Nisa Naturals] PRICE AUDIT NOTE: product.js is a second Shopify API endpoint, NOT visual storefront/checkout verification. No prices changed.\n[Nisa Naturals] STOREFRONT AUDIT: /home/runner/work/ChotuApp-Software/ChotuApp-Software/.cloud-data/runtime/_build_temp/chotu_0cbps8a2/Nisa Naturals - STOREFRONT AUDIT.csv (0 fractional-price products; 0 pending/review; 0 rate limited)\n__CHOTU_PROGRESS__|44|Active: Nisa Naturals\n[Nisa Naturals] STOREFRONT NOTE: HTML is not checkout; no source or exported prices changed.\n[Nisa Naturals] QUALITY REPORT: /home/runner/work/ChotuApp-Software/ChotuApp-Software/.cloud-data/runtime/_build_temp/chotu_0cbps8a2/Nisa Naturals - QUALITY REPORT.csv (13 findings; 0 errors, 13 warnings)\n__CHOTU_PROGRESS__|47|Active: Nisa Naturals\n[Nisa Naturals] QUALITY NOTE: Structural and heuristic checks only; live website price, images, and checkout NOT verified.\n[Nisa Naturals] CHANGE REPORT: /home/runner/work/ChotuApp-Software/ChotuApp-Software/.cloud-data/runtime/_build_temp/chotu_0cbps8a2/Nisa Naturals - CHANGE REPORT.csv (55 changes)\n__CHOTU_PROGRESS__|48|Active: Nisa Naturals\n[Nisa Naturals] STATUS: REVIEW REQUIRED \u2014 quality report has findings\n[Nisa Naturals] Existing FINAL file preserved. Review refresh before manually replacing it.\n[Nisa Naturals] NOTE: Public catalog only; not a checkout, importer or current product-page verification.\n[Nisa Naturals] PRICE POLICY: Source decimal prices preserved in Products and Variant Combinations; no truncation or rounding.\n[Nisa Naturals] STRICT WEBSITE CATEGORIES: 45/55 source-verified; missing website taxonomy remains unverified\n[Nisa Naturals] SUBCATEGORY FALLBACK: 43 inferred from supplied product text; explicitly labelled, not website-confirmed\n[Nisa Naturals] FINAL FILE ORDER: verified website navigation and default product listing; unknown positions stable; image hyperlinks move with products\n[Nisa Naturals] SAVED REVIEW EXCEL: /home/runner/work/ChotuApp-Software/ChotuApp-Software/.cloud-data/ANAS_DATA_FETCH/Nisa Naturals.xlsx\n__CHOTU_PROGRESS__|48|Active: Nisa Naturals\n[Nisa Naturals] REVIEW REQUIRED: 13 audit issue(s). Previous FINAL kept.\n[Nisa Naturals] Review files: /home/runner/work/ChotuApp-Software/ChotuApp-Software/.cloud-data/runtime/audit_reports/Nisa Naturals\n[Nisa Naturals] [09:49:51] STAGE: Idle\n[Nisa Naturals] AUDIT FILES: 9 CSV reports exported alongside workbook.\nFILE SAVED NOW: /home/runner/work/ChotuApp-Software/ChotuApp-Software/.cloud-data/ANAS_DATA_FETCH/Nisa Naturals.xlsx \u2014 other store processes continue.\nTrue\nCheckpoint lossless cache migration: 66 legacy responses compressed; all source bytes and hashes remain verifiable.\nCheckpoint packaging: excluding request caches for 1 completed stores; Excel files and audits retained.\nCheckpoint saved: /home/runner/work/ChotuApp-Software/ChotuApp-Software/checkpoint.zip\nRUN SUMMARY:\nNisa Naturals: DONE \u2014 55 products, 55 variants; Nisa Naturals.xlsx (REVIEW)\nComputer Zone: FAILED \u2014 FAILED: Computer Zone: 403 Client Error: Forbidden for url: https://www.czone.com.pk/products\nCheckpoint: saved\nRun finished. Excel files: /home/runner/work/ChotuApp-Software/ChotuApp-Software/.cloud-data/ANAS_DATA_FETCH",
-      "store-status.txt": "Updated (UTC): 2026-12-01T09:49:54.149625+00:00\nSaved Excel files: 1\nSaved means exported; review/audit warnings must still be checked.\n\nSAVED FILES\n1. Nisa Naturals.xlsx\n\nSTORE STATUS\nNisa Naturals: done\n  Last successful HTTP response (UTC): 2026-12-01T09:49:38.461159+00:00\nComputer Zone: failed\n  Stage: Idle",
-      "fetch-log.txt": "[Nisa Naturals] [09:49:49] CACHE HIT: https://nisanaturals.pk/products/nisa-naturals-hair-removal-cream-rose.js\n[Nisa Naturals] LIVE VARIANT PRICES: Hair Removal Cream - Rose 60ml \u2014 1 checked; 0 refreshed\n[Nisa Naturals] [09:49:49] CACHE HIT status=200 elapsed=0.0s bytes=462341 \n[Nisa Naturals] [09:49:49] GET_JSON: https://nisanaturals.pk/products/nisa-naturals-hair-removal-cream-lavender.js\n[Nisa Naturals] [09:49:49] CACHE HIT: https://nisanaturals.pk/products/nisa-naturals-hair-removal-cream-lavender.js\n[Nisa Naturals] LIVE VARIANT PRICES: Hair Removal Cream - Lavender 60ml \u2014 1 checked; 0 refreshed\n[Nisa Naturals] [09:49:49] CACHE HIT status=200 elapsed=0.0s bytes=467987 \n[Nisa Naturals] [09:49:49] GET_JSON: https://nisanaturals.pk/products/nisa-naturals-fairness-cream-instant-glow.js\n[Nisa Naturals] [09:49:49] CACHE HIT: https://nisanaturals.pk/products/nisa-naturals-fairness-cream-instant-glow.js\n[Nisa Naturals] LIVE VARIANT PRICES: Instant Glow Fairness Cream 100gm \u2014 1 checked; 0 refreshed\n[Nisa Naturals] [09:49:49] GET_JSON: https://nisanaturals.pk/products/nisa-naturals-winter-fairness-cream.js\n[Nisa Naturals] [09:49:49] CACHE HIT: https://nisanaturals.pk/products/nisa-naturals-winter-fairness-cream.js\n[Nisa Naturals] LIVE VARIANT PRICES: Winter Fairness Cream 100gm \u2014 1 checked; 0 refreshed\n[Nisa Naturals] [09:49:49] GET_JSON: https://nisanaturals.pk/products/copy-of-nisa-naturals-hair-removal-cream-rose-120ml.js\n[Nisa Naturals] [09:49:49] CACHE HIT: https://nisanaturals.pk/products/copy-of-nisa-naturals-hair-removal-cream-rose-120ml.js\n[Nisa Naturals] LIVE VARIANT PRICES: Hair Removal Cream - Rose 120ml \u2014 1 checked; 0 refreshed\n[Nisa Naturals] [09:49:49] CACHE HIT status=200 elapsed=0.0s bytes=466807 \n[Nisa Naturals] [09:49:50] GET_JSON: https://nisanaturals.pk/products/nisa-naturals-hair-removal-cream-lavender-120ml.js\n[Nisa Naturals] [09:49:50] CACHE HIT: https://nisanaturals.pk/products/nisa-naturals-hair-removal-cream-lavender-120ml.js\n[Nisa Naturals] LIVE VARIANT PRICES: Hair Removal Cream - Lavender 120ml \u2014 1 checked; 0 refreshed\n[Nisa Naturals] [09:49:50] CACHE HIT status=200 elapsed=0.0s bytes=482404 \n[Nisa Naturals] [09:49:50] GET_JSON: https://nisanaturals.pk/products/nisa-naturals-hair-removal-cream-aloe-vera-120ml.js\n[Nisa Naturals] [09:49:50] CACHE HIT: https://nisanaturals.pk/products/nisa-naturals-hair-removal-cream-aloe-vera-120ml.js\n[Nisa Naturals] LIVE VARIANT PRICES: Hair Removal Cream - Aloe vera 120ml \u2014 1 checked; 0 refreshed\n[Nisa Naturals] [09:49:50] CACHE HIT status=200 elapsed=0.0s bytes=460757 \n[Nisa Naturals] [09:49:50] GET_JSON: https://nisanaturals.pk/products/nisa-naturals-hair-removal-cream-aloe-vera-60ml.js\n[Nisa Naturals] [09:49:50] CACHE HIT: https://nisanaturals.pk/products/nisa-naturals-hair-removal-cream-aloe-vera-60ml.js\n[Nisa Naturals] LIVE VARIANT PRICES: Hair Removal Cream - Aloe vera 60ml \u2014 1 checked; 0 refreshed\n[Nisa Naturals] [09:49:50] CACHE HIT status=200 elapsed=0.0s bytes=450478 \n[Nisa Naturals] ROW BUILD: 61/61 products processed; 55 export rows prepared\n[Nisa Naturals] PRODUCT FILTER: excluded 6 fully unavailable products; skipped 0 explicitly unpublished, 0 invalid/unpriced; retained 55 products with ALL their variants\n__CHOTU_PROGRESS__|29|Active: Nisa Naturals\n[Nisa Naturals] WEBSITE ORDER POLICY: observed default listing; no forced bestseller or cheapest-first sort\n[Nisa Naturals] ANALYSIS NOTES: 55 products documented; collection labels are merchant signals, not verified sales counts; no additional page requests\n[Nisa Naturals] VARIANT EXPORT: 55 combinations; 0 unavailable preserved as no\n[Nisa Naturals] VARIANT IMAGES: 0 source-linked; 55 general product-photo fallbacks; source-specific image field stays blank when unlinked\n[Nisa Naturals] [09:49:50] STAGE: Writing Excel rows\n[Nisa Naturals] DISCOUNT TAGS: product and variant percentages calculated from exported regular/sale prices; exact website badge text not independently fetched\n[Nisa Naturals] WORKSHEET WRITE: 55/55 variants written\n[Nisa Naturals] [09:49:50] STAGE: Saving Excel workbook\n[Nisa Naturals] EXPORT BUILT: 55 products, 264 images, 0 selector groups, 0 selector values, 55 actual variants (0 unavailable)\n__CHOTU_PROGRESS__|35|Active: Nisa Naturals\n[Nisa Naturals] FILE: /home/runner/work/ChotuApp-Software/ChotuApp-Software/.cloud-data/runtime/_build_temp/chotu_0cbps8a2/Nisa Naturals - REFRESH REVIEW.xlsx\n[Nisa Naturals] [09:49:50] STAGE: Price audit\n[Nisa Naturals] [09:49:50] GET_JSON: https://nisanaturals.pk/products/vitamin-c-bundle-200ml.js\n[Nisa Naturals] [09:49:50] CACHE HIT: https://nisanaturals.pk/products/vitamin-c-bundle-200ml.js\n[Nisa Naturals] [09:49:50] GET_JSON: https://nisanaturals.pk/products/almond-complete-care-bundle.js\n[Nisa Naturals] [09:49:50] CACHE HIT: https://nisanaturals.pk/products/almond-complete-care-bundle.js\n[Nisa Naturals] [09:49:50] GET_JSON: https://nisanaturals.pk/products/almond-complete-care-bundle-1.js\n[Nisa Naturals] [09:49:50] CACHE HIT: https://nisanaturals.pk/products/almond-complete-care-bundle-1.js\n[Nisa Naturals] [09:49:50] GET_JSON: https://nisanaturals.pk/products/glycerine-complete-care-bundle-1.js\n[Nisa Naturals] [09:49:50] CACHE HIT: https://nisanaturals.pk/products/glycerine-complete-care-bundle-1.js\n[Nisa Naturals] [09:49:50] GET_JSON: https://nisanaturals.pk/products/glycerin-complete-care-bundle-2.js\n[Nisa Naturals] [09:49:50] CACHE HIT: https://nisanaturals.pk/products/glycerin-complete-care-bundle-2.js\n[Nisa Naturals] [09:49:50] GET_JSON: https://nisanaturals.pk/products/whitening-soft-care-bundle.js\n[Nisa Naturals] [09:49:50] CACHE HIT: https://nisanaturals.pk/products/whitening-soft-care-bundle.js\n[Nisa Naturals] [09:49:50] GET_JSON: https://nisanaturals.pk/products/glycerine-perfect-skin-care-face-hand-body-cream-125ml.js\n[Nisa Naturals] [09:49:50] CACHE HIT: https://nisanaturals.pk/products/glycerine-perfect-skin-care-face-hand-body-cream-125ml.js\n[Nisa Naturals] [09:49:50] GET_JSON: https://nisanaturals.pk/products/almond-perfect-skin-care-face-hand-body-cream-125ml.js\n[Nisa Naturals] [09:49:50] CACHE HIT: https://nisanaturals.pk/products/almond-perfect-skin-care-face-hand-body-cream-125ml.js\n[Nisa Naturals] [09:49:50] GET_JSON: https://nisanaturals.pk/products/soft-white-perfect-skin-care-face-hand-body-cream-125ml.js\n[Nisa Naturals] [09:49:50] CACHE HIT: https://nisanaturals.pk/products/soft-white-perfect-skin-care-face-hand-body-cream-125ml.js\n[Nisa Naturals] [09:49:50] GET_JSON: https://nisanaturals.pk/products/glycerine-perfect-skin-care-face-hand-body-cream-75ml.js\n[Nisa Naturals] [09:49:50] CACHE HIT: https://nisanaturals.pk/products/glycerine-perfect-skin-care-face-hand-body-cream-75ml.js\n[Nisa Naturals] [09:49:50] GET_JSON: https://nisanaturals.pk/products/glycerine-perfect-skin-care-face-hand-body-cream-250ml.js\n[Nisa Naturals] [09:49:50] CACHE HIT: https://nisanaturals.pk/products/glycerine-perfect-skin-care-face-hand-body-cream-250ml.js\n[Nisa Naturals] [09:49:50] GET_JSON: https://nisanaturals.pk/products/almond-perfect-skin-care-face-hand-body-cream-75ml.js\n[Nisa Naturals] [09:49:50] CACHE HIT: https://nisanaturals.pk/products/almond-perfect-skin-care-face-hand-body-cream-75ml.js\n[Nisa Naturals] [09:49:50] GET_JSON: https://nisanaturals.pk/products/almond-perfect-skin-care-face-hand-body-cream-250ml.js\n[Nisa Naturals] [09:49:50] CACHE HIT: https://nisanaturals.pk/products/almond-perfect-skin-care-face-hand-body-cream-250ml.js\n[Nisa Naturals] [09:49:50] GET_JSON: https://nisanaturals.pk/products/soft-white-perfect-skin-care-face-hand-body-cream-75ml.js\n[Nisa Naturals] [09:49:50] CACHE HIT: https://nisanaturals.pk/products/soft-white-perfect-skin-care-face-hand-body-cream-75ml.js\n[Nisa Naturals] [09:49:50] GET_JSON: https://nisanaturals.pk/products/hydration-duo-1.js\n[Nisa Naturals] [09:49:50] CACHE HIT: https://nisanaturals.pk/products/hydration-duo-1.js\n[Nisa Naturals] [09:49:50] GET_JSON: https://nisanaturals.pk/products/hydration-duo.js\n[Nisa Naturals] [09:49:50] CACHE HIT: https://nisanaturals.pk/products/hydration-duo.js\n[Nisa Naturals] [09:49:50] GET_JSON: https://nisanaturals.pk/products/fresh-glow-bathing-combo-3.js\n[Nisa Naturals] [09:49:50] CACHE HIT: https://nisanaturals.pk/products/fresh-glow-bathing-combo-3.js\n[Nisa Naturals] [09:49:50] GET_JSON: https://nisanaturals.pk/products/fresh-glow-bathing-combo-1.js\n[Nisa Naturals] [09:49:50] CACHE HIT: https://nisanaturals.pk/products/fresh-glow-bathing-combo-1.js\n[Nisa Naturals] [09:49:50] GET_JSON: https://nisanaturals.pk/products/fresh-glow-bathing-combo.js\n[Nisa Naturals] [09:49:50] CACHE HIT: https://nisanaturals.pk/products/fresh-glow-bathing-combo.js\n[Nisa Naturals] [09:49:50] GET_JSON: https://nisanaturals.pk/products/nisa-naturals-hand-body-coconut-lotion-200-ml.js\n[Nisa Naturals] [09:49:50] CACHE HIT: https://nisanaturals.pk/products/nisa-naturals-hand-body-coconut-lotion-200-ml.js\n[Nisa Naturals] [09:49:50] GET_JSON: https://nisanaturals.pk/products/nisa-naturals-hand-and-body-glycerin-lotion-200ml-1.js\n[Nisa Naturals] [09:49:50] CACHE HIT: https://nisanaturals.pk/products/nisa-naturals-hand-and-body-glycerin-lotion-200ml-1.js\n[Nisa Naturals] [09:49:50] GET_JSON: https://nisanaturals.pk/products/nisa-naturals-hand-and-body-vitamin-c-lotion-200ml.js\n[Nisa Naturals] [09:49:50] CACHE HIT: https://nisanaturals.pk/products/nisa-naturals-hand-and-body-vitamin-c-lotion-200ml.js\n[Nisa Naturals] [09:49:50] GET_JSON: https://nisanaturals.pk/products/nisa-naturals-cooling-face-wash-100-ml.js\n[Nisa Naturals] [09:49:50] CACHE HIT: https://nisanaturals.pk/products/nisa-naturals-cooling-face-wash-100-ml.js\n[Nisa Naturals] [09:49:50] GET_JSON: https://nisanaturals.pk/products/nisa-naturals-fairness-face-wash-100ml.js\n[Nisa Naturals] [09:49:50] CACHE HIT: https://nisanaturals.pk/products/nisa-naturals-fairness-face-wash-100ml.js\n[Nisa Naturals] [09:49:50] GET_JSON: https://nisanaturals.pk/products/nisa-naturals-herbal-face-wash-150-ml-copy.js\n[Nisa Naturals] [09:49:50] CACHE HIT: https://nisanaturals.pk/products/nisa-naturals-herbal-face-wash-150-ml-copy.js\n[Nisa Naturals] [09:49:50] GET_JSON: https://nisanaturals.pk/products/nisa-naturals-hand-and-body-cocoa-lotion-200ml-1.js\n[Nisa Naturals] [09:49:50] CACHE HIT: https://nisanaturals.pk/products/nisa-naturals-hand-and-body-cocoa-lotion-200ml-1.js\n[Nisa Naturals] [09:49:50] GET_JSON: https://nisanaturals.pk/products/nisa-naturals-hand-and-body-almond-lotion-copy.js\n[Nisa Naturals] [09:49:50] CACHE HIT: https://nisanaturals.pk/products/nisa-naturals-hand-and-body-almond-lotion-copy.js\n[Nisa Naturals] [09:49:50] GET_JSON: https://nisanaturals.pk/products/nisa-naturals-hand-and-body-whitening-lotion.js\n[Nisa Naturals] [09:49:50] CACHE HIT: https://nisanaturals.pk/products/nisa-naturals-hand-and-body-whitening-lotion.js\n[Nisa Naturals] [09:49:50] GET_JSON: https://nisanaturals.pk/products/nisa-naturals-hand-and-body-whitening-lotion-400ml.js\n[Nisa Naturals] [09:49:50] CACHE HIT: https://nisanaturals.pk/products/nisa-naturals-hand-and-body-whitening-lotion-400ml.js\n[Nisa Naturals] [09:49:50] GET_JSON: https://nisanaturals.pk/products/nisa-naturals-hand-and-body-almond-lotion-400ml.js\n[Nisa Naturals] [09:49:50] CACHE HIT: https://nisanaturals.pk/products/nisa-naturals-hand-and-body-almond-lotion-400ml.js\n[Nisa Naturals] [09:49:50] GET_JSON: https://nisanaturals.pk/products/nisa-naturals-hand-and-body-cocoa-lotion-400ml.js\n[Nisa Naturals] [09:49:50] CACHE HIT: https://nisanaturals.pk/products/nisa-naturals-hand-and-body-cocoa-lotion-400ml.js\n[Nisa Naturals] [09:49:50] GET_JSON: https://nisanaturals.pk/products/nisa-naturals-hand-and-body-coconut-lotion-400ml.js\n[Nisa Naturals] [09:49:50] CACHE HIT: https://nisanaturals.pk/products/nisa-naturals-hand-and-body-coconut-lotion-400ml.js\n[Nisa Naturals] [09:49:50] GET_JSON: https://nisanaturals.pk/products/nisa-naturals-hand-and-body-glycerin-lotion-400ml.js\n[Nisa Naturals] [09:49:50] CACHE HIT: https://nisanaturals.pk/products/nisa-naturals-hand-and-body-glycerin-lotion-400ml.js\n[Nisa Naturals] [09:49:50] GET_JSON: https://nisanaturals.pk/products/cucumber-shampoo-large-400-ml.js\n[Nisa Naturals] [09:49:50] CACHE HIT: https://nisanaturals.pk/products/cucumber-shampoo-large-400-ml.js\n[Nisa Naturals] [09:49:50] GET_JSON: https://nisanaturals.pk/products/ginger-shampoo-large-400-ml.js\n[Nisa Naturals] [09:49:50] CACHE HIT: https://nisanaturals.pk/products/ginger-shampoo-large-400-ml.js\n[Nisa Naturals] [09:49:50] GET_JSON: https://nisanaturals.pk/products/onion-shampoo-large-400-ml.js\n[Nisa Naturals] [09:49:50] CACHE HIT: https://nisanaturals.pk/products/onion-shampoo-large-400-ml.js\n[Nisa Naturals] [09:49:50] GET_JSON: https://nisanaturals.pk/products/nisa-naturals-blue-ocean-luffa-soap.js\n[Nisa Naturals] [09:49:50] CACHE HIT: https://nisanaturals.pk/products/nisa-naturals-blue-ocean-luffa-soap.js\n[Nisa Naturals] [09:49:50] GET_JSON: https://nisanaturals.pk/products/nisa-naturals-neem-luffa-soap.js\n[Nisa Naturals] [09:49:50] CACHE HIT: https://nisanaturals.pk/products/nisa-naturals-neem-luffa-soap.js\n[Nisa Naturals] [09:49:50] GET_JSON: https://nisanaturals.pk/products/nisa-naturals-turmeric-luffa-soap.js\n[Nisa Naturals] [09:49:50] CACHE HIT: https://nisanaturals.pk/products/nisa-naturals-turmeric-luffa-soap.js\n[Nisa Naturals] [09:49:50] GET_JSON: https://nisanaturals.pk/products/onion-shampoo.js\n[Nisa Naturals] [09:49:50] CACHE HIT: https://nisanaturals.pk/products/onion-shampoo.js\n[Nisa Naturals] [09:49:50] GET_JSON: https://nisanaturals.pk/products/ginger-shampoo.js\n[Nisa Naturals] [09:49:50] CACHE HIT: https://nisanaturals.pk/products/ginger-shampoo.js\n[Nisa Naturals] [09:49:50] GET_JSON: https://nisanaturals.pk/products/cucumber-shampoo.js\n[Nisa Naturals] [09:49:50] CACHE HIT: https://nisanaturals.pk/products/cucumber-shampoo.js\n[Nisa Naturals] [09:49:50] GET_JSON: https://nisanaturals.pk/products/4-nisa-naturals-aloe-vera-luffa-soap.js\n[Nisa Naturals] [09:49:50] CACHE HIT: https://nisanaturals.pk/products/4-nisa-naturals-aloe-vera-luffa-soap.js\n[Nisa Naturals] [09:49:50] GET_JSON: https://nisanaturals.pk/products/3-nisa-naturals-black-seed-luffa-soap.js\n[Nisa Naturals] [09:49:50] CACHE HIT: https://nisanaturals.pk/products/3-nisa-naturals-black-seed-luffa-soap.js\n[Nisa Naturals] [09:49:50] GET_JSON: https://nisanaturals.pk/products/2-nisa-naturals-mist-rose-water-luffa-soap.js\n[Nisa Naturals] [09:49:50] CACHE HIT: https://nisanaturals.pk/products/2-nisa-naturals-mist-rose-water-luffa-soap.js\n[Nisa Naturals] [09:49:50] GET_JSON: https://nisanaturals.pk/products/nisa-naturals-turmeric-and-moringa-rejuvenating-soap-1.js\n[Nisa Naturals] [09:49:50] CACHE HIT: https://nisanaturals.pk/products/nisa-naturals-turmeric-and-moringa-rejuvenating-soap-1.js\n[Nisa Naturals] [09:49:50] GET_JSON: https://nisanaturals.pk/products/nisa-naturals-herbal-face-wash-150-ml.js\n[Nisa Naturals] [09:49:50] CACHE HIT: https://nisanaturals.pk/products/nisa-naturals-herbal-face-wash-150-ml.js\n[Nisa Naturals] [09:49:50] GET_JSON: https://nisanaturals.pk/products/nisa-naturals-cooling-face-wash-150-ml.js\n[Nisa Naturals] [09:49:50] CACHE HIT: https://nisanaturals.pk/products/nisa-naturals-cooling-face-wash-150-ml.js\n[Nisa Naturals] [09:49:50] GET_JSON: https://nisanaturals.pk/products/nisa-naturals-whitening-face-wash-150-ml.js\n[Nisa Naturals] [09:49:50] CACHE HIT: https://nisanaturals.pk/products/nisa-naturals-whitening-face-wash-150-ml.js\n[Nisa Naturals] [09:49:50] GET_JSON: https://nisanaturals.pk/products/nisa-naturals-hair-removal-cream-rose.js\n[Nisa Naturals] [09:49:50] CACHE HIT: https://nisanaturals.pk/products/nisa-naturals-hair-removal-cream-rose.js\n[Nisa Naturals] [09:49:50] GET_JSON: https://nisanaturals.pk/products/nisa-naturals-hair-removal-cream-lavender.js\n[Nisa Naturals] [09:49:50] CACHE HIT: https://nisanaturals.pk/products/nisa-naturals-hair-removal-cream-lavender.js\n[Nisa Naturals] [09:49:50] GET_JSON: https://nisanaturals.pk/products/copy-of-nisa-naturals-hair-removal-cream-rose-120ml.js\n[Nisa Naturals] [09:49:50] CACHE HIT: https://nisanaturals.pk/products/copy-of-nisa-naturals-hair-removal-cream-rose-120ml.js\n[Nisa Naturals] [09:49:50] GET_JSON: https://nisanaturals.pk/products/nisa-naturals-hair-removal-cream-lavender-120ml.js\n[Nisa Naturals] [09:49:50] CACHE HIT: https://nisanaturals.pk/products/nisa-naturals-hair-removal-cream-lavender-120ml.js\n[Nisa Naturals] [09:49:50] GET_JSON: https://nisanaturals.pk/products/nisa-naturals-hair-removal-cream-aloe-vera-120ml.js\n[Nisa Naturals] [09:49:50] CACHE HIT: https://nisanaturals.pk/products/nisa-naturals-hair-removal-cream-aloe-vera-120ml.js\n[Nisa Naturals] [09:49:50] GET_JSON: https://nisanaturals.pk/products/nisa-naturals-hair-removal-cream-aloe-vera-60ml.js\n[Nisa Naturals] [09:49:50] CACHE HIT: https://nisanaturals.pk/products/nisa-naturals-hair-removal-cream-aloe-vera-60ml.js\n[Nisa Naturals] PRICE AUDIT: /home/runner/work/ChotuApp-Software/ChotuApp-Software/.cloud-data/runtime/_build_temp/chotu_0cbps8a2/Nisa Naturals - PRICE AUDIT.csv (55 products checked; 0 review/mismatch rows; REVIEW=0, MISMATCH=0)\n__CHOTU_PROGRESS__|40|Active: Nisa Naturals\n[Nisa Naturals] PRICE AUDIT NOTE: product.js is a second Shopify API endpoint, NOT visual storefront/checkout verification. No prices changed.\n[Nisa Naturals] STOREFRONT AUDIT: /home/runner/work/ChotuApp-Software/ChotuApp-Software/.cloud-data/runtime/_build_temp/chotu_0cbps8a2/Nisa Naturals - STOREFRONT AUDIT.csv (0 fractional-price products; 0 pending/review; 0 rate limited)\n__CHOTU_PROGRESS__|44|Active: Nisa Naturals\n[Nisa Naturals] STOREFRONT NOTE: HTML is not checkout; no source or exported prices changed.\n[Nisa Naturals] QUALITY REPORT: /home/runner/work/ChotuApp-Software/ChotuApp-Software/.cloud-data/runtime/_build_temp/chotu_0cbps8a2/Nisa Naturals - QUALITY REPORT.csv (13 findings; 0 errors, 13 warnings)\n__CHOTU_PROGRESS__|47|Active: Nisa Naturals\n[Nisa Naturals] QUALITY NOTE: Structural and heuristic checks only; live website price, images, and checkout NOT verified.\n[Nisa Naturals] CHANGE REPORT: /home/runner/work/ChotuApp-Software/ChotuApp-Software/.cloud-data/runtime/_build_temp/chotu_0cbps8a2/Nisa Naturals - CHANGE REPORT.csv (55 changes)\n__CHOTU_PROGRESS__|48|Active: Nisa Naturals\n[Nisa Naturals] STATUS: REVIEW REQUIRED \u2014 quality report has findings\n[Nisa Naturals] Existing FINAL file preserved. Review refresh before manually replacing it.\n[Nisa Naturals] NOTE: Public catalog only; not a checkout, importer or current product-page verification.\n[Nisa Naturals] PRICE POLICY: Source decimal prices preserved in Products and Variant Combinations; no truncation or rounding.\n[Nisa Naturals] STRICT WEBSITE CATEGORIES: 45/55 source-verified; missing website taxonomy remains unverified\n[Nisa Naturals] SUBCATEGORY FALLBACK: 43 inferred from supplied product text; explicitly labelled, not website-confirmed\n[Nisa Naturals] FINAL FILE ORDER: verified website navigation and default product listing; unknown positions stable; image hyperlinks move with products\n[Nisa Naturals] SAVED REVIEW EXCEL: /home/runner/work/ChotuApp-Software/ChotuApp-Software/.cloud-data/ANAS_DATA_FETCH/Nisa Naturals.xlsx\n__CHOTU_PROGRESS__|48|Active: Nisa Naturals\n[Nisa Naturals] REVIEW REQUIRED: 13 audit issue(s). Previous FINAL kept.\n[Nisa Naturals] Review files: /home/runner/work/ChotuApp-Software/ChotuApp-Software/.cloud-data/runtime/audit_reports/Nisa Naturals\n[Nisa Naturals] [09:49:51] STAGE: Idle\n[Nisa Naturals] AUDIT FILES: 9 CSV reports exported alongside workbook.\nFILE SAVED NOW: /home/runner/work/ChotuApp-Software/ChotuApp-Software/.cloud-data/ANAS_DATA_FETCH/Nisa Naturals.xlsx \u2014 other store processes continue.\nTrue"
-    },
-    {
-      "target": "46619538395",
-      "state": {
-        "conclusion": "failure",
-        "displayTitle": "Cloud group audit804-fresh804-20261026-5d42fe35-refresh20261201-63280dde-32",
-        "headSha": "c058933132f17342283ab20e66c331b02ea74ec5",
-        "jobs": [
-          {
-            "completedAt": "2026-12-01T11:13:05Z",
-            "conclusion": "failure",
-            "databaseId": 142545349770,
-            "name": "fetch",
-            "startedAt": "2026-12-01T11:09:32Z",
-            "status": "completed",
-            "steps": [
-              {
-                "completedAt": "2026-12-01T11:09:34Z",
-                "conclusion": "success",
-                "name": "Set up job",
-                "number": 1,
-                "startedAt": "2026-12-01T11:09:33Z",
-                "status": "completed"
-              },
-              {
-                "completedAt": "2026-12-01T11:09:45Z",
-                "conclusion": "success",
-                "name": "Run actions/checkout@v4",
-                "number": 2,
-                "startedAt": "2026-12-01T11:09:34Z",
-                "status": "completed"
-              },
-              {
-                "completedAt": "2026-12-01T11:09:45Z",
-                "conclusion": "success",
-                "name": "Run actions/setup-python@v5",
-                "number": 3,
-                "startedAt": "2026-12-01T11:09:45Z",
-                "status": "completed"
-              },
-              {
-                "completedAt": "2026-12-01T11:09:49Z",
-                "conclusion": "success",
-                "name": "Install extraction dependencies",
-                "number": 4,
-                "startedAt": "2026-12-01T11:09:45Z",
-                "status": "completed"
-              },
-              {
-                "completedAt": "2026-12-01T11:09:58Z",
-                "conclusion": "success",
-                "name": "Verify standalone continuation and owner-policy guards",
-                "number": 5,
-                "startedAt": "2026-12-01T11:09:49Z",
-                "status": "completed"
-              },
-              {
-                "completedAt": "2026-12-01T11:09:58Z",
-                "conclusion": "skipped",
-                "name": "Restore optional saved run",
-                "number": 6,
-                "startedAt": "2026-12-01T11:09:58Z",
-                "status": "completed"
-              },
-              {
-                "completedAt": "2026-12-01T11:09:58Z",
-                "conclusion": "skipped",
-                "name": "Install Czone browser fallback when needed",
-                "number": 7,
-                "startedAt": "2026-12-01T11:09:58Z",
-                "status": "completed"
-              },
-              {
-                "completedAt": "2026-12-01T11:09:58Z",
-                "conclusion": "skipped",
-                "name": "Install grocery public storefront renderer when needed",
-                "number": 8,
-                "startedAt": "2026-12-01T11:09:58Z",
-                "status": "completed"
-              },
-              {
-                "completedAt": "2026-12-01T11:09:58Z",
-                "conclusion": "skipped",
-                "name": "Install meat public storefront renderer when needed",
-                "number": 9,
-                "startedAt": "2026-12-01T11:09:58Z",
-                "status": "completed"
-              },
-              {
-                "completedAt": "2026-12-01T11:09:58Z",
-                "conclusion": "skipped",
-                "name": "Install Axis public JS renderer when needed",
-                "number": 10,
-                "startedAt": "2026-12-01T11:09:58Z",
-                "status": "completed"
-              },
-              {
-                "completedAt": "2026-12-01T11:09:58Z",
-                "conclusion": "success",
-                "name": "Start continuous fetching on the cloud runner",
-                "number": 11,
-                "startedAt": "2026-12-01T11:09:58Z",
-                "status": "completed"
-              },
-              {
-                "completedAt": "2026-12-01T11:12:56Z",
-                "conclusion": "success",
-                "name": "Live progress, logs and completed-file uploads",
-                "number": 12,
-                "startedAt": "2026-12-01T11:09:58Z",
-                "status": "completed"
-              },
-              {
-                "completedAt": "2026-12-01T11:12:57Z",
-                "conclusion": "failure",
-                "name": "Fetch result",
-                "number": 13,
-                "startedAt": "2026-12-01T11:12:56Z",
-                "status": "completed"
-              },
-              {
-                "completedAt": "2026-12-01T11:12:57Z",
-                "conclusion": "success",
-                "name": "Collect diagnostic report even if fetching failed",
-                "number": 14,
-                "startedAt": "2026-12-01T11:12:57Z",
-                "status": "completed"
-              },
-              {
-                "completedAt": "2026-12-01T11:12:58Z",
-                "conclusion": "success",
-                "name": "Upload diagnostic report and redacted log",
-                "number": 15,
-                "startedAt": "2026-12-01T11:12:57Z",
-                "status": "completed"
-              },
-              {
-                "completedAt": "2026-12-01T11:13:00Z",
-                "conclusion": "success",
-                "name": "Upload Excel files and audits, including completed stores from a partial run",
-                "number": 16,
-                "startedAt": "2026-12-01T11:12:58Z",
-                "status": "completed"
-              },
-              {
-                "completedAt": "2026-12-01T11:13:00Z",
-                "conclusion": "skipped",
-                "name": "Final automated Rule 804 pass for fresh batch",
-                "number": 17,
-                "startedAt": "2026-12-01T11:13:00Z",
-                "status": "completed"
-              },
-              {
-                "completedAt": "2026-12-01T11:13:00Z",
-                "conclusion": "skipped",
-                "name": "Upload automated Rule 804 fresh workbooks",
-                "number": 18,
-                "startedAt": "2026-12-01T11:13:00Z",
-                "status": "completed"
-              },
-              {
-                "completedAt": "2026-12-01T11:13:02Z",
-                "conclusion": "success",
-                "name": "Upload saved checkpoint when available",
-                "number": 19,
-                "startedAt": "2026-12-01T11:13:00Z",
-                "status": "completed"
-              },
-              {
-                "completedAt": "2026-12-01T11:13:03Z",
-                "conclusion": "success",
-                "name": "Dispatch authorized continuation after verified checkpoint upload",
-                "number": 20,
-                "startedAt": "2026-12-01T11:13:02Z",
-                "status": "completed"
-              },
-              {
-                "completedAt": "2026-12-01T11:13:03Z",
-                "conclusion": "success",
-                "name": "Post Live progress, logs and completed-file uploads",
-                "number": 38,
-                "startedAt": "2026-12-01T11:13:03Z",
-                "status": "completed"
-              },
-              {
-                "completedAt": "2026-12-01T11:13:03Z",
-                "conclusion": "skipped",
-                "name": "Post Run actions/setup-python@v5",
-                "number": 39,
-                "startedAt": "2026-12-01T11:13:03Z",
-                "status": "completed"
-              },
-              {
-                "completedAt": "2026-12-01T11:13:03Z",
-                "conclusion": "success",
-                "name": "Post Run actions/checkout@v4",
-                "number": 40,
-                "startedAt": "2026-12-01T11:13:03Z",
-                "status": "completed"
-              },
-              {
-                "completedAt": "2026-12-01T11:13:03Z",
-                "conclusion": "success",
-                "name": "Complete job",
-                "number": 41,
-                "startedAt": "2026-12-01T11:13:03Z",
-                "status": "completed"
-              }
-            ],
-            "url": "https://github.com/chottuapp/ChotuApp-Software/actions/runs/46619538395/job/142545349770"
-          },
-          {
-            "completedAt": "2026-12-01T13:05:30Z",
-            "conclusion": "success",
-            "databaseId": 142596551719,
-            "name": "Archive structured diagnostics",
-            "startedAt": "2026-12-01T13:05:12Z",
-            "status": "completed",
-            "steps": [
-              {
-                "completedAt": "2026-12-01T13:05:15Z",
-                "conclusion": "success",
-                "name": "Set up job",
-                "number": 1,
-                "startedAt": "2026-12-01T13:05:13Z",
-                "status": "completed"
-              },
-              {
-                "completedAt": "2026-12-01T13:05:24Z",
-                "conclusion": "success",
-                "name": "Run actions/checkout@v4",
-                "number": 2,
-                "startedAt": "2026-12-01T13:05:15Z",
-                "status": "completed"
-              },
-              {
-                "completedAt": "2026-12-01T13:05:25Z",
-                "conclusion": "success",
-                "name": "Run actions/setup-python@v5",
-                "number": 3,
-                "startedAt": "2026-12-01T13:05:24Z",
-                "status": "completed"
-              },
-              {
-                "completedAt": "2026-12-01T13:05:26Z",
-                "conclusion": "success",
-                "name": "Run actions/download-artifact@v4",
-                "number": 4,
-                "startedAt": "2026-12-01T13:05:25Z",
-                "status": "completed"
-              },
-              {
-                "completedAt": "2026-12-01T13:05:29Z",
-                "conclusion": "success",
-                "name": "Archive credential-free JSON on the cloud-reports branch",
-                "number": 5,
-                "startedAt": "2026-12-01T13:05:26Z",
-                "status": "completed"
-              },
-              {
-                "completedAt": "2026-12-01T13:05:29Z",
-                "conclusion": "success",
-                "name": "Post Run actions/setup-python@v5",
-                "number": 9,
-                "startedAt": "2026-12-01T13:05:29Z",
-                "status": "completed"
-              },
-              {
-                "completedAt": "2026-12-01T13:05:29Z",
-                "conclusion": "success",
-                "name": "Post Run actions/checkout@v4",
-                "number": 10,
-                "startedAt": "2026-12-01T13:05:29Z",
-                "status": "completed"
-              },
-              {
-                "completedAt": "2026-12-01T13:05:29Z",
-                "conclusion": "success",
-                "name": "Complete job",
-                "number": 11,
-                "startedAt": "2026-12-01T13:05:29Z",
-                "status": "completed"
-              }
-            ],
-            "url": "https://github.com/chottuapp/ChotuApp-Software/actions/runs/46619538395/job/142596551719"
-          }
-        ],
-        "status": "completed"
-      },
-      "failed_log": "fetch\tUNKNOWN STEP\t2026-12-01T11:12:57.0401147Z [Babysaurus] [11:12:50] STAGE: Idle\nfetch\tUNKNOWN STEP\t2026-12-01T11:12:57.0401386Z [Babysaurus] AUDIT FILES: 9 CSV reports exported alongside workbook.\nfetch\tUNKNOWN STEP\t2026-12-01T11:12:57.0401940Z FILE SAVED NOW: /home/runner/work/ChotuApp-Software/ChotuApp-Software/.cloud-data/ANAS_DATA_FETCH/Babysaurus.xlsx \u2014 other store processes continue.\nfetch\tUNKNOWN STEP\t2026-12-01T11:12:57.0402360Z True\nfetch\tUNKNOWN STEP\t2026-12-01T11:12:57.0402644Z Checkpoint lossless cache migration: 49 legacy responses compressed; all source bytes and hashes remain verifiable.\nfetch\tUNKNOWN STEP\t2026-12-01T11:12:57.0403302Z Checkpoint packaging: excluding request caches for 1 completed stores; Excel files and audits retained.\nfetch\tUNKNOWN STEP\t2026-12-01T11:12:57.0403753Z Checkpoint saved: /home/runner/work/ChotuApp-Software/ChotuApp-Software/checkpoint.zip\nfetch\tUNKNOWN STEP\t2026-12-01T11:12:57.0404061Z RUN SUMMARY:\nfetch\tUNKNOWN STEP\t2026-12-01T11:12:57.0404337Z Babysaurus: DONE \u2014 40 products, 184 variants; Babysaurus.xlsx (REVIEW)\nfetch\tUNKNOWN STEP\t2026-12-01T11:12:57.0404904Z Deflexxi: FAILED \u2014 FAILED: Deflexxi: Network/JSON error: 402 Client Error: Payment Required for url: https://deflexxi.online/products.json?redacted\nfetch\tUNKNOWN STEP\t2026-12-01T11:12:57.0405324Z Checkpoint: saved\nfetch\tUNKNOWN STEP\t2026-12-01T11:12:57.0405629Z Run finished. Excel files: /home/runner/work/ChotuApp-Software/ChotuApp-Software/.cloud-data/ANAS_DATA_FETCH\nfetch\tUNKNOWN STEP\t2026-12-01T11:12:57.0438295Z ##[error]Process completed with exit code 2.\nfetch\tUNKNOWN STEP\t2026-12-01T11:12:57.0475070Z ##[group]Run python cloud/diagnostics.py --data .cloud-data --output .cloud-data/diagnostics\nfetch\tUNKNOWN STEP\t2026-12-01T11:12:57.0475506Z ^[[36;1mpython cloud/diagnostics.py --data .cloud-data --output .cloud-data/diagnostics^[[0m\nfetch\tUNKNOWN STEP\t2026-12-01T11:12:57.0513412Z shell: /usr/bin/bash -e {0}\nfetch\tUNKNOWN STEP\t2026-12-01T11:12:57.0513576Z env:\nfetch\tUNKNOWN STEP\t2026-12-01T11:12:57.0513821Z   CHOTUAPP_CLOUD_DATA: /home/runner/work/ChotuApp-Software/ChotuApp-Software/.cloud-data\nfetch\tUNKNOWN STEP\t2026-12-01T11:12:57.0514197Z   CLOUD_RUNNER_GROUP: audit804-fresh804-20261026-5d42fe35-refresh20261201-63280dde-32\nfetch\tUNKNOWN STEP\t2026-12-01T11:12:57.0514632Z   CLOUD_PARTITION_RESUME: false\nfetch\tUNKNOWN STEP\t2026-12-01T11:12:57.0514962Z   CLOUD_STORES: [{\"name\":\"Babysaurus\",\"url\":\"https://babysaurus.pk\"},{\"name\":\"Deflexxi\",\"url\":\"https://deflexxi.online\"}]\nfetch\tUNKNOWN STEP\t2026-12-01T11:12:57.0515285Z   CLOUD_MINUTES: 300\nfetch\tUNKNOWN STEP\t2026-12-01T11:12:57.0515424Z   RESUME_RUN_ID: \nfetch\tUNKNOWN STEP\t2026-12-01T11:12:57.0515564Z   SAVE_CHECKPOINT: true\nfetch\tUNKNOWN STEP\t2026-12-01T11:13:02.5053451Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib/pkgconfig\nfetch\tUNKNOWN STEP\t2026-12-01T11:13:02.5053716Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64\nfetch\tUNKNOWN STEP\t2026-12-01T11:13:02.5053962Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64\nfetch\tUNKNOWN STEP\t2026-12-01T11:13:02.5054204Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64\nfetch\tUNKNOWN STEP\t2026-12-01T11:13:02.5054456Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib\n[credential-bearing log line removed]\nfetch\tUNKNOWN STEP\t2026-12-01T11:13:02.5056398Z ##[endgroup]\nfetch\tUNKNOWN STEP\t2026-12-01T11:13:03.1538796Z No continuation: completed, stopped manually, unauthorized or not a time-budget stop.\nfetch\tUNKNOWN STEP\t2026-12-01T11:13:03.1744515Z Post job cleanup.\nfetch\tUNKNOWN STEP\t2026-12-01T11:13:03.1798815Z Post job cleanup.\nfetch\tUNKNOWN STEP\t2026-12-01T11:13:03.2417902Z [command]/usr/bin/git version\nfetch\tUNKNOWN STEP\t2026-12-01T11:13:03.2456998Z git version 2.56.1\nfetch\tUNKNOWN STEP\t2026-12-01T11:13:03.2485891Z Temporarily overriding HOME='/home/runner/work/_temp/8eaef292-f896-4a57-a59a-72fc36d2fb17' before making global git config changes\nfetch\tUNKNOWN STEP\t2026-12-01T11:13:03.2486921Z Adding repository directory to the temporary git global config as a safe directory\nfetch\tUNKNOWN STEP\t2026-12-01T11:13:03.2490784Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/ChotuApp-Software/ChotuApp-Software\nfetch\tUNKNOWN STEP\t2026-12-01T11:13:03.2534234Z [command]/usr/bin/git config --local --name-only --get-regexp core\\.sshCommand\nfetch\tUNKNOWN STEP\t2026-12-01T11:13:03.2572469Z [command]/usr/bin/git submodule foreach --recursive sh -c \"git config --local --name-only --get-regexp 'core\\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :\"\nfetch\tUNKNOWN STEP\t2026-12-01T11:13:03.2838669Z [command]/usr/bin/git config --local --name-only --get-regexp http\\.https\\:\\/\\/github\\.com\\/\\.extraheader\nfetch\tUNKNOWN STEP\t2026-12-01T11:13:03.2861415Z http.https://github.com/.extraheader",
-      "artifacts": [
-        {
-          "name": "chotuapp-excel-files",
-          "id": 15481795038,
-          "expired": false,
-          "size_in_bytes": 114723
-        },
-        {
-          "name": "chotuapp-live-logs",
-          "id": 15481147145,
-          "expired": false,
-          "size_in_bytes": 19532
-        },
-        {
-          "name": "chotuapp-diagnostics",
-          "id": 15481117103,
-          "expired": false,
-          "size_in_bytes": 17294
-        },
-        {
-          "name": "chotuapp-checkpoint",
-          "id": 15480707326,
-          "expired": false,
-          "size_in_bytes": 163773
-        }
-      ],
-      "annotations": [
-        {
-          "level": "warning",
-          "message": "Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4, actions/setup-python@v5, actions/upload-artifact@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/"
-        },
-        {
-          "level": "failure",
-          "message": "Process completed with exit code 2."
-        }
-      ],
-      "console-tail.txt": "[Babysaurus] [11:12:49] GET_JSON: https://babysaurus.pk/products/pastel-plaid-skirt-set.js\n[Babysaurus] [11:12:49] CACHE HIT: https://babysaurus.pk/products/pastel-plaid-skirt-set.js\n[Babysaurus] [11:12:49] GET_JSON: https://babysaurus.pk/products/crocodile-smile-romper.js\n[Babysaurus] [11:12:49] CACHE HIT: https://babysaurus.pk/products/crocodile-smile-romper.js\n[Babysaurus] [11:12:49] GET_JSON: https://babysaurus.pk/products/cocoa-bear-varsity-set.js\n[Babysaurus] [11:12:49] CACHE HIT: https://babysaurus.pk/products/cocoa-bear-varsity-set.js\n[Babysaurus] [11:12:49] GET_JSON: https://babysaurus.pk/products/caramel-frill-tracksuit.js\n[Babysaurus] [11:12:49] CACHE HIT: https://babysaurus.pk/products/caramel-frill-tracksuit.js\n[Babysaurus] [11:12:49] GET_JSON: https://babysaurus.pk/products/boom-bunny-jogger-set.js\n[Babysaurus] [11:12:49] CACHE HIT: https://babysaurus.pk/products/boom-bunny-jogger-set.js\n[Babysaurus] [11:12:49] GET_JSON: https://babysaurus.pk/products/gym-tiger-tracksuit-set.js\n[Babysaurus] [11:12:49] CACHE HIT: https://babysaurus.pk/products/gym-tiger-tracksuit-set.js\n[Babysaurus] [11:12:49] GET_JSON: https://babysaurus.pk/products/roarwear-builder-set.js\n[Babysaurus] [11:12:49] CACHE HIT: https://babysaurus.pk/products/roarwear-builder-set.js\n[Babysaurus] [11:12:49] GET_JSON: https://babysaurus.pk/products/mushroom-bloom-set.js\n[Babysaurus] [11:12:49] CACHE HIT: https://babysaurus.pk/products/mushroom-bloom-set.js\n[Babysaurus] [11:12:49] GET_JSON: https://babysaurus.pk/products/denim-bloom-set.js\n[Babysaurus] [11:12:49] CACHE HIT: https://babysaurus.pk/products/denim-bloom-set.js\n[Babysaurus] [11:12:49] GET_JSON: https://babysaurus.pk/products/bear-buddies-jogger-set.js\n[Babysaurus] [11:12:49] CACHE HIT: https://babysaurus.pk/products/bear-buddies-jogger-set.js\n[Babysaurus] [11:12:49] GET_JSON: https://babysaurus.pk/products/poodle-puff-co-ord-set.js\n[Babysaurus] [11:12:49] CACHE HIT: https://babysaurus.pk/products/poodle-puff-co-ord-set.js\n[Babysaurus] [11:12:49] GET_JSON: https://babysaurus.pk/products/curious-dino-3-piece-set.js\n[Babysaurus] [11:12:49] CACHE HIT: https://babysaurus.pk/products/curious-dino-3-piece-set.js\n[Babysaurus] [11:12:49] GET_JSON: https://babysaurus.pk/products/yellow-dino-trip-5-piece-set.js\n[Babysaurus] [11:12:49] CACHE HIT: https://babysaurus.pk/products/yellow-dino-trip-5-piece-set.js\n[Babysaurus] [11:12:49] GET_JSON: https://babysaurus.pk/products/dino-saur-bird-5-piece-set.js\n[Babysaurus] [11:12:49] CACHE HIT: https://babysaurus.pk/products/dino-saur-bird-5-piece-set.js\n[Babysaurus] [11:12:49] GET_JSON: https://babysaurus.pk/products/snowflake-rabbit-romper.js\n[Babysaurus] [11:12:49] CACHE HIT: https://babysaurus.pk/products/snowflake-rabbit-romper.js\n[Babysaurus] [11:12:49] GET_JSON: https://babysaurus.pk/products/teddy-patch-ribbed-romper.js\n[Babysaurus] [11:12:49] CACHE HIT: https://babysaurus.pk/products/teddy-patch-ribbed-romper.js\n[Babysaurus] [11:12:49] GET_JSON: https://babysaurus.pk/products/afternoon-tea-romper.js\n[Babysaurus] [11:12:49] CACHE HIT: https://babysaurus.pk/products/afternoon-tea-romper.js\n[Babysaurus] [11:12:49] GET_JSON: https://babysaurus.pk/products/paris-dream-varsity-romper.js\n[Babysaurus] [11:12:49] CACHE HIT: https://babysaurus.pk/products/paris-dream-varsity-romper.js\n[Babysaurus] [11:12:49] GET_JSON: https://babysaurus.pk/products/bunny-cable-knit-romper.js\n[Babysaurus] [11:12:49] CACHE HIT: https://babysaurus.pk/products/bunny-cable-knit-romper.js\n[Babysaurus] [11:12:49] GET_JSON: https://babysaurus.pk/products/pink-giraffe-5-piece-set.js\n[Babysaurus] [11:12:49] CACHE HIT: https://babysaurus.pk/products/pink-giraffe-5-piece-set.js\n[Babysaurus] [11:12:49] GET_JSON: https://babysaurus.pk/products/dark-plaid-3-piece-set.js\n[Babysaurus] [11:12:49] CACHE HIT: https://babysaurus.pk/products/dark-plaid-3-piece-set.js\n[Babysaurus] [11:12:49] GET_JSON: https://babysaurus.pk/products/dark-rex-denim-set.js\n[Babysaurus] [11:12:49] CACHE HIT: https://babysaurus.pk/products/dark-rex-denim-set.js\n[Babysaurus] [11:12:49] GET_JSON: https://babysaurus.pk/products/matcha-bear-set-\ud83d\udc3b\ud83c\udf3f.js\n[Babysaurus] [11:12:49] CACHE HIT: https://babysaurus.pk/products/matcha-bear-set-\ud83d\udc3b\ud83c\udf3f.js\n[Babysaurus] PRICE AUDIT: /home/runner/work/ChotuApp-Software/ChotuApp-Software/.cloud-data/runtime/_build_temp/chotu_y_hwj_uh/Babysaurus - PRICE AUDIT.csv (40 products checked; 0 review/mismatch rows; REVIEW=0, MISMATCH=0)\n__CHOTU_PROGRESS__|40|Active: Babysaurus\n[Babysaurus] PRICE AUDIT NOTE: product.js is a second Shopify API endpoint, NOT visual storefront/checkout verification. No prices changed.\n[Babysaurus] STOREFRONT AUDIT: /home/runner/work/ChotuApp-Software/ChotuApp-Software/.cloud-data/runtime/_build_temp/chotu_y_hwj_uh/Babysaurus - STOREFRONT AUDIT.csv (0 fractional-price products; 0 pending/review; 0 rate limited)\n__CHOTU_PROGRESS__|44|Active: Babysaurus\n[Babysaurus] STOREFRONT NOTE: HTML is not checkout; no source or exported prices changed.\n[Babysaurus] QUALITY REPORT: /home/runner/work/ChotuApp-Software/ChotuApp-Software/.cloud-data/runtime/_build_temp/chotu_y_hwj_uh/Babysaurus - QUALITY REPORT.csv (4 findings; 0 errors, 4 warnings)\n__CHOTU_PROGRESS__|47|Active: Babysaurus\n[Babysaurus] QUALITY NOTE: Structural and heuristic checks only; live website price, images, and checkout NOT verified.\n[Babysaurus] CHANGE REPORT: /home/runner/work/ChotuApp-Software/ChotuApp-Software/.cloud-data/runtime/_build_temp/chotu_y_hwj_uh/Babysaurus - CHANGE REPORT.csv (40 changes)\n__CHOTU_PROGRESS__|48|Active: Babysaurus\n[Babysaurus] STATUS: REVIEW REQUIRED \u2014 quality report has findings\n[Babysaurus] Existing FINAL file preserved. Review refresh before manually replacing it.\n[Babysaurus] NOTE: Public catalog only; not a checkout, importer or current product-page verification.\n[Babysaurus] PRICE POLICY: Source decimal prices preserved in Products and Variant Combinations; no truncation or rounding.\n[Babysaurus] STRICT WEBSITE CATEGORIES: 16/40 source-verified; missing website taxonomy remains unverified\n[Babysaurus] SUBCATEGORY FALLBACK: 30 inferred from supplied product text; explicitly labelled, not website-confirmed\n[Babysaurus] FINAL FILE ORDER: verified website navigation and default product listing; unknown positions stable; image hyperlinks move with products\n[Babysaurus] SAVED REVIEW EXCEL: /home/runner/work/ChotuApp-Software/ChotuApp-Software/.cloud-data/ANAS_DATA_FETCH/Babysaurus.xlsx\n__CHOTU_PROGRESS__|48|Active: Babysaurus\n[Babysaurus] REVIEW REQUIRED: 4 audit issue(s). Previous FINAL kept.\n[Babysaurus] Review files: /home/runner/work/ChotuApp-Software/ChotuApp-Software/.cloud-data/runtime/audit_reports/Babysaurus\n[Babysaurus] [11:12:50] STAGE: Idle\n[Babysaurus] AUDIT FILES: 9 CSV reports exported alongside workbook.\nFILE SAVED NOW: /home/runner/work/ChotuApp-Software/ChotuApp-Software/.cloud-data/ANAS_DATA_FETCH/Babysaurus.xlsx \u2014 other store processes continue.\nTrue\nCheckpoint lossless cache migration: 49 legacy responses compressed; all source bytes and hashes remain verifiable.\nCheckpoint packaging: excluding request caches for 1 completed stores; Excel files and audits retained.\nCheckpoint saved: /home/runner/work/ChotuApp-Software/ChotuApp-Software/checkpoint.zip\nRUN SUMMARY:\nBabysaurus: DONE \u2014 40 products, 184 variants; Babysaurus.xlsx (REVIEW)\nDeflexxi: FAILED \u2014 FAILED: Deflexxi: Network/JSON error: 402 Client Error: Payment Required for url: https://deflexxi.online/products.json?redacted\nCheckpoint: saved\nRun finished. Excel files: /home/runner/work/ChotuApp-Software/ChotuApp-Software/.cloud-data/ANAS_DATA_FETCH",
-      "store-status.txt": "Updated (UTC): 2026-12-01T11:12:51.633056+00:00\nSaved Excel files: 1\nSaved means exported; review/audit warnings must still be checked.\n\nSAVED FILES\n1. Babysaurus.xlsx\n\nSTORE STATUS\nBabysaurus: done\n  Last successful HTTP response (UTC): 2026-12-01T11:12:42.958468+00:00\nDeflexxi: failed\n  Stage: Idle\n  Last successful HTTP response (UTC): 2026-12-01T11:09:59.705734+00:00",
-      "fetch-log.txt": "[Babysaurus] [11:12:48] CACHE HIT: https://babysaurus.pk/products/dark-rex-denim-set.js\n[Babysaurus] LIVE VARIANT PRICES: Dark Rex Denim Set \u2014 5 checked; 0 refreshed\n[Babysaurus] [11:12:48] CACHE HIT status=200 elapsed=0.0s bytes=349899 \n[Babysaurus] [11:12:48] GET_JSON: https://babysaurus.pk/products/dark-plaid-3-piece-set.js\n[Babysaurus] [11:12:48] CACHE HIT: https://babysaurus.pk/products/dark-plaid-3-piece-set.js\n[Babysaurus] LIVE VARIANT PRICES: Dark Plaid 3-Piece Set \u2014 5 checked; 0 refreshed\n[Babysaurus] [11:12:48] CACHE HIT status=200 elapsed=0.0s bytes=359999 \n[Babysaurus] [11:12:48] GET_JSON: https://babysaurus.pk/products/cute-bear-snap-set.js\n[Babysaurus] [11:12:48] CACHE HIT: https://babysaurus.pk/products/cute-bear-snap-set.js\n[Babysaurus] LIVE VARIANT PRICES: Cute Bear Snap Set \u2014 3 checked; 0 refreshed\n[Babysaurus] [11:12:48] CACHE HIT status=200 elapsed=0.0s bytes=347233 \n[Babysaurus] [11:12:48] GET_JSON: https://babysaurus.pk/products/curious-dino-3-piece-set.js\n[Babysaurus] [11:12:48] CACHE HIT: https://babysaurus.pk/products/curious-dino-3-piece-set.js\n[Babysaurus] LIVE VARIANT PRICES: Curious Dino 3-Piece Set \u2014 5 checked; 0 refreshed\n[Babysaurus] [11:12:48] CACHE HIT status=200 elapsed=0.0s bytes=357874 \n[Babysaurus] [11:12:48] GET_JSON: https://babysaurus.pk/products/crocodile-smile-romper.js\n[Babysaurus] [11:12:48] CACHE HIT: https://babysaurus.pk/products/crocodile-smile-romper.js\n[Babysaurus] LIVE VARIANT PRICES: Crocodile Smile Romper \u2014 2 checked; 0 refreshed\n[Babysaurus] [11:12:48] CACHE HIT status=200 elapsed=0.0s bytes=348855 \n[Babysaurus] [11:12:48] GET_JSON: https://babysaurus.pk/products/cocoa-bear-varsity-set.js\n[Babysaurus] [11:12:48] CACHE HIT: https://babysaurus.pk/products/cocoa-bear-varsity-set.js\n[Babysaurus] LIVE VARIANT PRICES: Cocoa Bear Varsity Set \u2014 5 checked; 0 refreshed\n[Babysaurus] [11:12:48] CACHE HIT status=200 elapsed=0.0s bytes=370223 \n[Babysaurus] [11:12:48] GET_JSON: https://babysaurus.pk/products/caramel-frill-tracksuit.js\n[Babysaurus] [11:12:48] CACHE HIT: https://babysaurus.pk/products/caramel-frill-tracksuit.js\n[Babysaurus] LIVE VARIANT PRICES: Caramel Frill Tracksuit \u2014 5 checked; 0 refreshed\n[Babysaurus] [11:12:48] CACHE HIT status=200 elapsed=0.0s bytes=358856 \n[Babysaurus] [11:12:48] GET_JSON: https://babysaurus.pk/products/bunny-cable-knit-romper.js\n[Babysaurus] [11:12:48] CACHE HIT: https://babysaurus.pk/products/bunny-cable-knit-romper.js\n[Babysaurus] LIVE VARIANT PRICES: Bunny Cable Knit Romper \u2014 3 checked; 0 refreshed\n[Babysaurus] [11:12:48] CACHE HIT status=200 elapsed=0.0s bytes=353347 \n[Babysaurus] [11:12:48] GET_JSON: https://babysaurus.pk/products/bear-friends-fleece-set.js\n[Babysaurus] [11:12:48] CACHE HIT: https://babysaurus.pk/products/bear-friends-fleece-set.js\n[Babysaurus] LIVE VARIANT PRICES: Bear Friends Fleece Set \u2014 3 checked; 0 refreshed\n[Babysaurus] [11:12:48] CACHE HIT status=200 elapsed=0.0s bytes=348292 \n[Babysaurus] [11:12:48] GET_JSON: https://babysaurus.pk/products/bear-buddies-jogger-set.js\n[Babysaurus] [11:12:48] CACHE HIT: https://babysaurus.pk/products/bear-buddies-jogger-set.js\n[Babysaurus] LIVE VARIANT PRICES: Bear Buddies Jogger Set \u2014 5 checked; 0 refreshed\n[Babysaurus] [11:12:48] CACHE HIT status=200 elapsed=0.0s bytes=394669 \n[Babysaurus] [11:12:49] GET_JSON: https://babysaurus.pk/products/pink-giraffe-5-piece-set.js\n[Babysaurus] [11:12:49] CACHE HIT: https://babysaurus.pk/products/pink-giraffe-5-piece-set.js\n[Babysaurus] LIVE VARIANT PRICES: Pink Giraffe 5-Piece Set \u2014 1 checked; 0 refreshed\n[Babysaurus] [11:12:49] CACHE HIT status=200 elapsed=0.0s bytes=332105 \n[Babysaurus] [11:12:49] GET_JSON: https://babysaurus.pk/products/yellow-dino-trip-5-piece-set.js\n[Babysaurus] [11:12:49] CACHE HIT: https://babysaurus.pk/products/yellow-dino-trip-5-piece-set.js\n[Babysaurus] LIVE VARIANT PRICES: Yellow Dino Trip 5-Piece Set \u2014 1 checked; 0 refreshed\n[Babysaurus] [11:12:49] CACHE HIT status=200 elapsed=0.0s bytes=332617 \n[Babysaurus] [11:12:49] GET_JSON: https://babysaurus.pk/products/dino-saur-bird-5-piece-set.js\n[Babysaurus] [11:12:49] CACHE HIT: https://babysaurus.pk/products/dino-saur-bird-5-piece-set.js\n[Babysaurus] LIVE VARIANT PRICES: Dino Saur & Bird 5-Piece Set \u2014 1 checked; 0 refreshed\n[Babysaurus] [11:12:49] CACHE HIT status=200 elapsed=0.0s bytes=351182 \n[Babysaurus] [11:12:49] GET_JSON: https://babysaurus.pk/products/afternoon-tea-romper.js\n[Babysaurus] [11:12:49] CACHE HIT: https://babysaurus.pk/products/afternoon-tea-romper.js\n[Babysaurus] LIVE VARIANT PRICES: Afternoon Tea Romper \u2014 4 checked; 0 refreshed\n[Babysaurus] [11:12:49] CACHE HIT status=200 elapsed=0.0s bytes=346053 \n[Babysaurus] [11:12:49] GET_JSON: https://babysaurus.pk/products/boom-bunny-jogger-set.js\n[Babysaurus] [11:12:49] CACHE HIT: https://babysaurus.pk/products/boom-bunny-jogger-set.js\n[Babysaurus] LIVE VARIANT PRICES: Boom Bunny Jogger Set \u2014 10 checked; 0 refreshed\n[Babysaurus] [11:12:49] CACHE HIT status=200 elapsed=0.0s bytes=382428 \n[Babysaurus] ROW BUILD: 40/40 products processed; 40 export rows prepared\n[Babysaurus] PRODUCT FILTER: excluded 0 fully unavailable products; skipped 0 explicitly unpublished, 0 invalid/unpriced; retained 40 products with ALL their variants\n__CHOTU_PROGRESS__|29|Active: Babysaurus\n[Babysaurus] WEBSITE ORDER POLICY: observed default listing; no forced bestseller or cheapest-first sort\n[Babysaurus] ANALYSIS NOTES: 40 products documented; collection labels are merchant signals, not verified sales counts; no additional page requests\n[Babysaurus] VARIANT EXPORT: 184 combinations; 33 unavailable preserved as no\n[Babysaurus] VARIANT IMAGES: 143 source-linked; 41 general product-photo fallbacks; source-specific image field stays blank when unlinked\n[Babysaurus] [11:12:49] STAGE: Writing Excel rows\n[Babysaurus] DISCOUNT TAGS: product and variant percentages calculated from exported regular/sale prices; exact website badge text not independently fetched\n[Babysaurus] WORKSHEET WRITE: 184/184 variants written\n[Babysaurus] [11:12:49] STAGE: Saving Excel workbook\n[Babysaurus] EXPORT BUILT: 40 products, 208 images, 71 selector groups, 197 selector values, 184 actual variants (33 unavailable)\n__CHOTU_PROGRESS__|35|Active: Babysaurus\n[Babysaurus] FILE: /home/runner/work/ChotuApp-Software/ChotuApp-Software/.cloud-data/runtime/_build_temp/chotu_y_hwj_uh/Babysaurus - REFRESH REVIEW.xlsx\n[Babysaurus] [11:12:49] STAGE: Price audit\n[Babysaurus] [11:12:49] GET_JSON: https://babysaurus.pk/products/the-signature-roar-set.js\n[Babysaurus] [11:12:49] CACHE HIT: https://babysaurus.pk/products/the-signature-roar-set.js\n[Babysaurus] [11:12:49] GET_JSON: https://babysaurus.pk/products/daisy-dino-denim.js\n[Babysaurus] [11:12:49] CACHE HIT: https://babysaurus.pk/products/daisy-dino-denim.js\n[Babysaurus] [11:12:49] GET_JSON: https://babysaurus.pk/products/street-stomper-set.js\n[Babysaurus] [11:12:49] CACHE HIT: https://babysaurus.pk/products/street-stomper-set.js\n[Babysaurus] [11:12:49] GET_JSON: https://babysaurus.pk/products/miss-ruffles-set.js\n[Babysaurus] [11:12:49] CACHE HIT: https://babysaurus.pk/products/miss-ruffles-set.js\n[Babysaurus] [11:12:49] GET_JSON: https://babysaurus.pk/products/scorched-flannel-set.js\n[Babysaurus] [11:12:49] CACHE HIT: https://babysaurus.pk/products/scorched-flannel-set.js\n[Babysaurus] [11:12:49] GET_JSON: https://babysaurus.pk/products/party-parade-3-piece-set.js\n[Babysaurus] [11:12:49] CACHE HIT: https://babysaurus.pk/products/party-parade-3-piece-set.js\n[Babysaurus] [11:12:49] GET_JSON: https://babysaurus.pk/products/cocoa-pup-knit-set.js\n[Babysaurus] [11:12:49] CACHE HIT: https://babysaurus.pk/products/cocoa-pup-knit-set.js\n[Babysaurus] [11:12:49] GET_JSON: https://babysaurus.pk/products/slate-cable-knit-set.js\n[Babysaurus] [11:12:49] CACHE HIT: https://babysaurus.pk/products/slate-cable-knit-set.js\n[Babysaurus] [11:12:49] GET_JSON: https://babysaurus.pk/products/pawsome-knit-co-ord.js\n[Babysaurus] [11:12:49] CACHE HIT: https://babysaurus.pk/products/pawsome-knit-co-ord.js\n[Babysaurus] [11:12:49] GET_JSON: https://babysaurus.pk/products/polka-dot-doll-hoodie-set.js\n[Babysaurus] [11:12:49] CACHE HIT: https://babysaurus.pk/products/polka-dot-doll-hoodie-set.js\n[Babysaurus] [11:12:49] GET_JSON: https://babysaurus.pk/products/little-deer-2-piece-set.js\n[Babysaurus] [11:12:49] CACHE HIT: https://babysaurus.pk/products/little-deer-2-piece-set.js\n[Babysaurus] [11:12:49] GET_JSON: https://babysaurus.pk/products/cute-bear-snap-set.js\n[Babysaurus] [11:12:49] CACHE HIT: https://babysaurus.pk/products/cute-bear-snap-set.js\n[Babysaurus] [11:12:49] GET_JSON: https://babysaurus.pk/products/bear-friends-fleece-set.js\n[Babysaurus] [11:12:49] CACHE HIT: https://babysaurus.pk/products/bear-friends-fleece-set.js\n[Babysaurus] [11:12:49] GET_JSON: https://babysaurus.pk/products/denim-frill-3-piece-set.js\n[Babysaurus] [11:12:49] CACHE HIT: https://babysaurus.pk/products/denim-frill-3-piece-set.js\n[Babysaurus] [11:12:49] GET_JSON: https://babysaurus.pk/products/plaid-denim-bomber-set.js\n[Babysaurus] [11:12:49] CACHE HIT: https://babysaurus.pk/products/plaid-denim-bomber-set.js\n[Babysaurus] [11:12:49] GET_JSON: https://babysaurus.pk/products/panda-party-3-piece-set.js\n[Babysaurus] [11:12:49] CACHE HIT: https://babysaurus.pk/products/panda-party-3-piece-set.js\n[Babysaurus] [11:12:49] GET_JSON: https://babysaurus.pk/products/giraffe-hug-romper.js\n[Babysaurus] [11:12:49] CACHE HIT: https://babysaurus.pk/products/giraffe-hug-romper.js\n[Babysaurus] [11:12:49] GET_JSON: https://babysaurus.pk/products/pastel-plaid-skirt-set.js\n[Babysaurus] [11:12:49] CACHE HIT: https://babysaurus.pk/products/pastel-plaid-skirt-set.js\n[Babysaurus] [11:12:49] GET_JSON: https://babysaurus.pk/products/crocodile-smile-romper.js\n[Babysaurus] [11:12:49] CACHE HIT: https://babysaurus.pk/products/crocodile-smile-romper.js\n[Babysaurus] [11:12:49] GET_JSON: https://babysaurus.pk/products/cocoa-bear-varsity-set.js\n[Babysaurus] [11:12:49] CACHE HIT: https://babysaurus.pk/products/cocoa-bear-varsity-set.js\n[Babysaurus] [11:12:49] GET_JSON: https://babysaurus.pk/products/caramel-frill-tracksuit.js\n[Babysaurus] [11:12:49] CACHE HIT: https://babysaurus.pk/products/caramel-frill-tracksuit.js\n[Babysaurus] [11:12:49] GET_JSON: https://babysaurus.pk/products/boom-bunny-jogger-set.js\n[Babysaurus] [11:12:49] CACHE HIT: https://babysaurus.pk/products/boom-bunny-jogger-set.js\n[Babysaurus] [11:12:49] GET_JSON: https://babysaurus.pk/products/gym-tiger-tracksuit-set.js\n[Babysaurus] [11:12:49] CACHE HIT: https://babysaurus.pk/products/gym-tiger-tracksuit-set.js\n[Babysaurus] [11:12:49] GET_JSON: https://babysaurus.pk/products/roarwear-builder-set.js\n[Babysaurus] [11:12:49] CACHE HIT: https://babysaurus.pk/products/roarwear-builder-set.js\n[Babysaurus] [11:12:49] GET_JSON: https://babysaurus.pk/products/mushroom-bloom-set.js\n[Babysaurus] [11:12:49] CACHE HIT: https://babysaurus.pk/products/mushroom-bloom-set.js\n[Babysaurus] [11:12:49] GET_JSON: https://babysaurus.pk/products/denim-bloom-set.js\n[Babysaurus] [11:12:49] CACHE HIT: https://babysaurus.pk/products/denim-bloom-set.js\n[Babysaurus] [11:12:49] GET_JSON: https://babysaurus.pk/products/bear-buddies-jogger-set.js\n[Babysaurus] [11:12:49] CACHE HIT: https://babysaurus.pk/products/bear-buddies-jogger-set.js\n[Babysaurus] [11:12:49] GET_JSON: https://babysaurus.pk/products/poodle-puff-co-ord-set.js\n[Babysaurus] [11:12:49] CACHE HIT: https://babysaurus.pk/products/poodle-puff-co-ord-set.js\n[Babysaurus] [11:12:49] GET_JSON: https://babysaurus.pk/products/curious-dino-3-piece-set.js\n[Babysaurus] [11:12:49] CACHE HIT: https://babysaurus.pk/products/curious-dino-3-piece-set.js\n[Babysaurus] [11:12:49] GET_JSON: https://babysaurus.pk/products/yellow-dino-trip-5-piece-set.js\n[Babysaurus] [11:12:49] CACHE HIT: https://babysaurus.pk/products/yellow-dino-trip-5-piece-set.js\n[Babysaurus] [11:12:49] GET_JSON: https://babysaurus.pk/products/dino-saur-bird-5-piece-set.js\n[Babysaurus] [11:12:49] CACHE HIT: https://babysaurus.pk/products/dino-saur-bird-5-piece-set.js\n[Babysaurus] [11:12:49] GET_JSON: https://babysaurus.pk/products/snowflake-rabbit-romper.js\n[Babysaurus] [11:12:49] CACHE HIT: https://babysaurus.pk/products/snowflake-rabbit-romper.js\n[Babysaurus] [11:12:49] GET_JSON: https://babysaurus.pk/products/teddy-patch-ribbed-romper.js\n[Babysaurus] [11:12:49] CACHE HIT: https://babysaurus.pk/products/teddy-patch-ribbed-romper.js\n[Babysaurus] [11:12:49] GET_JSON: https://babysaurus.pk/products/afternoon-tea-romper.js\n[Babysaurus] [11:12:49] CACHE HIT: https://babysaurus.pk/products/afternoon-tea-romper.js\n[Babysaurus] [11:12:49] GET_JSON: https://babysaurus.pk/products/paris-dream-varsity-romper.js\n[Babysaurus] [11:12:49] CACHE HIT: https://babysaurus.pk/products/paris-dream-varsity-romper.js\n[Babysaurus] [11:12:49] GET_JSON: https://babysaurus.pk/products/bunny-cable-knit-romper.js\n[Babysaurus] [11:12:49] CACHE HIT: https://babysaurus.pk/products/bunny-cable-knit-romper.js\n[Babysaurus] [11:12:49] GET_JSON: https://babysaurus.pk/products/pink-giraffe-5-piece-set.js\n[Babysaurus] [11:12:49] CACHE HIT: https://babysaurus.pk/products/pink-giraffe-5-piece-set.js\n[Babysaurus] [11:12:49] GET_JSON: https://babysaurus.pk/products/dark-plaid-3-piece-set.js\n[Babysaurus] [11:12:49] CACHE HIT: https://babysaurus.pk/products/dark-plaid-3-piece-set.js\n[Babysaurus] [11:12:49] GET_JSON: https://babysaurus.pk/products/dark-rex-denim-set.js\n[Babysaurus] [11:12:49] CACHE HIT: https://babysaurus.pk/products/dark-rex-denim-set.js\n[Babysaurus] [11:12:49] GET_JSON: https://babysaurus.pk/products/matcha-bear-set-\ud83d\udc3b\ud83c\udf3f.js\n[Babysaurus] [11:12:49] CACHE HIT: https://babysaurus.pk/products/matcha-bear-set-\ud83d\udc3b\ud83c\udf3f.js\n[Babysaurus] PRICE AUDIT: /home/runner/work/ChotuApp-Software/ChotuApp-Software/.cloud-data/runtime/_build_temp/chotu_y_hwj_uh/Babysaurus - PRICE AUDIT.csv (40 products checked; 0 review/mismatch rows; REVIEW=0, MISMATCH=0)\n__CHOTU_PROGRESS__|40|Active: Babysaurus\n[Babysaurus] PRICE AUDIT NOTE: product.js is a second Shopify API endpoint, NOT visual storefront/checkout verification. No prices changed.\n[Babysaurus] STOREFRONT AUDIT: /home/runner/work/ChotuApp-Software/ChotuApp-Software/.cloud-data/runtime/_build_temp/chotu_y_hwj_uh/Babysaurus - STOREFRONT AUDIT.csv (0 fractional-price products; 0 pending/review; 0 rate limited)\n__CHOTU_PROGRESS__|44|Active: Babysaurus\n[Babysaurus] STOREFRONT NOTE: HTML is not checkout; no source or exported prices changed.\n[Babysaurus] QUALITY REPORT: /home/runner/work/ChotuApp-Software/ChotuApp-Software/.cloud-data/runtime/_build_temp/chotu_y_hwj_uh/Babysaurus - QUALITY REPORT.csv (4 findings; 0 errors, 4 warnings)\n__CHOTU_PROGRESS__|47|Active: Babysaurus\n[Babysaurus] QUALITY NOTE: Structural and heuristic checks only; live website price, images, and checkout NOT verified.\n[Babysaurus] CHANGE REPORT: /home/runner/work/ChotuApp-Software/ChotuApp-Software/.cloud-data/runtime/_build_temp/chotu_y_hwj_uh/Babysaurus - CHANGE REPORT.csv (40 changes)\n__CHOTU_PROGRESS__|48|Active: Babysaurus\n[Babysaurus] STATUS: REVIEW REQUIRED \u2014 quality report has findings\n[Babysaurus] Existing FINAL file preserved. Review refresh before manually replacing it.\n[Babysaurus] NOTE: Public catalog only; not a checkout, importer or current product-page verification.\n[Babysaurus] PRICE POLICY: Source decimal prices preserved in Products and Variant Combinations; no truncation or rounding.\n[Babysaurus] STRICT WEBSITE CATEGORIES: 16/40 source-verified; missing website taxonomy remains unverified\n[Babysaurus] SUBCATEGORY FALLBACK: 30 inferred from supplied product text; explicitly labelled, not website-confirmed\n[Babysaurus] FINAL FILE ORDER: verified website navigation and default product listing; unknown positions stable; image hyperlinks move with products\n[Babysaurus] SAVED REVIEW EXCEL: /home/runner/work/ChotuApp-Software/ChotuApp-Software/.cloud-data/ANAS_DATA_FETCH/Babysaurus.xlsx\n__CHOTU_PROGRESS__|48|Active: Babysaurus\n[Babysaurus] REVIEW REQUIRED: 4 audit issue(s). Previous FINAL kept.\n[Babysaurus] Review files: /home/runner/work/ChotuApp-Software/ChotuApp-Software/.cloud-data/runtime/audit_reports/Babysaurus\n[Babysaurus] [11:12:50] STAGE: Idle\n[Babysaurus] AUDIT FILES: 9 CSV reports exported alongside workbook.\nFILE SAVED NOW: /home/runner/work/ChotuApp-Software/ChotuApp-Software/.cloud-data/ANAS_DATA_FETCH/Babysaurus.xlsx \u2014 other store processes continue.\nTrue"
+      "annotations": [],
+      "console-tail.txt": "[ChotuApp Groceries] [08:11:09] HTTP END status=200 elapsed=0.4s bytes=363112 https://www.naheed.pk/peek-freans-cake-up-milky-chocolate-twin-pack-36gm\n[ChotuApp Groceries] GROCERY PRODUCTS: 728/12860 checked; 470 complete available products\n[ChotuApp Groceries] [08:11:10] STAGE: Grocery source product pages\n[ChotuApp Groceries] [08:11:10] HTTP START attempt=1 https://www.naheed.pk/shahi-munchy-mix-200g\n[ChotuApp Groceries] [08:11:10] HTTP END status=200 elapsed=0.4s bytes=353186 https://www.naheed.pk/shahi-munchy-mix-200g\n[ChotuApp Groceries] GROCERY INCOMPLETE: https://www.naheed.pk/shahi-munchy-mix-200g; Requested product type absent or conflicting across Naheed listings; source retained for review\n[ChotuApp Groceries] [08:11:11] STAGE: Grocery source product pages\n[ChotuApp Groceries] [08:11:11] HTTP START attempt=1 https://www.naheed.pk/bisconi-chip-hop-chocolate-cookies-36gm\n[ChotuApp Groceries] [08:11:12] HTTP END status=200 elapsed=0.4s bytes=365748 https://www.naheed.pk/bisconi-chip-hop-chocolate-cookies-36gm\n[ChotuApp Groceries] GROCERY PRODUCTS: 730/12860 checked; 471 complete available products\n[ChotuApp Groceries] [08:11:13] STAGE: Grocery source product pages\n[ChotuApp Groceries] [08:11:13] HTTP START attempt=1 https://www.naheed.pk/lals-chocolate-roasted-almonds-sea-salt-dark-chocolate-pouch-150g\n[ChotuApp Groceries] [08:11:13] HTTP END status=200 elapsed=0.1s bytes=355483 https://www.naheed.pk/lals-chocolate-roasted-almonds-sea-salt-dark-chocolate-pouch-150g\n[ChotuApp Groceries] GROCERY PRODUCTS: 731/12860 checked; 472 complete available products\n[ChotuApp Groceries] [08:11:14] STAGE: Grocery source product pages\n[ChotuApp Groceries] [08:11:14] HTTP START attempt=1 https://www.naheed.pk/pringles-barbeque-165gm\n[ChotuApp Groceries] [08:11:15] HTTP END status=200 elapsed=0.4s bytes=363536 https://www.naheed.pk/pringles-barbeque-165gm\n[ChotuApp Groceries] GROCERY PRODUCTS: 732/12860 checked; 473 complete available products\n[ChotuApp Groceries] [08:11:16] STAGE: Grocery source product pages\n[ChotuApp Groceries] [08:11:16] HTTP START attempt=1 https://www.naheed.pk/lotte-choco-pie-strawberry-cream-12-pack\n[ChotuApp Groceries] [08:11:16] HTTP END status=200 elapsed=0.4s bytes=354389 https://www.naheed.pk/lotte-choco-pie-strawberry-cream-12-pack\n[ChotuApp Groceries] GROCERY PRODUCTS: 733/12860 checked; 474 complete available products\n[ChotuApp Groceries] [08:11:17] STAGE: Grocery source product pages\n[ChotuApp Groceries] [08:11:17] HTTP START attempt=1 https://www.naheed.pk/fresh-basket-macadamia-nuts-chabi-wala-akhrot-cheese-250g\n[ChotuApp Groceries] [08:11:18] HTTP END status=200 elapsed=0.4s bytes=353123 https://www.naheed.pk/fresh-basket-macadamia-nuts-chabi-wala-akhrot-cheese-250g\n[ChotuApp Groceries] GROCERY INCOMPLETE: https://www.naheed.pk/fresh-basket-macadamia-nuts-chabi-wala-akhrot-cheese-250g; Requested product type absent or conflicting across Naheed listings; source retained for review\n[ChotuApp Groceries] [08:11:19] STAGE: Grocery source product pages\n[ChotuApp Groceries] [08:11:19] HTTP START attempt=1 https://www.naheed.pk/balocco-wafers-cocao-250gm\n[ChotuApp Groceries] [08:11:19] HTTP END status=200 elapsed=0.5s bytes=360138 https://www.naheed.pk/balocco-wafers-cocao-250gm\n[ChotuApp Groceries] GROCERY PRODUCTS: 735/12860 checked; 475 complete available products\n[ChotuApp Groceries] [08:11:20] STAGE: Grocery source product pages\n[ChotuApp Groceries] [08:11:20] HTTP START attempt=1 https://www.naheed.pk/bisconni-digestive-biscuits-270g\n[ChotuApp Groceries] [08:11:21] HTTP END status=200 elapsed=0.4s bytes=354433 https://www.naheed.pk/bisconni-digestive-biscuits-270g\n[ChotuApp Groceries] GROCERY PRODUCTS: 736/12860 checked; 476 complete available products\n[ChotuApp Groceries] [08:11:22] STAGE: Grocery source product pages\n[ChotuApp Groceries] [08:11:22] HTTP START attempt=1 https://www.naheed.pk/fresh-basket-raisins-kishmish-munakka-250g\n[ChotuApp Groceries] [08:11:22] HTTP END status=200 elapsed=0.4s bytes=352484 https://www.naheed.pk/fresh-basket-raisins-kishmish-munakka-250g\n[ChotuApp Groceries] GROCERY INCOMPLETE: https://www.naheed.pk/fresh-basket-raisins-kishmish-munakka-250g; Requested product type absent or conflicting across Naheed listings; source retained for review\n[ChotuApp Groceries] [08:11:23] STAGE: Grocery source product pages\n[ChotuApp Groceries] [08:11:23] HTTP START attempt=1 https://www.naheed.pk/fresh-basket-almonds-badam-american-big-250g\n[ChotuApp Groceries] [08:11:24] HTTP END status=200 elapsed=0.4s bytes=350023 https://www.naheed.pk/fresh-basket-almonds-badam-american-big-250g\n[ChotuApp Groceries] GROCERY INCOMPLETE: https://www.naheed.pk/fresh-basket-almonds-badam-american-big-250g; Requested product type absent or conflicting across Naheed listings; source retained for review\n[ChotuApp Groceries] [08:11:25] STAGE: Grocery source product pages\n[ChotuApp Groceries] [08:11:25] HTTP START attempt=1 https://www.naheed.pk/lays-masala-twist-chips-17gm\n[ChotuApp Groceries] [08:11:25] HTTP END status=200 elapsed=0.4s bytes=351816 https://www.naheed.pk/lays-masala-twist-chips-17gm\n[ChotuApp Groceries] GROCERY PRODUCTS: 739/12860 checked; 477 complete available products\n[ChotuApp Groceries] [08:11:26] STAGE: Grocery source product pages\n[ChotuApp Groceries] [08:11:26] HTTP START attempt=1 https://www.naheed.pk/pringles-orignal-40gm\n[ChotuApp Groceries] [08:11:27] HTTP END status=200 elapsed=0.4s bytes=362169 https://www.naheed.pk/pringles-orignal-40gm\n[ChotuApp Groceries] GROCERY PRODUCTS: 740/12860 checked; 478 complete available products\n[ChotuApp Groceries] [08:11:28] STAGE: Grocery source product pages\n[ChotuApp Groceries] [08:11:28] HTTP START attempt=1 https://www.naheed.pk/peek-freans-sooper-the-original-16-snack-pack\n[ChotuApp Groceries] [08:11:28] HTTP END status=200 elapsed=0.5s bytes=352372 https://www.naheed.pk/peek-freans-sooper-the-original-16-snack-pack\n[ChotuApp Groceries] GROCERY INCOMPLETE: https://www.naheed.pk/peek-freans-sooper-the-original-16-snack-pack; Description lacks enough product-specific content for review\n[ChotuApp Groceries] [08:11:29] STAGE: Grocery source product pages\n[ChotuApp Groceries] [08:11:29] HTTP START attempt=1 https://www.naheed.pk/ferrero-rocher-chocolate-t16-200g\n[ChotuApp Groceries] [08:11:30] HTTP END status=200 elapsed=0.4s bytes=352362 https://www.naheed.pk/ferrero-rocher-chocolate-t16-200g\n[ChotuApp Groceries] GROCERY PRODUCTS: 742/12860 checked; 479 complete available products\n[ChotuApp Groceries] [08:11:30] STAGE: Grocery source product pages\n[ChotuApp Groceries] [08:11:30] HTTP START attempt=1 https://www.naheed.pk/godiva-belgium-milk-chocolate-90gm\n[ChotuApp Groceries] [08:11:30] CACHE HIT status=200 elapsed=0.0s bytes=352778 https://www.naheed.pk/godiva-belgium-milk-chocolate-90gm\n[ChotuApp Groceries] GROCERY PRODUCTS: 743/12860 checked; 480 complete available products\n[ChotuApp Groceries] [08:11:31] STAGE: Grocery source product pages\n[ChotuApp Groceries] [08:11:31] HTTP START attempt=1 https://www.naheed.pk/poppin-taxos-tomato-ketchup-chips-45g\n[ChotuApp Groceries] [08:11:31] CACHE HIT status=200 elapsed=0.0s bytes=354429 https://www.naheed.pk/poppin-taxos-tomato-ketchup-chips-45g\n[ChotuApp Groceries] GROCERY PRODUCTS: 744/12860 checked; 481 complete available products\n[ChotuApp Groceries] [08:11:32] STAGE: Grocery source product pages\n[ChotuApp Groceries] [08:11:32] HTTP START attempt=1 https://www.naheed.pk/biscotto-chocolate-hazel-nut-wafer-sticks-370gm\n[ChotuApp Groceries] [08:11:32] HTTP END status=200 elapsed=0.4s bytes=354003 https://www.naheed.pk/biscotto-chocolate-hazel-nut-wafer-sticks-370gm\n[ChotuApp Groceries] GROCERY PRODUCTS: 745/12860 checked; 482 complete available products\n[ChotuApp Groceries] [08:11:33] STAGE: Grocery source product pages\n[ChotuApp Groceries] [08:11:33] HTTP START attempt=1 https://www.naheed.pk/cadbury-dairy-milk-oreo-chocolate-bar-local-95g\n[ChotuApp Groceries] [08:11:33] HTTP END status=200 elapsed=0.1s bytes=354725 https://www.naheed.pk/cadbury-dairy-milk-oreo-chocolate-bar-local-95g\n[ChotuApp Groceries] GROCERY PRODUCTS: 746/12860 checked; 483 complete available products\n[ChotuApp Groceries] [08:11:35] STAGE: Grocery source product pages\n[ChotuApp Groceries] [08:11:35] HTTP START attempt=1 https://www.naheed.pk/naheed-bhunnay-channa-chilka-chickpeas-250g\n[ChotuApp Groceries] [08:11:35] HTTP END status=200 elapsed=0.4s bytes=352676 https://www.naheed.pk/naheed-bhunnay-channa-chilka-chickpeas-250g\n[ChotuApp Groceries] GROCERY INCOMPLETE: https://www.naheed.pk/naheed-bhunnay-channa-chilka-chickpeas-250g; Retailer-branded product excluded; original brand is not renamed\n[ChotuApp Groceries] [08:11:36] STAGE: Grocery source product pages\n[ChotuApp Groceries] [08:11:36] HTTP START attempt=1 https://www.naheed.pk/naheed-dry-fruit-snack-minis-badam-pista-and-kishmish",
+      "store-status.txt": "Updated (UTC): 2026-12-03T08:11:37.209890+00:00\nSaved Excel files: 0\nSaved means exported; review/audit warnings must still be checked.\n\nSAVED FILES\nNone yet.\n\nSTORE STATUS\nChotuApp Groceries: running\n  Stage: Grocery source product pages\n  grocery products: 740/12860 tasks; sample age 9s\n  ETA unavailable or sample stale; not an overall completion estimate.\n  Last successful HTTP response (UTC): 2026-12-03T08:11:28.879874+00:00",
+      "fetch-log.txt": "[ChotuApp Groceries] GROCERY PRODUCTS: 703/12860 checked; 454 complete available products\n[ChotuApp Groceries] [08:10:37] STAGE: Grocery source product pages\n[ChotuApp Groceries] [08:10:37] HTTP START attempt=1 https://www.naheed.pk/m-m-chocolate-150gm\n[ChotuApp Groceries] [08:10:38] HTTP END status=200 elapsed=0.4s bytes=353530 https://www.naheed.pk/m-m-chocolate-150gm\n[ChotuApp Groceries] GROCERY PRODUCTS: 704/12860 checked; 455 complete available products\n[ChotuApp Groceries] [08:10:38] STAGE: Grocery source product pages\n[ChotuApp Groceries] [08:10:38] HTTP START attempt=1 https://www.naheed.pk/tiffany-orange-cream-wafer-135gm\n[ChotuApp Groceries] [08:10:38] CACHE HIT status=200 elapsed=0.0s bytes=352979 https://www.naheed.pk/tiffany-orange-cream-wafer-135gm\n[ChotuApp Groceries] GROCERY PRODUCTS: 705/12860 checked; 456 complete available products\n[ChotuApp Groceries] [08:10:39] STAGE: Grocery source product pages\n[ChotuApp Groceries] [08:10:39] HTTP START attempt=1 https://www.naheed.pk/fresh-basket-cashew-kajoo-bbq-200g\n[ChotuApp Groceries] [08:10:39] HTTP END status=200 elapsed=0.4s bytes=352053 https://www.naheed.pk/fresh-basket-cashew-kajoo-bbq-200g\n[ChotuApp Groceries] GROCERY INCOMPLETE: https://www.naheed.pk/fresh-basket-cashew-kajoo-bbq-200g; Requested product type absent or conflicting across Naheed listings; source retained for review\n[ChotuApp Groceries] [08:10:40] STAGE: Grocery source product pages\n[ChotuApp Groceries] [08:10:40] HTTP START attempt=1 https://www.naheed.pk/naheed-healthy-snack-pack-makhanay-and-bhunnay-channa\n[ChotuApp Groceries] [08:10:41] HTTP END status=200 elapsed=0.1s bytes=367716 https://www.naheed.pk/naheed-healthy-snack-pack-makhanay-and-bhunnay-channa\n[ChotuApp Groceries] GROCERY INCOMPLETE: https://www.naheed.pk/naheed-healthy-snack-pack-makhanay-and-bhunnay-channa; Retailer-branded product excluded; original brand is not renamed\n[ChotuApp Groceries] [08:10:42] STAGE: Grocery source product pages\n[ChotuApp Groceries] [08:10:42] HTTP START attempt=1 https://www.naheed.pk/bismark-digestive-flax-seeds-160g\n[ChotuApp Groceries] [08:10:42] HTTP END status=200 elapsed=0.4s bytes=353945 https://www.naheed.pk/bismark-digestive-flax-seeds-160g\n[ChotuApp Groceries] GROCERY PRODUCTS: 708/12860 checked; 457 complete available products\n[ChotuApp Groceries] [08:10:43] STAGE: Grocery source product pages\n[ChotuApp Groceries] [08:10:43] HTTP START attempt=1 https://www.naheed.pk/krunchee-s-sugar-free-cranberry-biscuit-100g\n[ChotuApp Groceries] [08:10:44] HTTP END status=200 elapsed=0.4s bytes=363304 https://www.naheed.pk/krunchee-s-sugar-free-cranberry-biscuit-100g\n[ChotuApp Groceries] GROCERY PRODUCTS: 709/12860 checked; 458 complete available products\n[ChotuApp Groceries] [08:10:45] STAGE: Grocery source product pages\n[ChotuApp Groceries] [08:10:45] HTTP START attempt=1 https://www.naheed.pk/skittles-red-fruits-38g\n[ChotuApp Groceries] [08:10:45] HTTP END status=200 elapsed=0.4s bytes=349811 https://www.naheed.pk/skittles-red-fruits-38g\n[ChotuApp Groceries] GROCERY INCOMPLETE: https://www.naheed.pk/skittles-red-fruits-38g; Description lacks enough product-specific content for review\n[ChotuApp Groceries] [08:10:46] STAGE: Grocery source product pages\n[ChotuApp Groceries] [08:10:46] HTTP START attempt=1 https://www.naheed.pk/wah-potato-sticks-red-chilli-150g\n[ChotuApp Groceries] [08:10:47] HTTP END status=200 elapsed=0.1s bytes=354144 https://www.naheed.pk/wah-potato-sticks-red-chilli-150g\n[ChotuApp Groceries] GROCERY PRODUCTS: 711/12860 checked; 459 complete available products\n[ChotuApp Groceries] [08:10:48] STAGE: Grocery source product pages\n[ChotuApp Groceries] [08:10:48] HTTP START attempt=1 https://www.naheed.pk/choco-soft-chocolate-cookies-176g\n[ChotuApp Groceries] [08:10:48] HTTP END status=200 elapsed=0.4s bytes=353380 https://www.naheed.pk/choco-soft-chocolate-cookies-176g\n[ChotuApp Groceries] GROCERY PRODUCTS: 712/12860 checked; 460 complete available products\n[ChotuApp Groceries] [08:10:49] STAGE: Grocery source product pages\n[ChotuApp Groceries] [08:10:49] HTTP START attempt=1 https://www.naheed.pk/nature-gran-chocolate-brownie-granola-bar-45gm\n[ChotuApp Groceries] [08:10:50] HTTP END status=200 elapsed=0.1s bytes=361179 https://www.naheed.pk/nature-gran-chocolate-brownie-granola-bar-45gm\n[ChotuApp Groceries] GROCERY INCOMPLETE: https://www.naheed.pk/nature-gran-chocolate-brownie-granola-bar-45gm; Description lacks enough product-specific content for review\n[ChotuApp Groceries] [08:10:50] STAGE: Grocery source product pages\n[ChotuApp Groceries] [08:10:50] HTTP START attempt=1 https://www.naheed.pk/kolson-slanty-jalapeno-65g\n[ChotuApp Groceries] [08:10:50] CACHE HIT status=200 elapsed=0.0s bytes=352969 https://www.naheed.pk/kolson-slanty-jalapeno-65g\n[ChotuApp Groceries] GROCERY PRODUCTS: 714/12860 checked; 461 complete available products\n[ChotuApp Groceries] [08:10:51] STAGE: Grocery source product pages\n[ChotuApp Groceries] [08:10:51] HTTP START attempt=1 https://www.naheed.pk/lay-s-paprika-21g\n[ChotuApp Groceries] [08:10:51] HTTP END status=200 elapsed=0.4s bytes=349162 https://www.naheed.pk/lay-s-paprika-21g\n[ChotuApp Groceries] GROCERY INCOMPLETE: https://www.naheed.pk/lay-s-paprika-21g; Description lacks enough product-specific content for review\n[ChotuApp Groceries] [08:10:52] STAGE: Grocery source product pages\n[ChotuApp Groceries] [08:10:52] HTTP START attempt=1 https://www.naheed.pk/peek-freans-click-12-munch-pack\n[ChotuApp Groceries] [08:10:53] HTTP END status=200 elapsed=0.5s bytes=351483 https://www.naheed.pk/peek-freans-click-12-munch-pack\n[ChotuApp Groceries] GROCERY INCOMPLETE: https://www.naheed.pk/peek-freans-click-12-munch-pack; Description lacks enough product-specific content for review\n[ChotuApp Groceries] [08:10:54] STAGE: Grocery source product pages\n[ChotuApp Groceries] [08:10:54] HTTP START attempt=1 https://www.naheed.pk/bergen-dubai-pistachio-cream-in-milk-chocolate-cookies-128gm\n[ChotuApp Groceries] [08:10:54] HTTP END status=200 elapsed=0.4s bytes=363569 https://www.naheed.pk/bergen-dubai-pistachio-cream-in-milk-chocolate-cookies-128gm\n[ChotuApp Groceries] GROCERY PRODUCTS: 717/12860 checked; 462 complete available products\n[ChotuApp Groceries] [08:10:55] STAGE: Grocery source product pages\n[ChotuApp Groceries] [08:10:55] HTTP START attempt=1 https://www.naheed.pk/emperor-pan-masala-flavour-coconut-05-220g\n[ChotuApp Groceries] [08:10:56] HTTP END status=200 elapsed=0.4s bytes=353213 https://www.naheed.pk/emperor-pan-masala-flavour-coconut-05-220g\n[ChotuApp Groceries] GROCERY INCOMPLETE: https://www.naheed.pk/emperor-pan-masala-flavour-coconut-05-220g; Requested product type absent or conflicting across Naheed listings; source retained for review\n[ChotuApp Groceries] [08:10:57] STAGE: Grocery source product pages\n[ChotuApp Groceries] [08:10:57] HTTP START attempt=1 https://www.naheed.pk/choco-lake-diamond-twist-white-hazelnut-milk-chocolate-650gm-tub\n[ChotuApp Groceries] [08:10:57] HTTP END status=200 elapsed=0.4s bytes=365808 https://www.naheed.pk/choco-lake-diamond-twist-white-hazelnut-milk-chocolate-650gm-tub\n[ChotuApp Groceries] GROCERY PRODUCTS: 719/12860 checked; 463 complete available products\n[ChotuApp Groceries] [08:10:58] STAGE: Grocery source product pages\n[ChotuApp Groceries] [08:10:58] HTTP START attempt=1 https://www.naheed.pk/choco-lake-diamond-twist-kunafa-pistachio-milk-chocolate-650gm-tub\n[ChotuApp Groceries] [08:10:59] HTTP END status=200 elapsed=0.5s bytes=365869 https://www.naheed.pk/choco-lake-diamond-twist-kunafa-pistachio-milk-chocolate-650gm-tub\n[ChotuApp Groceries] GROCERY PRODUCTS: 720/12860 checked; 464 complete available products\n[ChotuApp Groceries] [08:11:00] STAGE: Grocery source product pages\n[ChotuApp Groceries] [08:11:00] HTTP START attempt=1 https://www.naheed.pk/cheetos-ocean-safari-cheese-11gm\n[ChotuApp Groceries] [08:11:00] HTTP END status=200 elapsed=0.4s bytes=350094 https://www.naheed.pk/cheetos-ocean-safari-cheese-11gm\n[ChotuApp Groceries] GROCERY INCOMPLETE: https://www.naheed.pk/cheetos-ocean-safari-cheese-11gm; Description lacks enough product-specific content for review\n[ChotuApp Groceries] [08:11:01] STAGE: Grocery source product pages\n[ChotuApp Groceries] [08:11:01] HTTP START attempt=1 https://www.naheed.pk/fresh-basket-dried-blueberry-150g\n[ChotuApp Groceries] [08:11:02] HTTP END status=200 elapsed=0.4s bytes=351940 https://www.naheed.pk/fresh-basket-dried-blueberry-150g\n[ChotuApp Groceries] GROCERY INCOMPLETE: https://www.naheed.pk/fresh-basket-dried-blueberry-150g; Requested product type absent or conflicting across Naheed listings; source retained for review\n[ChotuApp Groceries] [08:11:03] STAGE: Grocery source product pages\n[ChotuApp Groceries] [08:11:03] HTTP START attempt=1 https://www.naheed.pk/krunchee-s-digestive-original-biscuits-150gm\n[ChotuApp Groceries] [08:11:03] CACHE HIT status=200 elapsed=0.0s bytes=362723 https://www.naheed.pk/krunchee-s-digestive-original-biscuits-150gm\n[ChotuApp Groceries] GROCERY PRODUCTS: 723/12860 checked; 465 complete available products\n[ChotuApp Groceries] [08:11:03] STAGE: Grocery source product pages\n[ChotuApp Groceries] [08:11:03] HTTP START attempt=1 https://www.naheed.pk/cadbury-bubble-oreo-dairy-milk-chocolate-13-7g\n[ChotuApp Groceries] [08:11:03] CACHE HIT status=200 elapsed=0.0s bytes=363845 https://www.naheed.pk/cadbury-bubble-oreo-dairy-milk-chocolate-13-7g\n[ChotuApp Groceries] GROCERY PRODUCTS: 724/12860 checked; 466 complete available products\n[ChotuApp Groceries] [08:11:04] STAGE: Grocery source product pages\n[ChotuApp Groceries] [08:11:04] HTTP START attempt=1 https://www.naheed.pk/balocco-wafers-cocao-125gm\n[ChotuApp Groceries] [08:11:04] HTTP END status=200 elapsed=0.4s bytes=360114 https://www.naheed.pk/balocco-wafers-cocao-125gm\n[ChotuApp Groceries] GROCERY PRODUCTS: 725/12860 checked; 467 complete available products\n[ChotuApp Groceries] [08:11:05] STAGE: Grocery source product pages\n[ChotuApp Groceries] [08:11:05] HTTP START attempt=1 https://www.naheed.pk/krunchee-s-sugar-free-vanilla-biscuit-100g\n[ChotuApp Groceries] [08:11:06] HTTP END status=200 elapsed=0.4s bytes=362681 https://www.naheed.pk/krunchee-s-sugar-free-vanilla-biscuit-100g\n[ChotuApp Groceries] GROCERY PRODUCTS: 726/12860 checked; 468 complete available products\n[ChotuApp Groceries] [08:11:07] STAGE: Grocery source product pages\n[ChotuApp Groceries] [08:11:07] HTTP START attempt=1 https://www.naheed.pk/danisa-traditional-butter-cookies-200g\n[ChotuApp Groceries] [08:11:07] HTTP END status=200 elapsed=0.1s bytes=352936 https://www.naheed.pk/danisa-traditional-butter-cookies-200g\n[ChotuApp Groceries] GROCERY PRODUCTS: 727/12860 checked; 469 complete available products\n[ChotuApp Groceries] [08:11:08] STAGE: Grocery source product pages\n[ChotuApp Groceries] [08:11:08] HTTP START attempt=1 https://www.naheed.pk/peek-freans-cake-up-milky-chocolate-twin-pack-36gm\n[ChotuApp Groceries] [08:11:09] HTTP END status=200 elapsed=0.4s bytes=363112 https://www.naheed.pk/peek-freans-cake-up-milky-chocolate-twin-pack-36gm\n[ChotuApp Groceries] GROCERY PRODUCTS: 728/12860 checked; 470 complete available products\n[ChotuApp Groceries] [08:11:10] STAGE: Grocery source product pages\n[ChotuApp Groceries] [08:11:10] HTTP START attempt=1 https://www.naheed.pk/shahi-munchy-mix-200g\n[ChotuApp Groceries] [08:11:10] HTTP END status=200 elapsed=0.4s bytes=353186 https://www.naheed.pk/shahi-munchy-mix-200g\n[ChotuApp Groceries] GROCERY INCOMPLETE: https://www.naheed.pk/shahi-munchy-mix-200g; Requested product type absent or conflicting across Naheed listings; source retained for review\n[ChotuApp Groceries] [08:11:11] STAGE: Grocery source product pages\n[ChotuApp Groceries] [08:11:11] HTTP START attempt=1 https://www.naheed.pk/bisconi-chip-hop-chocolate-cookies-36gm\n[ChotuApp Groceries] [08:11:12] HTTP END status=200 elapsed=0.4s bytes=365748 https://www.naheed.pk/bisconi-chip-hop-chocolate-cookies-36gm\n[ChotuApp Groceries] GROCERY PRODUCTS: 730/12860 checked; 471 complete available products\n[ChotuApp Groceries] [08:11:13] STAGE: Grocery source product pages\n[ChotuApp Groceries] [08:11:13] HTTP START attempt=1 https://www.naheed.pk/lals-chocolate-roasted-almonds-sea-salt-dark-chocolate-pouch-150g\n[ChotuApp Groceries] [08:11:13] HTTP END status=200 elapsed=0.1s bytes=355483 https://www.naheed.pk/lals-chocolate-roasted-almonds-sea-salt-dark-chocolate-pouch-150g\n[ChotuApp Groceries] GROCERY PRODUCTS: 731/12860 checked; 472 complete available products\n[ChotuApp Groceries] [08:11:14] STAGE: Grocery source product pages\n[ChotuApp Groceries] [08:11:14] HTTP START attempt=1 https://www.naheed.pk/pringles-barbeque-165gm\n[ChotuApp Groceries] [08:11:15] HTTP END status=200 elapsed=0.4s bytes=363536 https://www.naheed.pk/pringles-barbeque-165gm\n[ChotuApp Groceries] GROCERY PRODUCTS: 732/12860 checked; 473 complete available products\n[ChotuApp Groceries] [08:11:16] STAGE: Grocery source product pages\n[ChotuApp Groceries] [08:11:16] HTTP START attempt=1 https://www.naheed.pk/lotte-choco-pie-strawberry-cream-12-pack\n[ChotuApp Groceries] [08:11:16] HTTP END status=200 elapsed=0.4s bytes=354389 https://www.naheed.pk/lotte-choco-pie-strawberry-cream-12-pack\n[ChotuApp Groceries] GROCERY PRODUCTS: 733/12860 checked; 474 complete available products\n[ChotuApp Groceries] [08:11:17] STAGE: Grocery source product pages\n[ChotuApp Groceries] [08:11:17] HTTP START attempt=1 https://www.naheed.pk/fresh-basket-macadamia-nuts-chabi-wala-akhrot-cheese-250g\n[ChotuApp Groceries] [08:11:18] HTTP END status=200 elapsed=0.4s bytes=353123 https://www.naheed.pk/fresh-basket-macadamia-nuts-chabi-wala-akhrot-cheese-250g\n[ChotuApp Groceries] GROCERY INCOMPLETE: https://www.naheed.pk/fresh-basket-macadamia-nuts-chabi-wala-akhrot-cheese-250g; Requested product type absent or conflicting across Naheed listings; source retained for review\n[ChotuApp Groceries] [08:11:19] STAGE: Grocery source product pages\n[ChotuApp Groceries] [08:11:19] HTTP START attempt=1 https://www.naheed.pk/balocco-wafers-cocao-250gm\n[ChotuApp Groceries] [08:11:19] HTTP END status=200 elapsed=0.5s bytes=360138 https://www.naheed.pk/balocco-wafers-cocao-250gm\n[ChotuApp Groceries] GROCERY PRODUCTS: 735/12860 checked; 475 complete available products\n[ChotuApp Groceries] [08:11:20] STAGE: Grocery source product pages\n[ChotuApp Groceries] [08:11:20] HTTP START attempt=1 https://www.naheed.pk/bisconni-digestive-biscuits-270g\n[ChotuApp Groceries] [08:11:21] HTTP END status=200 elapsed=0.4s bytes=354433 https://www.naheed.pk/bisconni-digestive-biscuits-270g\n[ChotuApp Groceries] GROCERY PRODUCTS: 736/12860 checked; 476 complete available products\n[ChotuApp Groceries] [08:11:22] STAGE: Grocery source product pages\n[ChotuApp Groceries] [08:11:22] HTTP START attempt=1 https://www.naheed.pk/fresh-basket-raisins-kishmish-munakka-250g\n[ChotuApp Groceries] [08:11:22] HTTP END status=200 elapsed=0.4s bytes=352484 https://www.naheed.pk/fresh-basket-raisins-kishmish-munakka-250g\n[ChotuApp Groceries] GROCERY INCOMPLETE: https://www.naheed.pk/fresh-basket-raisins-kishmish-munakka-250g; Requested product type absent or conflicting across Naheed listings; source retained for review\n[ChotuApp Groceries] [08:11:23] STAGE: Grocery source product pages\n[ChotuApp Groceries] [08:11:23] HTTP START attempt=1 https://www.naheed.pk/fresh-basket-almonds-badam-american-big-250g\n[ChotuApp Groceries] [08:11:24] HTTP END status=200 elapsed=0.4s bytes=350023 https://www.naheed.pk/fresh-basket-almonds-badam-american-big-250g\n[ChotuApp Groceries] GROCERY INCOMPLETE: https://www.naheed.pk/fresh-basket-almonds-badam-american-big-250g; Requested product type absent or conflicting across Naheed listings; source retained for review\n[ChotuApp Groceries] [08:11:25] STAGE: Grocery source product pages\n[ChotuApp Groceries] [08:11:25] HTTP START attempt=1 https://www.naheed.pk/lays-masala-twist-chips-17gm\n[ChotuApp Groceries] [08:11:25] HTTP END status=200 elapsed=0.4s bytes=351816 https://www.naheed.pk/lays-masala-twist-chips-17gm\n[ChotuApp Groceries] GROCERY PRODUCTS: 739/12860 checked; 477 complete available products\n[ChotuApp Groceries] [08:11:26] STAGE: Grocery source product pages\n[ChotuApp Groceries] [08:11:26] HTTP START attempt=1 https://www.naheed.pk/pringles-orignal-40gm\n[ChotuApp Groceries] [08:11:27] HTTP END status=200 elapsed=0.4s bytes=362169 https://www.naheed.pk/pringles-orignal-40gm\n[ChotuApp Groceries] GROCERY PRODUCTS: 740/12860 checked; 478 complete available products\n[ChotuApp Groceries] [08:11:28] STAGE: Grocery source product pages\n[ChotuApp Groceries] [08:11:28] HTTP START attempt=1 https://www.naheed.pk/peek-freans-sooper-the-original-16-snack-pack\n[ChotuApp Groceries] [08:11:28] HTTP END status=200 elapsed=0.5s bytes=352372 https://www.naheed.pk/peek-freans-sooper-the-original-16-snack-pack\n[ChotuApp Groceries] GROCERY INCOMPLETE: https://www.naheed.pk/peek-freans-sooper-the-original-16-snack-pack; Description lacks enough product-specific content for review\n[ChotuApp Groceries] [08:11:29] STAGE: Grocery source product pages\n[ChotuApp Groceries] [08:11:29] HTTP START attempt=1 https://www.naheed.pk/ferrero-rocher-chocolate-t16-200g\n[ChotuApp Groceries] [08:11:30] HTTP END status=200 elapsed=0.4s bytes=352362 https://www.naheed.pk/ferrero-rocher-chocolate-t16-200g\n[ChotuApp Groceries] GROCERY PRODUCTS: 742/12860 checked; 479 complete available products\n[ChotuApp Groceries] [08:11:30] STAGE: Grocery source product pages\n[ChotuApp Groceries] [08:11:30] HTTP START attempt=1 https://www.naheed.pk/godiva-belgium-milk-chocolate-90gm\n[ChotuApp Groceries] [08:11:30] CACHE HIT status=200 elapsed=0.0s bytes=352778 https://www.naheed.pk/godiva-belgium-milk-chocolate-90gm\n[ChotuApp Groceries] GROCERY PRODUCTS: 743/12860 checked; 480 complete available products\n[ChotuApp Groceries] [08:11:31] STAGE: Grocery source product pages\n[ChotuApp Groceries] [08:11:31] HTTP START attempt=1 https://www.naheed.pk/poppin-taxos-tomato-ketchup-chips-45g\n[ChotuApp Groceries] [08:11:31] CACHE HIT status=200 elapsed=0.0s bytes=354429 https://www.naheed.pk/poppin-taxos-tomato-ketchup-chips-45g\n[ChotuApp Groceries] GROCERY PRODUCTS: 744/12860 checked; 481 complete available products\n[ChotuApp Groceries] [08:11:32] STAGE: Grocery source product pages\n[ChotuApp Groceries] [08:11:32] HTTP START attempt=1 https://www.naheed.pk/biscotto-chocolate-hazel-nut-wafer-sticks-370gm\n[ChotuApp Groceries] [08:11:32] HTTP END status=200 elapsed=0.4s bytes=354003 https://www.naheed.pk/biscotto-chocolate-hazel-nut-wafer-sticks-370gm\n[ChotuApp Groceries] GROCERY PRODUCTS: 745/12860 checked; 482 complete available products\n[ChotuApp Groceries] [08:11:33] STAGE: Grocery source product pages\n[ChotuApp Groceries] [08:11:33] HTTP START attempt=1 https://www.naheed.pk/cadbury-dairy-milk-oreo-chocolate-bar-local-95g\n[ChotuApp Groceries] [08:11:33] HTTP END status=200 elapsed=0.1s bytes=354725 https://www.naheed.pk/cadbury-dairy-milk-oreo-chocolate-bar-local-95g\n[ChotuApp Groceries] GROCERY PRODUCTS: 746/12860 checked; 483 complete available products\n[ChotuApp Groceries] [08:11:35] STAGE: Grocery source product pages\n[ChotuApp Groceries] [08:11:35] HTTP START attempt=1 https://www.naheed.pk/naheed-bhunnay-channa-chilka-chickpeas-250g\n[ChotuApp Groceries] [08:11:35] HTTP END status=200 elapsed=0.4s bytes=352676 https://www.naheed.pk/naheed-bhunnay-channa-chilka-chickpeas-250g\n[ChotuApp Groceries] GROCERY INCOMPLETE: https://www.naheed.pk/naheed-bhunnay-channa-chilka-chickpeas-250g; Retailer-branded product excluded; original brand is not renamed\n[ChotuApp Groceries] [08:11:36] STAGE: Grocery source product pages\n[ChotuApp Groceries] [08:11:36] HTTP START attempt=1 https://www.naheed.pk/naheed-dry-fruit-snack-minis-badam-pista-and-kishmish\n[ChotuApp Groceries] [08:11:36] HTTP END status=200 elapsed=0.5s bytes=367716 https://www.naheed.pk/naheed-dry-fruit-snack-minis-badam-pista-and-kishmish"
     }
   ]
 }
