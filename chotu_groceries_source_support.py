@@ -38,6 +38,48 @@ def category_listing_exclusion(category,name,breadcrumb):
   return 'Owner category rule: beef, mutton or veal excluded'
  return None
 
+# Match sold objects from the exact product title and its verified source leaf.
+CATEGORY_PRODUCTS={
+ 'Atta, Rice & Oil':r'atta|wheat flour|maida|all purpose flour|besan|gram flour|suji|soo[jj]i|semolina|rice|cooking oil|banaspati|vanaspati|olive oil|mustard oil|canola oil|sunflower oil|vegetable oil|soybean oil|corn oil',
+ 'Dairy Eggs':r'milk|yog[hu]?urt|dahi|butter|desi ghee|cheese|cream|eggs?',
+ 'Snacks':r'chips|crisps|nimc?ko|nimco|pop\s*corn|biscuits?|cookies|cookie|wafers?|chocolates?|cand(?:y|ies)|chewing gum|bubble gum|cupcakes?|cakes?|crackers?|nachos',
+ 'Fruits':r'apples?|bananas?|oranges?|kinnows?|mango(?:es|s)?|grapes?|pomegranates?|guavas?|papayas?|watermelons?|melons?|strawberr(?:y|ies)|pineapples?|peaches|peach|pears?|lemons?',
+ 'Vegetables':r'potato(?:es)?|onions?|tomato(?:es)?|garlic|ginger|green chill(?:i|ies)|capsicum|cucumbers?|carrots?|cabbage|cauliflower|spinach|lady[ -]?fingers?|okra|peas|brinjal|eggplants?|aubergines?|lemons?|coriander|mint|spring onions?',
+ 'Chicken/Frozens':r'chicken|nuggets?|fries|samosas?|parathas?|(?:seekh|shami) kababs?|kebabs?|kababs?|spring rolls?|fish|pizza',
+ 'Beverages':r'soft drinks?|mineral water|drinking water|juices?|energy drinks?|(?:flavou?red|chocolate|strawberry|banana|mango) milk|milk drinks?|squash|syrups?|iced tea|coconut water|sports drinks?|soda|cola',
+ 'Cleaning':r'washing powder|laundry detergent|(?:liquid )?detergent|dishwash(?:ing|er)?|dish wash|toilet cleaner|floor cleaner|glass cleaner|bleach|phenyl|bathroom cleaner|toilet freshener|air freshener|scrubbers?|garbage bags?|trash bags?|tissue rolls?|toilet rolls?',
+ 'Personal Care':r'shampoos?|conditioners?|hair oils?|hair gels?|soaps?|body wash|face wash|facial wash|toothpastes?|toothbrush(?:es)?|mouthwash(?:es)?|deodorants?|perfumes?|body lotions?|moisturi[sz]ers?|shaving creams?|razors?|sanitary pads?|hand wash',
+ 'Tea & Coffee':r'black tea|green tea|tea bags?|tea whiteners?|coffee|cappuccino|hot chocolate|herbal tea|tea',
+ 'Baby Products':r'diapers?|baby wipes|baby (?:lotions?|shampoos?|soaps?|powder|oils?|creams?|food|cereals?|formula)|infant formula|feeding bottles?|baby bottles?|nipples|teats|bibs|burp cloths|breastfeeding|bottle warmers?|sterili[sz]ers?',
+}
+EXACT_TYPE_LEAVES={
+ 'Dairy Eggs':{'Eggs','Yoghurt','Cheese & Cream'},
+ 'Snacks':{'Biscuits','Wafers','Chocolates','Chips & Crisps','Popcorn','Candies & Jellies','Bubble Gum','Cakes'},
+ 'Beverages':{'Soft Drinks & Soda','Drinking Water','Juices','Energy Drinks','Squash & Syrup Flavors'},
+ 'Cleaning':{'Air Fresheners','Trash Bags','Tissue & Toilet Rolls'},
+ 'Personal Care':{'Face Wash','Toothpaste','Mouthwashes','Men Deodorants','Women Deodorants','Men Perfumes','Women Perfumes'},
+ 'Baby Products':{'Diapers','Baby Wipes','Baby Formula','Cereal & Baby Food','Bottles & Accessories','Breastfeeding','Nipples','Bibs & Burp Cloths'},
+}
+def requested_category_type(group,name,taxonomy):
+ leaf=taxonomy.rsplit(' > ',1)[-1]
+ name=norm(name)
+ if group in ('Fruits','Vegetables') and re.search(r'\b(?:juice|jam|nectar|syrup|juice drink|powder|canned|pickle|dried|frozen|puree|flavou?r)\b',name,re.I):return False
+ if group=='Dairy Eggs' and re.search(r'\b(?:(?:flavou?red|chocolate|strawberry|banana|mango) milk|non[- ]dairy|oat milk|soy milk|almond milk|whiteners?|cream[- ]of)\b',name,re.I):return False
+ if group=='Tea & Coffee' and re.search(r'\b(?:iced tea|tea tree|tea cups?|tea sets?|tea makers?|coffee makers?)\b',name,re.I):return False
+ if group=='Personal Care' and re.search(r'\b(?:baby|infant)\b',name,re.I):return False
+ if group=='Chicken/Frozens' and category_listing_exclusion(group,name,taxonomy):return False
+ return leaf in EXACT_TYPE_LEAVES.get(group,()) or bool(re.search(r'\b(?:'+CATEGORY_PRODUCTS[group]+r')\b',name,re.I))
+
+def select_requested_listing(scopes,product):
+ taxonomy=' > '.join(c['name'] for c in product['categories'])
+ by_group={}
+ for scope in scopes:
+  for group in (scope['group'],*scope.get('also_groups',())):
+   if requested_category_type(group,product['name'],taxonomy):by_group.setdefault(group,scope)
+ if len(by_group)!=1:raise IncompleteProduct('Requested product type absent or conflicting across Naheed listings; source retained for review')
+ group,scope=next(iter(by_group.items()))
+ return scope['url'],group
+
 def listing_total(text):
  match=re.search(r'\bof\s+([\d,]+)\b',text,re.I) or re.search(r'\b([\d,]+)\s+items?\b',text,re.I)
  if not match:raise ValueError('Unknown source listing total format; no guessed completion')
@@ -328,9 +370,7 @@ class PublicCatalog:
       self.record_product_review(url,[original_page,page],str(exc));continue
     scopes=urls[url]
     if self.category_listings:
-     groups={scope['group'] for scope in scopes}
-     if len(groups)!=1:raise IncompleteProduct('Conflicting Naheed category listing membership; retained for source review')
-     p['owner_category']=scopes[0]['group'];p['owner_scope_url']=scopes[0]['url']
+     p['owner_scope_url'],p['owner_category']=select_requested_listing(scopes,p)
      p['owner_scope_policy']='owner_category_listing'
      exclusion=category_listing_exclusion(p['owner_category'],p['name'],' > '.join(c['name'] for c in p['categories']))
      if exclusion:raise IncompleteProduct(exclusion)

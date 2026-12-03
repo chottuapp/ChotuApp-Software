@@ -56,7 +56,7 @@ class GroceryMainCategoryTests(unittest.TestCase):
  def test_listing_heading_and_source_leaf_survive_sort_and_audit(self):
   from grocery_owner_scope import audit
   url='https://www.naheed.pk/example-product'
-  row={'Category':'Chicken/Frozens','subcategory':'Frozen Chicken','source_url':url,
+  row={'name':'Frozen Chicken Breast','Category':'Chicken/Frozens','subcategory':'Frozen Chicken','source_url':url,
        'owner_scope_url':'https://www.naheed.pk/groceries-pets/frozen-food-ice-cream',
        'website_category_path':'Groceries & Pets > Frozen > Frozen Chicken',
        'website_category_status':'verified_product_breadcrumb',
@@ -82,3 +82,13 @@ class GroceryMainCategoryTests(unittest.TestCase):
   self.assertIsNone(category_listing_exclusion('Chicken/Frozens','Chicken breast','Fresh > Meat & Poultry > Chicken'))
   self.assertIsNone(category_listing_exclusion('Chicken/Frozens','Frozen garden peas','Frozen > Fruits & Vegetables'))
   self.assertIsNone(category_listing_exclusion('Chicken/Frozens','Frozen prawns','Frozen > Seafood'))
+
+ def test_requested_types_keep_scope_without_guessing_product_purpose(self):
+  from chotu_groceries_source_support import requested_category_type,select_requested_listing
+  self.assertTrue(requested_category_type('Snacks','Chocolate Cupcakes','Bread & Bakery > Cakes'))
+  self.assertFalse(requested_category_type('Fruits','Apple Juice','Fresh Products > Fruits'))
+  self.assertFalse(requested_category_type('Chicken/Frozens','Beef Burger Patties','Frozen > Burger Patties'))
+  self.assertTrue(requested_category_type('Chicken/Frozens','Frozen Fish Fillet','Frozen > Seafood'))
+  self.assertFalse(requested_category_type('Baby Products','Toy Car','Baby Gear'))
+  dairy={'url':'https://www.naheed.pk/groceries-pets/dairy','group':'Dairy Eggs','also_groups':['Beverages']}
+  self.assertEqual(select_requested_listing([dairy],{'name':'Chocolate Milk','categories':[{'name':'Milk & Dairy Drinks'}]})[1],'Beverages')
