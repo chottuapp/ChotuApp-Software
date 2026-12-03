@@ -295,6 +295,8 @@ class PublicCatalog:
     if cache and render_error is None:
      snapshot=dict(version=1,scope_url=scope['url'],links=sorted(discovered),pages=sorted(seen),total=expected,count_changed=self.scope_count_changed,totals=self.scope_totals)
      response=requests.Response();response.status_code=200;response.url=scope['url'];response._content=json.dumps(snapshot).encode();response.encoding='utf-8';response.headers['Content-Type']='application/json';cache.put(snapshot_key,response)
+   if self.category_listings and discovered and expected is None and not render_error:
+    render_error='Public category total missing; listing completeness requires review'
    status='complete'
    if render_error or self.scope_count_changed or expected is not None and len(discovered)!=expected:
     status='review_required';issue=dict(scope_url=scope['url'],reported_total=expected,visible_products=len(discovered),pages=len(seen),reported_totals=list(self.scope_totals))
