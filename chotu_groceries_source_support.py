@@ -34,8 +34,8 @@ def electronic_item(name,categories):
 
 def category_listing_exclusion(category,name,breadcrumb):
  if category!='Chiken and Frozen':return None
- if re.search(r'\b(?:beef|mutton|veal|lamb|goat|pork|bacon|ham|turkey|duck|meat|sea[ -]?food|fish|prawns?|shrimp|salmon|tuna|crab|lobster|squid)\b',name+' '+breadcrumb.rsplit(' > ',1)[-1],re.I):
-  return 'Owner category rule: non-chicken meat or seafood excluded'
+ if re.search(r'\b(?:beef|mutton|veal)\b',name+' '+breadcrumb.rsplit(' > ',1)[-1],re.I):
+  return 'Owner category rule: beef, mutton or veal excluded'
  return None
 
 def listing_total(text):
