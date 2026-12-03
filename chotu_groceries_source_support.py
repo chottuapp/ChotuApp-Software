@@ -33,7 +33,7 @@ def electronic_item(name,categories):
  return bool(re.search(r'\b(?:electric|rechargeable|battery[ -]operated)\b.{0,35}\b(?:kettle|iron|fan|heater|blender|mixer|trimmer|massager|toy|toothbrush)\b',name,re.I))
 
 def category_listing_exclusion(category,name,breadcrumb):
- if category!='Chiken and Frozen':return None
+ if category!='Chicken/Frozens':return None
  if re.search(r'\b(?:beef|mutton|veal)\b',name+' '+breadcrumb.rsplit(' > ',1)[-1],re.I):
   return 'Owner category rule: beef, mutton or veal excluded'
  return None

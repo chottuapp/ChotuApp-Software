@@ -56,7 +56,7 @@ class GroceryMainCategoryTests(unittest.TestCase):
  def test_listing_heading_and_source_leaf_survive_sort_and_audit(self):
   from grocery_owner_scope import audit
   url='https://www.naheed.pk/example-product'
-  row={'Category':'Chiken and Frozen','subcategory':'Frozen Chicken','source_url':url,
+  row={'Category':'Chicken/Frozens','subcategory':'Frozen Chicken','source_url':url,
        'owner_scope_url':'https://www.naheed.pk/groceries-pets/frozen-food-ice-cream',
        'website_category_path':'Groceries & Pets > Frozen > Frozen Chicken',
        'website_category_status':'verified_product_breadcrumb',
@@ -77,8 +77,8 @@ class GroceryMainCategoryTests(unittest.TestCase):
  def test_beef_mutton_veal_exclusion_is_limited_to_owner_category(self):
   from chotu_groceries_source_support import category_listing_exclusion
   for title,breadcrumb in [('Beef patties','Frozen > Burger Patties'),('Mutton kebab','Frozen > Kababs'),('Veal cuts','Frozen > Veal')]:
-   self.assertTrue(category_listing_exclusion('Chiken and Frozen',title,breadcrumb))
+   self.assertTrue(category_listing_exclusion('Chicken/Frozens',title,breadcrumb))
    self.assertIsNone(category_listing_exclusion('Snacks',title,breadcrumb))
-  self.assertIsNone(category_listing_exclusion('Chiken and Frozen','Chicken breast','Fresh > Meat & Poultry > Chicken'))
-  self.assertIsNone(category_listing_exclusion('Chiken and Frozen','Frozen garden peas','Frozen > Fruits & Vegetables'))
-  self.assertIsNone(category_listing_exclusion('Chiken and Frozen','Frozen prawns','Frozen > Seafood'))
+  self.assertIsNone(category_listing_exclusion('Chicken/Frozens','Chicken breast','Fresh > Meat & Poultry > Chicken'))
+  self.assertIsNone(category_listing_exclusion('Chicken/Frozens','Frozen garden peas','Frozen > Fruits & Vegetables'))
+  self.assertIsNone(category_listing_exclusion('Chicken/Frozens','Frozen prawns','Frozen > Seafood'))
