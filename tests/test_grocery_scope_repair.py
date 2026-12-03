@@ -57,7 +57,7 @@ class GroceryMainCategoryTests(unittest.TestCase):
   from grocery_owner_scope import audit
   url='https://www.naheed.pk/example-product'
   row={'Category':'Chiken and Frozen','subcategory':'Frozen Chicken','source_url':url,
-       'owner_scope_url':'https://www.naheed.pk/groceries-pets/frozen-food-ice-cream',
+       'owner_scope_url':'https://www.naheed.pk/groceries-pets/frozen-food-ice-cream/chicken',
        'website_category_path':'Groceries & Pets > Frozen > Frozen Chicken',
        'website_category_status':'verified_product_breadcrumb',
        'website_category_source_url':url,'subcategory_source':'owner_category_listing',
@@ -73,3 +73,11 @@ class GroceryMainCategoryTests(unittest.TestCase):
   self.assertEqual(source_brand_name('  Rose Petal  '),'Rose Petal')
   for value in (None,'Unbranded','No Brand','N/A'):
    self.assertEqual(source_brand_name(value),'')
+
+ def test_non_chicken_meat_exclusion_is_limited_to_owner_category(self):
+  from chotu_groceries_source_support import category_listing_exclusion
+  for title,breadcrumb in [('Beef patties','Frozen > Burger Patties'),('Mutton kebab','Frozen > Kababs'),('Frozen prawns','Frozen > Seafood')]:
+   self.assertTrue(category_listing_exclusion('Chiken and Frozen',title,breadcrumb))
+   self.assertIsNone(category_listing_exclusion('Snacks',title,breadcrumb))
+  self.assertIsNone(category_listing_exclusion('Chiken and Frozen','Chicken breast','Fresh > Meat & Poultry > Chicken'))
+  self.assertIsNone(category_listing_exclusion('Chiken and Frozen','Frozen garden peas','Frozen > Fruits & Vegetables'))

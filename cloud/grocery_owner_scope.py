@@ -37,7 +37,9 @@ def audit(row,source):
  except ValueError:return ['Owner grocery category/source scope requires review']
  if row.get('source_url')!=source.get('source_url') or row.get('Category')!=expected:return ['Export Category differs from owner grocery scope']
  if source.get('subcategory_source')=='owner_category_listing':
-  from chotu_groceries_source_support import source_brand_name
+  from chotu_groceries_source_support import category_listing_exclusion,source_brand_name
+  exclusion=category_listing_exclusion(expected,str(source.get('name') or ''),str(source.get('website_category_path') or ''))
+  if exclusion:return [exclusion]
   if 'brand_name' in source and (row.get('brand_name') or '')!=source_brand_name(source.get('source_manufacturer')):
    return ['Export brand name differs from verified Naheed manufacturer']
   try:authorized_category(row)

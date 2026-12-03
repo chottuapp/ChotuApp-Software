@@ -32,6 +32,12 @@ def electronic_item(name,categories):
  if re.search(objects,name+' '+taxonomy,re.I):return True
  return bool(re.search(r'\b(?:electric|rechargeable|battery[ -]operated)\b.{0,35}\b(?:kettle|iron|fan|heater|blender|mixer|trimmer|massager|toy|toothbrush)\b',name,re.I))
 
+def category_listing_exclusion(category,name,breadcrumb):
+ if category!='Chiken and Frozen':return None
+ if re.search(r'\b(?:beef|mutton|veal|lamb|goat|pork|bacon|ham|turkey|duck|meat|sea[ -]?food|fish|prawns?|shrimp|salmon|tuna|crab|lobster|squid)\b',name+' '+breadcrumb.rsplit(' > ',1)[-1],re.I):
+  return 'Owner category rule: non-chicken meat or seafood excluded'
+ return None
+
 def listing_total(text):
  match=re.search(r'\bof\s+([\d,]+)\b',text,re.I) or re.search(r'\b([\d,]+)\s+items?\b',text,re.I)
  if not match:raise ValueError('Unknown source listing total format; no guessed completion')
@@ -324,6 +330,8 @@ class PublicCatalog:
      if len(groups)!=1:raise IncompleteProduct('Conflicting Naheed category listing membership; retained for source review')
      p['owner_category']=scopes[0]['group'];p['owner_scope_url']=scopes[0]['url']
      p['owner_scope_policy']='owner_category_listing'
+     exclusion=category_listing_exclusion(p['owner_category'],p['name'],' > '.join(c['name'] for c in p['categories']))
+     if exclusion:raise IncompleteProduct(exclusion)
     elif any(v.get('brand') for v in scopes):
      from naheed_brand_support import select_brand_category
      try:p['owner_scope_url'],p['owner_category']=select_brand_category(p,scopes)
