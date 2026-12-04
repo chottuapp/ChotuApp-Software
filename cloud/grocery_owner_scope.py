@@ -11,12 +11,13 @@ def categories():
 @lru_cache(maxsize=1)
 def listing_categories():
  r=json.loads(Path(__file__).with_name('chotu-groceries-categories.json').read_text())
- return {p['url']:set((p['group'],*p.get('also_groups',()))) for p in r['pages']}
+ return {p['url']:p for p in r['pages']}
 
 def authorized_category(row):
  if row.get('subcategory_source')=='owner_category_listing':
   url=str(row.get('source_url') or '')
-  part=urlsplit(url);label=row.get('Category');allowed=listing_categories().get(row.get('owner_scope_url'),set())
+  part=urlsplit(url);label=row.get('Category');listing=listing_categories().get(row.get('owner_scope_url'),{})
+  allowed={listing.get('group'),*listing.get('also_groups',())} if listing else set()
   breadcrumb=str(row.get('website_category_path') or '').rsplit(' > ',1)[-1]
   if (part.scheme!='https' or part.netloc!='www.naheed.pk' or label not in allowed
       or not breadcrumb or row.get('subcategory')!=breadcrumb
@@ -37,11 +38,10 @@ def audit(row,source):
  except ValueError:return ['Owner grocery category/source scope requires review']
  if row.get('source_url')!=source.get('source_url') or row.get('Category')!=expected:return ['Export Category differs from owner grocery scope']
  if source.get('subcategory_source')=='owner_category_listing':
-  from chotu_groceries_source_support import category_listing_exclusion,requested_category_type,source_brand_name
-  if not requested_category_type(expected,str(source.get('name') or ''),str(source.get('website_category_path') or '')):
-   return ['Product type outside the requested grocery checklist']
-  exclusion=category_listing_exclusion(expected,str(source.get('name') or ''),str(source.get('website_category_path') or ''))
-  if exclusion:return [exclusion]
+  from chotu_groceries_source_support import matches_category_listing,source_brand_name
+  listing=listing_categories()[source['owner_scope_url']]
+  if not matches_category_listing(listing,expected,str(source.get('name') or ''),str(source.get('website_category_path') or '')):
+   return ['Product type or breadcrumb outside the requested grocery category']
   if 'brand_name' in source and (row.get('brand_name') or '')!=source_brand_name(source.get('source_manufacturer')):
    return ['Export brand name differs from verified Naheed manufacturer']
   try:authorized_category(row)

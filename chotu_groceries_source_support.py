@@ -70,12 +70,23 @@ def requested_category_type(group,name,taxonomy):
  if group=='Chicken/Frozens' and category_listing_exclusion(group,name,taxonomy):return False
  return leaf in EXACT_TYPE_LEAVES.get(group,()) or bool(re.search(r'\b(?:'+CATEGORY_PRODUCTS[group]+r')\b',name,re.I))
 
+def matches_category_listing(scope,group,name,taxonomy):
+ if category_listing_exclusion(group,name,taxonomy):return False
+ # Actual category navigation is evidence when the product breadcrumb confirms
+ # membership. Mixed brand/search and cross-category listings still need the
+ # exact product-type rules.
+ path=urlsplit(scope['url']).path
+ if group==scope['group'] and not scope.get('also_groups') and '/' in path.strip('/'):
+  ancestors={norm(part).casefold() for part in taxonomy.split(' > ')}
+  if norm(scope['label']).casefold() in ancestors:return True
+ return requested_category_type(group,name,taxonomy)
+
 def select_requested_listing(scopes,product):
  taxonomy=' > '.join(c['name'] for c in product['categories'])
  by_group={}
  for scope in scopes:
   for group in (scope['group'],*scope.get('also_groups',())):
-   if requested_category_type(group,product['name'],taxonomy):by_group.setdefault(group,scope)
+   if matches_category_listing(scope,group,product['name'],taxonomy):by_group.setdefault(group,scope)
  if len(by_group)!=1:raise IncompleteProduct('Requested product type absent or conflicting across Naheed listings; source retained for review')
  group,scope=next(iter(by_group.items()))
  return scope['url'],group

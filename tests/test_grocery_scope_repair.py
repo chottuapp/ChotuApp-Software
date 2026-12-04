@@ -98,3 +98,11 @@ class GroceryMainCategoryTests(unittest.TestCase):
   rows=[dict(owner_category=group,manufacturer=brand) for group,brand in [('Snacks','Z'),('Fruits','A'),('Snacks',''),('Snacks','B')]]
   ordered=order_grocery_products(rows,['Fruits','Snacks'])
   self.assertEqual([r['manufacturer'] for r in ordered],['A','B','Z',''])
+
+ def test_exact_category_breadcrumb_covers_products_outside_example_names(self):
+  from chotu_groceries_source_support import matches_category_listing
+  scope={'url':'https://www.naheed.pk/health-beauty/skin-care','group':'Personal Care','label':'Skin Care'}
+  self.assertTrue(matches_category_listing(scope,'Personal Care','Hydrating face serum','Health & Beauty > Skin Care > Serums'))
+  self.assertFalse(matches_category_listing(scope,'Personal Care','Winter sweater','Fashion > Sweaters'))
+  frozen={'url':'https://www.naheed.pk/groceries-pets/frozen-food-ice-cream','group':'Chicken/Frozens','label':'Frozen'}
+  self.assertFalse(matches_category_listing(frozen,'Chicken/Frozens','Veal strips','Groceries & Pets > Frozen'))
