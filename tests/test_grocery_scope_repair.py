@@ -92,3 +92,9 @@ class GroceryMainCategoryTests(unittest.TestCase):
   self.assertFalse(requested_category_type('Baby Products','Toy Car','Baby Gear'))
   dairy={'url':'https://www.naheed.pk/groceries-pets/dairy','group':'Dairy Eggs','also_groups':['Beverages']}
   self.assertEqual(select_requested_listing([dairy],{'name':'Chocolate Milk','categories':[{'name':'Milk & Dairy Drinks'}]})[1],'Beverages')
+
+ def test_export_groups_category_then_verified_brand(self):
+  from chotu_groceries_source_support import order_grocery_products
+  rows=[dict(owner_category=group,manufacturer=brand) for group,brand in [('Snacks','Z'),('Fruits','A'),('Snacks',''),('Snacks','B')]]
+  ordered=order_grocery_products(rows,['Fruits','Snacks'])
+  self.assertEqual([r['manufacturer'] for r in ordered],['A','B','Z',''])

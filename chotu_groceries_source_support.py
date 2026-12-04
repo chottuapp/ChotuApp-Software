@@ -166,6 +166,13 @@ def scope_supported(group,p):
  if group=='Condoms Wellness':return bool(re.search(r'\b(?:condoms?|lubricants?|sexual|intimate|contracept)\b',context,re.I))
  return True
 
+def order_grocery_products(products,headings):
+ positions={name:index for index,name in enumerate(headings)}
+ def sort_key(product):
+  brand=source_brand_name(product.get('manufacturer'))
+  return positions[product['owner_category']],not brand,brand.casefold()
+ return sorted(products,key=sort_key)
+
 def live_grocery_source_path():
  if not os.environ.get('CLOUD_RUNNER_GROUP','').endswith('-naheed-categories'):return None
  data=os.environ.get('CHOTUAPP_CLOUD_DATA')
@@ -408,7 +415,7 @@ class PublicCatalog:
    if p['id'] in self.products:raise ValueError('Repeated grocery source product ID')
    self.products[p['id']]=p
    if preview_target is not None and time.monotonic()>=next_preview:
-    candidates=[item for item in self.products.values() if item['owner_scope_url'] in covered]
+    candidates=order_grocery_products((item for item in self.products.values() if item['owner_scope_url'] in covered),self.request['headings'])
     if candidates:
      partial=preview_target.with_suffix('.pending')
      partial.write_text(json.dumps(candidates,ensure_ascii=False,separators=(',',':')),encoding='utf-8')
@@ -417,6 +424,7 @@ class PublicCatalog:
    self.log('GROCERY PRODUCTS: '+str(index)+'/'+str(len(urls))+' checked; '+str(len(self.products))+' complete available products')
   if self.brand_proofs:(coverage_dir/(STORE+' - BRAND SCOPE PROOF.json')).write_text(json.dumps(self.brand_proofs,indent=2))
   if not self.products:raise ValueError('No complete sellable grocery products; incomplete receipts retained')
+  if self.category_listings:return order_grocery_products(self.products.values(),self.request['headings'])
   return list(self.products.values())
  def record_product_review(self,url,pages,reason):
   import csv
