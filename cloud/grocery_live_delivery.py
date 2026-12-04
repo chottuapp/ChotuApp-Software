@@ -46,6 +46,16 @@ def seed_template(data):
     print('Grocery live progress template available on Drive', flush=True)
 
 
+def existing_product_count(cfg, remote, stage):
+    listing = drive_command(cfg, 'lsf', remote, '--files-only', '--include', LIVE_FILENAME)
+    if LIVE_FILENAME not in listing.splitlines():
+        return 0
+    previous = stage / 'previous-live.xlsx'
+    drive_command(cfg, 'copyto', remote + '/' + LIVE_FILENAME, str(previous))
+    from audit804 import rows
+    return sum(bool(row.get('product_id')) for row in rows(previous))
+
+
 def audit_preview(source, output, codes, stage):
     audit_args = (STORE, codes, {'naheed.pk'})
     process(source, output, STORE, codes)
@@ -110,6 +120,9 @@ def deliver(data):
             print('Grocery live preview: no fully audited rows ready', flush=True)
             return
         cfg, remote = drive_destination(stage)
+        if report['products_checked'] < existing_product_count(cfg, remote, stage):
+            print('Grocery live preview retained: new audited batch is smaller than the existing Drive workbook', flush=True)
+            return
         incoming = remote + '/.grocery-live-incoming-' + run_id
         drive_command(cfg, 'copyto', str(checked), incoming + '/' + name, '--checksum')
         drive_command(cfg, 'check', str(checked.parent), incoming, '--include', name, '--one-way')
