@@ -11,7 +11,13 @@
       "updatedAt": "2026-12-04T23:57:51Z",
       "url": "https://github.com/chottuapp/ChotuApp-Software/actions/runs/47413020443",
       "lane": "audit804-fresh804-20261026-5d42fe35-refresh20261201-63280dde-naheed-categories",
-      "snapshot_pending": true
+      "snapshot": "Updated (UTC): 2026-12-04T23:57:06.784000+00:00\nSaved Excel files: 1\nSaved means exported; review/audit warnings must still be checked.\n\nSAVED FILES\n1. ChotuApp Groceries.xlsx\n\nSTORE STATUS\nChotuApp Groceries: done\n  Last successful HTTP response (UTC): 2026-12-04T21:54:34.293346+00:00\n",
+      "snapshot_utc": "2026-12-04T23:57:06.784000+00:00",
+      "stores": {
+        "ChotuApp Groceries": "done"
+      },
+      "snapshot_age_seconds": 96115,
+      "snapshot_stale": true
     },
     {
       "conclusion": "failure",
@@ -21,7 +27,31 @@
       "updatedAt": "2026-12-02T10:48:07Z",
       "url": "https://github.com/chottuapp/ChotuApp-Software/actions/runs/46818949645",
       "lane": "audit804-fresh804-20261026-5d42fe35-refresh20261201-63280dde-44",
-      "snapshot_pending": true
+      "snapshot": "Updated (UTC): 2026-12-02T10:45:54.145934+00:00\nSaved Excel files: 0\nSaved means exported; review/audit warnings must still be checked.\n\nSAVED FILES\nNone yet.\n\nSTORE STATUS\nOrderNation: pending\n  Stage: Parallel product prices and pages\n  product prices and pages: 10759/271485 tasks; sample age 233s\n  ETA unavailable or sample stale; not an overall completion estimate.\n  Last successful HTTP response (UTC): 2026-12-02T10:43:22.773189+00:00\n",
+      "snapshot_utc": "2026-12-02T10:45:54.145934+00:00",
+      "stores": {
+        "OrderNation": "pending"
+      },
+      "snapshot_age_seconds": 316387,
+      "snapshot_stale": true,
+      "failure_details": [
+        "fetch\tUNKNOWN STEP\t2026-12-02T10:47:43.4180784Z [OrderNation] [10:43:20] HTTP START attempt=1 https://www.ordernation.com/products/oppo-find-x2-neo-cover-floral-series-2-hq-premium-shine-durable-shatterproof-case-mcs8-findx2neo.js",
+        "fetch\tUNKNOWN STEP\t2026-12-02T10:47:43.4182128Z [OrderNation] [10:43:22] HTTP END status=200 elapsed=2.3s bytes=23869 https://www.ordernation.com/products/oppo-find-x2-neo-cover-floral-series-2-hq-premium-shine-durable-shatterproof-case-mcs8-findx2neo.js",
+        "fetch\tUNKNOWN STEP\t2026-12-02T10:47:43.4183580Z [OrderNation] [10:43:25] GET_JSON: https://www.ordernation.com/products/oppo-find-x2-neo-cover-floral-series-hq-premium-shine-durable-shatterproof-case-mcs7-findx2neo.js",
+        "fetch\tUNKNOWN STEP\t2026-12-02T10:47:43.4184829Z [OrderNation] [10:43:25] HTTP START attempt=1 https://www.ordernation.com/products/oppo-find-x2-neo-cover-floral-series-hq-premium-shine-durable-shatterproof-case-mcs7-findx2neo.js",
+        "fetch\tUNKNOWN STEP\t2026-12-02T10:47:43.4185729Z Cloud time budget reached; saving unfinished work.",
+        "fetch\tUNKNOWN STEP\t2026-12-02T10:47:43.4186715Z [OrderNation] [10:43:27] HTTP END status=EXCEPTION elapsed=1.9s bytes=0 https://www.ordernation.com/products/oppo-find-x2-neo-cover-floral-series-hq-premium-shine-durable-shatterproof-case-mcs7-findx2neo.js",
+        "fetch\tUNKNOWN STEP\t2026-12-02T10:47:43.4187912Z Checkpoint lossless cache migration: 3255 legacy responses compressed; all source bytes and hashes remain verifiable.",
+        "fetch\tUNKNOWN STEP\t2026-12-02T10:47:43.4188853Z Checkpoint packaging: excluding request caches for 0 completed stores; Excel files and audits retained.",
+        "fetch\tUNKNOWN STEP\t2026-12-02T10:47:43.4205363Z             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^",
+        "fetch\tUNKNOWN STEP\t2026-12-02T10:47:43.4206057Z   File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/zipfile/__init__.py\", line 573, in from_file",
+        "fetch\tUNKNOWN STEP\t2026-12-02T10:47:43.4206711Z     st = os.stat(filename)",
+        "fetch\tUNKNOWN STEP\t2026-12-02T10:47:43.4207177Z          ^^^^^^^^^^^^^^^^^",
+        "fetch\tUNKNOWN STEP\t2026-12-02T10:47:43.4208036Z FileNotFoundError: [Errno 2] No such file or directory: '/home/runner/work/ChotuApp-Software/ChotuApp-Software/.cloud-data/saved_runs/3717027d715540c8bb465e0674176ea1/0/pages.sqlite3-shm'",
+        "fetch\tUNKNOWN STEP\t2026-12-02T10:47:43.4217578Z ##[error]Process completed with exit code 1.",
+        "fetch\tUNKNOWN STEP\t2026-12-02T10:47:43.4261585Z ##[group]Run python cloud/diagnostics.py --data .cloud-data --output .cloud-data/diagnostics",
+        "fetch\tUNKNOWN STEP\t2026-12-02T10:47:43.4262561Z ^[[36;1mpython cloud/diagnostics.py --data .cloud-data --output .cloud-data/diagnostics^[[0m"
+      ]
     },
     {
       "conclusion": "success",
@@ -31,7 +61,14 @@
       "updatedAt": "2026-12-02T00:49:29Z",
       "url": "https://github.com/chottuapp/ChotuApp-Software/actions/runs/46764337825",
       "lane": "audit804-fresh804-20261026-5d42fe35-refresh20261201-63280dde-21",
-      "snapshot_pending": true
+      "snapshot": "Updated (UTC): 2026-12-02T00:48:49.466177+00:00\nSaved Excel files: 2\nSaved means exported; review/audit warnings must still be checked.\n\nSAVED FILES\n1. Sana Safinaz.xlsx\n2. Edenrobe.xlsx\n\nSTORE STATUS\nSana Safinaz: done\nEdenrobe: done\n  Last successful HTTP response (UTC): 2026-12-02T00:24:52.266069+00:00\n",
+      "snapshot_utc": "2026-12-02T00:48:49.466177+00:00",
+      "stores": {
+        "Sana Safinaz": "done",
+        "Edenrobe": "done"
+      },
+      "snapshot_age_seconds": 352212,
+      "snapshot_stale": true
     },
     {
       "conclusion": "success",
@@ -41,7 +78,13 @@
       "updatedAt": "2026-12-02T01:19:27Z",
       "url": "https://github.com/chottuapp/ChotuApp-Software/actions/runs/46761384590",
       "lane": "audit804-fresh804-20261026-5d42fe35-refresh20261201-63280dde-41",
-      "snapshot_pending": true
+      "snapshot": "Updated (UTC): 2026-12-02T01:18:53.746252+00:00\nSaved Excel files: 1\nSaved means exported; review/audit warnings must still be checked.\n\nSAVED FILES\n1. Asim Jofa.xlsx\n\nSTORE STATUS\nAsim Jofa: done\n  Last successful HTTP response (UTC): 2026-12-02T00:38:54.471030+00:00\n",
+      "snapshot_utc": "2026-12-02T01:18:53.746252+00:00",
+      "stores": {
+        "Asim Jofa": "done"
+      },
+      "snapshot_age_seconds": 350408,
+      "snapshot_stale": true
     },
     {
       "conclusion": "success",
@@ -51,7 +94,14 @@
       "updatedAt": "2026-12-01T21:11:51Z",
       "url": "https://github.com/chottuapp/ChotuApp-Software/actions/runs/46733245057",
       "lane": "audit804-fresh804-20261026-5d42fe35-refresh20261201-63280dde-27",
-      "snapshot_pending": true
+      "snapshot": "Updated (UTC): 2026-12-01T21:10:59.000282+00:00\nSaved Excel files: 2\nSaved means exported; review/audit warnings must still be checked.\n\nSAVED FILES\n1. Limelight.xlsx\n2. Alkaram Studio.xlsx\n\nSTORE STATUS\nLimelight: done\n  Last successful HTTP response (UTC): 2026-12-01T20:24:03.137327+00:00\nAlkaram Studio: done\n",
+      "snapshot_utc": "2026-12-01T21:10:59.000282+00:00",
+      "stores": {
+        "Limelight": "done",
+        "Alkaram Studio": "done"
+      },
+      "snapshot_age_seconds": 365283,
+      "snapshot_stale": true
     },
     {
       "conclusion": "success",
@@ -61,7 +111,14 @@
       "updatedAt": "2026-12-01T20:54:04Z",
       "url": "https://github.com/chottuapp/ChotuApp-Software/actions/runs/46731023323",
       "lane": "audit804-fresh804-20261026-5d42fe35-refresh20261201-63280dde-13",
-      "snapshot_pending": true
+      "snapshot": "Updated (UTC): 2026-12-01T20:53:26.611922+00:00\nSaved Excel files: 2\nSaved means exported; review/audit warnings must still be checked.\n\nSAVED FILES\n1. Bonanza Satrangi.xlsx\n2. Zellbury.xlsx\n\nSTORE STATUS\nBonanza Satrangi: done\nZellbury: done\n",
+      "snapshot_utc": "2026-12-01T20:53:26.611922+00:00",
+      "stores": {
+        "Bonanza Satrangi": "done",
+        "Zellbury": "done"
+      },
+      "snapshot_age_seconds": 366335,
+      "snapshot_stale": true
     },
     {
       "conclusion": "success",
@@ -71,7 +128,13 @@
       "updatedAt": "2026-12-01T20:17:14Z",
       "url": "https://github.com/chottuapp/ChotuApp-Software/actions/runs/46727117621",
       "lane": "audit804-fresh804-20261026-5d42fe35-refresh20261201-63280dde-31",
-      "snapshot_pending": true
+      "snapshot": "Updated (UTC): 2026-12-01T20:16:36.708712+00:00\nSaved Excel files: 1\nSaved means exported; review/audit warnings must still be checked.\n\nSAVED FILES\n1. Nayab Fashion.xlsx\n\nSTORE STATUS\nNayab Fashion: done\n  Last successful HTTP response (UTC): 2026-12-01T20:16:20.231151+00:00\n",
+      "snapshot_utc": "2026-12-01T20:16:36.708712+00:00",
+      "stores": {
+        "Nayab Fashion": "done"
+      },
+      "snapshot_age_seconds": 368545,
+      "snapshot_stale": true
     },
     {
       "conclusion": "success",
@@ -81,7 +144,13 @@
       "updatedAt": "2026-12-02T00:07:31Z",
       "url": "https://github.com/chottuapp/ChotuApp-Software/actions/runs/46727100398",
       "lane": "audit804-fresh804-20261026-5d42fe35-refresh20261201-63280dde-24",
-      "snapshot_pending": true
+      "snapshot": "Updated (UTC): 2026-12-02T00:06:58.148680+00:00\nSaved Excel files: 1\nSaved means exported; review/audit warnings must still be checked.\n\nSAVED FILES\n1. Saya.xlsx\n\nSTORE STATUS\nSaya: done\n  Last successful HTTP response (UTC): 2026-12-01T23:49:39.957274+00:00\n",
+      "snapshot_utc": "2026-12-02T00:06:58.148680+00:00",
+      "stores": {
+        "Saya": "done"
+      },
+      "snapshot_age_seconds": 354723,
+      "snapshot_stale": true
     },
     {
       "conclusion": "success",
@@ -91,7 +160,14 @@
       "updatedAt": "2026-12-01T19:26:05Z",
       "url": "https://github.com/chottuapp/ChotuApp-Software/actions/runs/46712642774",
       "lane": "audit804-fresh804-20261026-5d42fe35-refresh20261201-63280dde-42",
-      "snapshot_pending": true
+      "snapshot": "Updated (UTC): 2026-12-01T19:25:18.820938+00:00\nSaved Excel files: 2\nSaved means exported; review/audit warnings must still be checked.\n\nSAVED FILES\n1. Jenpharm.xlsx\n2. Baby Planet.xlsx\n\nSTORE STATUS\nJenpharm: done\nBaby Planet: done\n  Last successful HTTP response (UTC): 2026-12-01T19:03:38.807884+00:00\n",
+      "snapshot_utc": "2026-12-01T19:25:18.820938+00:00",
+      "stores": {
+        "Jenpharm": "done",
+        "Baby Planet": "done"
+      },
+      "snapshot_age_seconds": 371623,
+      "snapshot_stale": true
     },
     {
       "conclusion": "success",
@@ -101,7 +177,14 @@
       "updatedAt": "2026-12-01T20:32:36Z",
       "url": "https://github.com/chottuapp/ChotuApp-Software/actions/runs/46709518672",
       "lane": "audit804-fresh804-20261026-5d42fe35-refresh20261201-63280dde-38",
-      "snapshot_pending": true
+      "snapshot": "Updated (UTC): 2026-12-01T20:32:04.459453+00:00\nSaved Excel files: 2\nSaved means exported; review/audit warnings must still be checked.\n\nSAVED FILES\n1. Bela.xlsx\n2. Taminzo.xlsx\n\nSTORE STATUS\nBela: done\nTaminzo: done\n  Last successful HTTP response (UTC): 2026-12-01T19:59:16.796366+00:00\n",
+      "snapshot_utc": "2026-12-01T20:32:04.459453+00:00",
+      "stores": {
+        "Bela": "done",
+        "Taminzo": "done"
+      },
+      "snapshot_age_seconds": 367617,
+      "snapshot_stale": true
     },
     {
       "conclusion": "success",
@@ -111,7 +194,14 @@
       "updatedAt": "2026-12-01T18:40:09Z",
       "url": "https://github.com/chottuapp/ChotuApp-Software/actions/runs/46691494785",
       "lane": "audit804-fresh804-20261026-5d42fe35-refresh20261201-63280dde-26",
-      "snapshot_pending": true
+      "snapshot": "Updated (UTC): 2026-12-01T18:39:20.734837+00:00\nSaved Excel files: 2\nSaved means exported; review/audit warnings must still be checked.\n\nSAVED FILES\n1. Rios.xlsx\n2. Mala.xlsx\n\nSTORE STATUS\nRios: done\n  Last successful HTTP response (UTC): 2026-12-01T18:26:34.290950+00:00\nMala: done\n",
+      "snapshot_utc": "2026-12-01T18:39:20.734837+00:00",
+      "stores": {
+        "Rios": "done",
+        "Mala": "done"
+      },
+      "snapshot_age_seconds": 374381,
+      "snapshot_stale": true
     },
     {
       "conclusion": "success",
@@ -121,7 +211,14 @@
       "updatedAt": "2026-12-01T16:56:26Z",
       "url": "https://github.com/chottuapp/ChotuApp-Software/actions/runs/46690057788",
       "lane": "audit804-fresh804-20261026-5d42fe35-refresh20261201-63280dde-23",
-      "snapshot_pending": true
+      "snapshot": "Updated (UTC): 2026-12-01T16:55:47.194232+00:00\nSaved Excel files: 2\nSaved means exported; review/audit warnings must still be checked.\n\nSAVED FILES\n1. ChenOne.xlsx\n2. Generation.xlsx\n\nSTORE STATUS\nChenOne: done\nGeneration: done\n  Last successful HTTP response (UTC): 2026-12-01T16:52:38.319518+00:00\n",
+      "snapshot_utc": "2026-12-01T16:55:47.194232+00:00",
+      "stores": {
+        "ChenOne": "done",
+        "Generation": "done"
+      },
+      "snapshot_age_seconds": 380594,
+      "snapshot_stale": true
     },
     {
       "conclusion": "success",
@@ -131,7 +228,14 @@
       "updatedAt": "2026-12-01T16:33:11Z",
       "url": "https://github.com/chottuapp/ChotuApp-Software/actions/runs/46688954077",
       "lane": "audit804-fresh804-20261026-5d42fe35-refresh20261201-63280dde-33",
-      "snapshot_pending": true
+      "snapshot": "Updated (UTC): 2026-12-01T16:32:19.542724+00:00\nSaved Excel files: 2\nSaved means exported; review/audit warnings must still be checked.\n\nSAVED FILES\n1. Toyzone.xlsx\n2. VNS Collection.xlsx\n\nSTORE STATUS\nToyzone: done\nVNS Collection: done\n",
+      "snapshot_utc": "2026-12-01T16:32:19.542724+00:00",
+      "stores": {
+        "Toyzone": "done",
+        "VNS Collection": "done"
+      },
+      "snapshot_age_seconds": 382002,
+      "snapshot_stale": true
     },
     {
       "conclusion": "success",
@@ -141,7 +245,14 @@
       "updatedAt": "2026-12-01T16:00:00Z",
       "url": "https://github.com/chottuapp/ChotuApp-Software/actions/runs/46676158769",
       "lane": "audit804-fresh804-20261026-5d42fe35-refresh20261201-63280dde-43",
-      "snapshot_pending": true
+      "snapshot": "Updated (UTC): 2026-12-01T15:59:27.939891+00:00\nSaved Excel files: 2\nSaved means exported; review/audit warnings must still be checked.\n\nSAVED FILES\n1. Insignia.xlsx\n2. Lulusar.xlsx\n\nSTORE STATUS\nInsignia: done\n  Last successful HTTP response (UTC): 2026-12-01T15:34:18.378665+00:00\nLulusar: done\n  Last successful HTTP response (UTC): 2026-12-01T15:49:38.669243+00:00\n",
+      "snapshot_utc": "2026-12-01T15:59:27.939891+00:00",
+      "stores": {
+        "Insignia": "done",
+        "Lulusar": "done"
+      },
+      "snapshot_age_seconds": 383974,
+      "snapshot_stale": true
     },
     {
       "conclusion": "failure",
@@ -151,7 +262,34 @@
       "updatedAt": "2026-12-01T19:49:45Z",
       "url": "https://github.com/chottuapp/ChotuApp-Software/actions/runs/46671158371",
       "lane": "audit804-fresh804-20261026-5d42fe35-refresh20261201-63280dde-9",
-      "snapshot_pending": true
+      "snapshot": "Updated (UTC): 2026-12-01T19:48:55.251408+00:00\nSaved Excel files: 0\nSaved means exported; review/audit warnings must still be checked.\n\nSAVED FILES\nNone yet.\n\nSTORE STATUS\nGul Ahmed: pending\n  Stage: Parallel product prices and pages\n  product prices and pages: 7235/7257 tasks; sample age 144s\n  ETA unavailable or sample stale; not an overall completion estimate.\n  Last successful HTTP response (UTC): 2026-12-01T19:47:28.063085+00:00\nSapphire: failed\n",
+      "snapshot_utc": "2026-12-01T19:48:55.251408+00:00",
+      "stores": {
+        "Gul Ahmed": "pending",
+        "Sapphire": "failed"
+      },
+      "snapshot_age_seconds": 370206,
+      "snapshot_stale": true,
+      "failure_details": [
+        "fetch\tUNKNOWN STEP\t2026-12-01T19:48:57.7591657Z [Gul Ahmed] [19:47:25] HTTP START attempt=1 https://www.gulahmedshop.com/products/women-tan-sandal-ifs-sdl25-002.js",
+        "fetch\tUNKNOWN STEP\t2026-12-01T19:48:57.7592529Z [Gul Ahmed] [19:47:28] HTTP END status=200 elapsed=2.3s bytes=8909 https://www.gulahmedshop.com/products/women-tan-sandal-ifs-sdl25-002.js",
+        "fetch\tUNKNOWN STEP\t2026-12-01T19:48:57.7593363Z [Gul Ahmed] [19:47:30] GET_JSON: https://www.gulahmedshop.com/products/women-red-sneaker-iww-snk24-002.js",
+        "fetch\tUNKNOWN STEP\t2026-12-01T19:48:57.7594216Z [Gul Ahmed] [19:47:30] HTTP START attempt=1 https://www.gulahmedshop.com/products/women-red-sneaker-iww-snk24-002.js",
+        "fetch\tUNKNOWN STEP\t2026-12-01T19:48:57.7595137Z Cloud time budget reached; saving unfinished work.",
+        "fetch\tUNKNOWN STEP\t2026-12-01T19:48:57.7595923Z [Gul Ahmed] [19:47:31] HTTP END status=EXCEPTION elapsed=0.5s bytes=0 https://www.gulahmedshop.com/products/women-red-sneaker-iww-snk24-002.js",
+        "fetch\tUNKNOWN STEP\t2026-12-01T19:48:57.7596838Z Checkpoint lossless cache migration: 3586 legacy responses compressed; all source bytes and hashes remain verifiable.",
+        "fetch\tUNKNOWN STEP\t2026-12-01T19:48:57.7597664Z Checkpoint packaging: excluding request caches for 0 completed stores; Excel files and audits retained.",
+        "fetch\tUNKNOWN STEP\t2026-12-01T19:48:57.7598513Z Large checkpoint streamed into checksummed parts: /home/runner/work/ChotuApp-Software/ChotuApp-Software/checkpoint.parts",
+        "fetch\tUNKNOWN STEP\t2026-12-01T19:48:57.7599342Z Checkpoint saved: /home/runner/work/ChotuApp-Software/ChotuApp-Software/checkpoint.parts",
+        "fetch\tUNKNOWN STEP\t2026-12-01T19:48:57.7599940Z RUN SUMMARY:",
+        "fetch\tUNKNOWN STEP\t2026-12-01T19:48:57.7600685Z Gul Ahmed: PENDING \u2014 Stopped; successful requests retained",
+        "fetch\tUNKNOWN STEP\t2026-12-01T19:48:57.7601525Z Sapphire: FAILED \u2014 FAILED: Sapphire: ADAPTER ERROR: Sapphire Explicit PKR required. Saved work retained; no price/stock guessed.",
+        "fetch\tUNKNOWN STEP\t2026-12-01T19:48:57.7602210Z Checkpoint: saved",
+        "fetch\tUNKNOWN STEP\t2026-12-01T19:48:57.7602849Z Run finished. Excel files: /home/runner/work/ChotuApp-Software/ChotuApp-Software/.cloud-data/ANAS_DATA_FETCH",
+        "fetch\tUNKNOWN STEP\t2026-12-01T19:48:57.7611365Z ##[error]Process completed with exit code 2.",
+        "fetch\tUNKNOWN STEP\t2026-12-01T19:48:57.7651731Z ##[group]Run python cloud/diagnostics.py --data .cloud-data --output .cloud-data/diagnostics",
+        "fetch\tUNKNOWN STEP\t2026-12-01T19:48:57.7652545Z ^[[36;1mpython cloud/diagnostics.py --data .cloud-data --output .cloud-data/diagnostics^[[0m"
+      ]
     },
     {
       "conclusion": "success",
@@ -161,7 +299,14 @@
       "updatedAt": "2026-12-01T16:39:57Z",
       "url": "https://github.com/chottuapp/ChotuApp-Software/actions/runs/46668072405",
       "lane": "audit804-fresh804-20261026-5d42fe35-refresh20261201-63280dde-37",
-      "snapshot_pending": true
+      "snapshot": "Updated (UTC): 2026-12-01T16:39:04.053183+00:00\nSaved Excel files: 2\nSaved means exported; review/audit warnings must still be checked.\n\nSAVED FILES\n1. So Komal.xlsx\n2. Mansab.xlsx\n\nSTORE STATUS\nSo Komal: done\n  Last successful HTTP response (UTC): 2026-12-01T16:36:06.375861+00:00\nMansab: done\n",
+      "snapshot_utc": "2026-12-01T16:39:04.053183+00:00",
+      "stores": {
+        "So Komal": "done",
+        "Mansab": "done"
+      },
+      "snapshot_age_seconds": 381597,
+      "snapshot_stale": true
     },
     {
       "conclusion": "success",
@@ -171,7 +316,14 @@
       "updatedAt": "2026-12-01T14:13:48Z",
       "url": "https://github.com/chottuapp/ChotuApp-Software/actions/runs/46646873070",
       "lane": "audit804-fresh804-20261026-5d42fe35-refresh20261201-63280dde-16",
-      "snapshot_pending": true
+      "snapshot": "Updated (UTC): 2026-12-01T13:40:16.449920+00:00\nSaved Excel files: 2\nSaved means exported; review/audit warnings must still be checked.\n\nSAVED FILES\n1. Ndure.xlsx\n2. Astore Bags.xlsx\n\nSTORE STATUS\nNdure: done\n  Last successful HTTP response (UTC): 2026-12-01T13:35:10.491513+00:00\nAstore Bags: done\n",
+      "snapshot_utc": "2026-12-01T13:40:16.449920+00:00",
+      "stores": {
+        "Ndure": "done",
+        "Astore Bags": "done"
+      },
+      "snapshot_age_seconds": 392325,
+      "snapshot_stale": true
     },
     {
       "conclusion": "success",
@@ -181,7 +333,13 @@
       "updatedAt": "2026-12-01T13:10:54Z",
       "url": "https://github.com/chottuapp/ChotuApp-Software/actions/runs/46619611172",
       "lane": "audit804-fresh804-20261026-5d42fe35-refresh20261201-63280dde-48",
-      "snapshot_pending": true
+      "snapshot": "Updated (UTC): 2026-12-01T12:54:36.247342+00:00\nSaved Excel files: 1\nSaved means exported; review/audit warnings must still be checked.\n\nSAVED FILES\n1. Musk Al Mahal Pakistan.xlsx\n\nSTORE STATUS\nMusk Al Mahal Pakistan: done\n  Last successful HTTP response (UTC): 2026-12-01T12:54:06.243915+00:00\n",
+      "snapshot_utc": "2026-12-01T12:54:36.247342+00:00",
+      "stores": {
+        "Musk Al Mahal Pakistan": "done"
+      },
+      "snapshot_age_seconds": 395065,
+      "snapshot_stale": true
     },
     {
       "conclusion": "success",
@@ -191,7 +349,14 @@
       "updatedAt": "2026-12-01T14:16:18Z",
       "url": "https://github.com/chottuapp/ChotuApp-Software/actions/runs/46619606012",
       "lane": "audit804-fresh804-20261026-5d42fe35-refresh20261201-63280dde-47",
-      "snapshot_pending": true
+      "snapshot": "Updated (UTC): 2026-12-01T13:55:57.988768+00:00\nSaved Excel files: 2\nSaved means exported; review/audit warnings must still be checked.\n\nSAVED FILES\n1. Pets Park.xlsx\n2. Tomatotes.xlsx\n\nSTORE STATUS\nPets Park: done\n  Last successful HTTP response (UTC): 2026-12-01T13:53:47.440221+00:00\nTomatotes: done\n  Last successful HTTP response (UTC): 2026-12-01T12:58:02.131106+00:00\n",
+      "snapshot_utc": "2026-12-01T13:55:57.988768+00:00",
+      "stores": {
+        "Pets Park": "done",
+        "Tomatotes": "done"
+      },
+      "snapshot_age_seconds": 391384,
+      "snapshot_stale": true
     },
     {
       "conclusion": "success",
@@ -201,9 +366,637 @@
       "updatedAt": "2026-12-01T13:56:51Z",
       "url": "https://github.com/chottuapp/ChotuApp-Software/actions/runs/46619601314",
       "lane": "audit804-fresh804-20261026-5d42fe35-refresh20261201-63280dde-46",
-      "snapshot_pending": true
+      "snapshot": "Updated (UTC): 2026-12-01T13:32:56.509170+00:00\nSaved Excel files: 2\nSaved means exported; review/audit warnings must still be checked.\n\nSAVED FILES\n1. Pehnawa Store.xlsx\n2. Shahi Jora.xlsx\n\nSTORE STATUS\nPehnawa Store: done\n  Last successful HTTP response (UTC): 2026-12-01T13:31:13.606032+00:00\nShahi Jora: done\n  Last successful HTTP response (UTC): 2026-12-01T13:03:36.181487+00:00\n",
+      "snapshot_utc": "2026-12-01T13:32:56.509170+00:00",
+      "stores": {
+        "Pehnawa Store": "done",
+        "Shahi Jora": "done"
+      },
+      "snapshot_age_seconds": 392765,
+      "snapshot_stale": true
     }
   ],
-  "fresh_stores": {},
-  "local_khaadi": "Not visible to cloud monitoring; no local activity claimed"
+  "fresh_stores": {
+    "ChotuApp Groceries": "done",
+    "OrderNation": "pending",
+    "Sana Safinaz": "done",
+    "Edenrobe": "done",
+    "Asim Jofa": "done",
+    "Limelight": "done",
+    "Alkaram Studio": "done",
+    "Bonanza Satrangi": "done",
+    "Zellbury": "done",
+    "Nayab Fashion": "done",
+    "Saya": "done",
+    "Jenpharm": "done",
+    "Baby Planet": "done",
+    "Bela": "done",
+    "Taminzo": "done",
+    "Rios": "done",
+    "Mala": "done",
+    "ChenOne": "done",
+    "Generation": "done",
+    "Toyzone": "done",
+    "VNS Collection": "done",
+    "Insignia": "done",
+    "Lulusar": "done",
+    "Gul Ahmed": "pending",
+    "Sapphire": "failed",
+    "So Komal": "done",
+    "Mansab": "done",
+    "Ndure": "done",
+    "Astore Bags": "done",
+    "Musk Al Mahal Pakistan": "done",
+    "Pets Park": "done",
+    "Tomatotes": "done",
+    "Pehnawa Store": "done",
+    "Shahi Jora": "done"
+  },
+  "local_khaadi": {
+    "store": "Khaadi",
+    "execution": "Windows local",
+    "observed_utc": "2026-10-20T19:22:58.769213+00:00",
+    "worker_active": true,
+    "status": "unknown_stale_heartbeat",
+    "worker_updated": "2026-10-21 00:22:57",
+    "last_event": "KHAADI LISTING PROGRESS: 622/626 categories; 1382 distinct product URLs",
+    "error": "",
+    "progress_age_seconds": 1,
+    "report_age_seconds": 4000576,
+    "status_confirmed": false
+  },
+  "collection_completed_utc": "2026-12-06T02:39:14.298945+00:00",
+  "collection_seconds": 13,
+  "store_overview": {
+    "ChotuApp Groceries": {
+      "state": "correction_queue",
+      "run_id": "47413020443",
+      "snapshot_utc": "2026-12-04T23:57:06.784000+00:00",
+      "issues_count": 10505,
+      "issues": [
+        "Grocery source coverage unresolved; complete-catalog approval held"
+      ],
+      "audit_checked_utc": "2026-12-05T00:18:04.399709+00:00",
+      "recovery": {
+        "stage": "correction_pending_source_recheck",
+        "unfinished": true,
+        "owner": "804 automated recovery",
+        "opened_utc": "2026-11-30T08:33:36.556175+00:00",
+        "updated_utc": "2026-12-05T00:18:04.431101+00:00",
+        "next_source_check_due_utc": "2026-12-05T00:33:04.431101+00:00",
+        "actions": [
+          "Refresh exact public product facts",
+          "Apply supported description and category repairs",
+          "Rerun independent all-row audit",
+          "Upload and verify only after audit passes"
+        ],
+        "issues": [
+          "Grocery source coverage unresolved; complete-catalog approval held"
+        ],
+        "adapter_or_missing_fact_exception": "Report explicitly if public facts cannot resolve the issue; never invent facts or mark the file complete."
+      }
+    },
+    "OrderNation": {
+      "state": "pending",
+      "run_id": "46818949645",
+      "snapshot_utc": "2026-12-02T10:45:54.145934+00:00"
+    },
+    "Sana Safinaz": {
+      "state": "drive_verified",
+      "run_id": "46764337825",
+      "snapshot_utc": "2026-12-02T00:48:49.466177+00:00",
+      "uploaded_utc": "2026-12-04T11:29:55.460171+00:00"
+    },
+    "Edenrobe": {
+      "state": "drive_verified",
+      "run_id": "46764337825",
+      "snapshot_utc": "2026-12-02T00:48:49.466177+00:00",
+      "uploaded_utc": "2026-12-04T23:29:49.359917+00:00"
+    },
+    "Asim Jofa": {
+      "state": "drive_verified",
+      "run_id": "46761384590",
+      "snapshot_utc": "2026-12-02T01:18:53.746252+00:00",
+      "uploaded_utc": "2026-12-04T23:23:37.924258+00:00"
+    },
+    "Limelight": {
+      "state": "drive_verified",
+      "run_id": "46733245057",
+      "snapshot_utc": "2026-12-01T21:10:59.000282+00:00",
+      "uploaded_utc": "2026-12-04T23:22:51.260716+00:00"
+    },
+    "Alkaram Studio": {
+      "state": "drive_verified",
+      "run_id": "46733245057",
+      "snapshot_utc": "2026-12-01T21:10:59.000282+00:00",
+      "uploaded_utc": "2026-12-04T15:16:52.448107+00:00"
+    },
+    "Bonanza Satrangi": {
+      "state": "drive_verified",
+      "run_id": "46731023323",
+      "snapshot_utc": "2026-12-01T20:53:26.611922+00:00",
+      "uploaded_utc": "2026-12-04T16:39:41.071537+00:00"
+    },
+    "Zellbury": {
+      "state": "drive_verified",
+      "run_id": "46731023323",
+      "snapshot_utc": "2026-12-01T20:53:26.611922+00:00",
+      "uploaded_utc": "2026-12-04T23:16:43.984558+00:00"
+    },
+    "Nayab Fashion": {
+      "state": "drive_verified",
+      "run_id": "46727117621",
+      "snapshot_utc": "2026-12-01T20:16:36.708712+00:00",
+      "uploaded_utc": "2026-12-04T20:13:49.350863+00:00"
+    },
+    "Saya": {
+      "state": "drive_verified",
+      "run_id": "46727100398",
+      "snapshot_utc": "2026-12-02T00:06:58.148680+00:00",
+      "uploaded_utc": "2026-12-04T20:08:47.847575+00:00"
+    },
+    "Jenpharm": {
+      "state": "awaiting_804_audit",
+      "run_id": "46712642774",
+      "snapshot_utc": "2026-12-01T19:25:18.820938+00:00"
+    },
+    "Baby Planet": {
+      "state": "drive_verified",
+      "run_id": "46712642774",
+      "snapshot_utc": "2026-12-01T19:25:18.820938+00:00",
+      "uploaded_utc": "2026-12-04T20:03:28.304508+00:00"
+    },
+    "Bela": {
+      "state": "drive_verified",
+      "run_id": "46709518672",
+      "snapshot_utc": "2026-12-01T20:32:04.459453+00:00",
+      "uploaded_utc": "2026-12-04T16:13:48.649210+00:00"
+    },
+    "Taminzo": {
+      "state": "drive_verified",
+      "run_id": "46709518672",
+      "snapshot_utc": "2026-12-01T20:32:04.459453+00:00",
+      "uploaded_utc": "2026-12-04T19:59:55.349353+00:00"
+    },
+    "Rios": {
+      "state": "drive_verified",
+      "run_id": "46691494785",
+      "snapshot_utc": "2026-12-01T18:39:20.734837+00:00",
+      "uploaded_utc": "2026-12-04T19:55:36.547435+00:00"
+    },
+    "Mala": {
+      "state": "drive_verified",
+      "run_id": "46691494785",
+      "snapshot_utc": "2026-12-01T18:39:20.734837+00:00",
+      "uploaded_utc": "2026-12-04T15:13:47.791782+00:00"
+    },
+    "ChenOne": {
+      "state": "drive_verified",
+      "run_id": "46690057788",
+      "snapshot_utc": "2026-12-01T16:55:47.194232+00:00",
+      "uploaded_utc": "2026-12-04T11:34:53.210843+00:00"
+    },
+    "Generation": {
+      "state": "drive_verified",
+      "run_id": "46690057788",
+      "snapshot_utc": "2026-12-01T16:55:47.194232+00:00",
+      "uploaded_utc": "2026-12-04T19:51:39.828771+00:00"
+    },
+    "Toyzone": {
+      "state": "drive_verified",
+      "run_id": "46688954077",
+      "snapshot_utc": "2026-12-01T16:32:19.542724+00:00",
+      "uploaded_utc": "2026-12-04T19:48:54.027215+00:00"
+    },
+    "VNS Collection": {
+      "state": "drive_verified",
+      "run_id": "46688954077",
+      "snapshot_utc": "2026-12-01T16:32:19.542724+00:00",
+      "uploaded_utc": "2026-12-04T16:03:40.717799+00:00"
+    },
+    "Insignia": {
+      "state": "drive_verified",
+      "run_id": "46676158769",
+      "snapshot_utc": "2026-12-01T15:59:27.939891+00:00",
+      "uploaded_utc": "2026-12-04T16:41:49.271200+00:00"
+    },
+    "Lulusar": {
+      "state": "drive_verified",
+      "run_id": "46676158769",
+      "snapshot_utc": "2026-12-01T15:59:27.939891+00:00",
+      "uploaded_utc": "2026-12-04T19:42:48.769468+00:00"
+    },
+    "Gul Ahmed": {
+      "state": "pending",
+      "run_id": "46671158371",
+      "snapshot_utc": "2026-12-01T19:48:55.251408+00:00"
+    },
+    "Sapphire": {
+      "state": "failed",
+      "run_id": "46671158371",
+      "snapshot_utc": "2026-12-01T19:48:55.251408+00:00"
+    },
+    "So Komal": {
+      "state": "drive_verified",
+      "run_id": "46668072405",
+      "snapshot_utc": "2026-12-01T16:39:04.053183+00:00",
+      "uploaded_utc": "2026-12-04T16:35:35.540548+00:00"
+    },
+    "Mansab": {
+      "state": "drive_verified",
+      "run_id": "46668072405",
+      "snapshot_utc": "2026-12-01T16:39:04.053183+00:00",
+      "uploaded_utc": "2026-12-04T16:12:41.657793+00:00"
+    },
+    "Ndure": {
+      "state": "drive_verified",
+      "run_id": "46646873070",
+      "snapshot_utc": "2026-12-01T13:40:16.449920+00:00",
+      "uploaded_utc": "2026-12-04T16:34:52.832409+00:00"
+    },
+    "Astore Bags": {
+      "state": "drive_verified",
+      "run_id": "46646873070",
+      "snapshot_utc": "2026-12-01T13:40:16.449920+00:00",
+      "uploaded_utc": "2026-12-04T11:11:46.179423+00:00"
+    },
+    "Musk Al Mahal Pakistan": {
+      "state": "drive_verified",
+      "run_id": "46619611172",
+      "snapshot_utc": "2026-12-01T12:54:36.247342+00:00",
+      "uploaded_utc": "2026-12-04T16:33:47.369097+00:00"
+    },
+    "Pets Park": {
+      "state": "drive_verified",
+      "run_id": "46619606012",
+      "snapshot_utc": "2026-12-01T13:55:57.988768+00:00",
+      "uploaded_utc": "2026-12-04T16:29:43.677838+00:00"
+    },
+    "Tomatotes": {
+      "state": "drive_verified",
+      "run_id": "46619606012",
+      "snapshot_utc": "2026-12-01T13:55:57.988768+00:00",
+      "uploaded_utc": "2026-12-04T16:31:46.788451+00:00"
+    },
+    "Pehnawa Store": {
+      "state": "drive_verified",
+      "run_id": "46619601314",
+      "snapshot_utc": "2026-12-01T13:32:56.509170+00:00",
+      "uploaded_utc": "2026-12-04T16:26:54.201172+00:00"
+    },
+    "Shahi Jora": {
+      "state": "drive_verified",
+      "run_id": "46619601314",
+      "snapshot_utc": "2026-12-01T13:32:56.509170+00:00",
+      "uploaded_utc": "2026-12-04T16:28:47.145116+00:00"
+    },
+    "Miss Rose": {
+      "state": "drive_verified",
+      "uploaded_utc": "2026-12-04T09:55:54.385869+00:00"
+    },
+    "Rivaj UK": {
+      "state": "drive_verified",
+      "uploaded_utc": "2026-12-04T09:57:51.909098+00:00"
+    },
+    "Tawakkal Fabrics": {
+      "state": "drive_verified",
+      "uploaded_utc": "2026-12-04T09:58:41.072029+00:00"
+    },
+    "Elite Cosmetics": {
+      "state": "drive_verified",
+      "uploaded_utc": "2026-12-04T10:02:31.765820+00:00"
+    },
+    "The Hanger Pakistan": {
+      "state": "drive_verified",
+      "uploaded_utc": "2026-12-04T10:07:50.955010+00:00"
+    },
+    "Vince Care": {
+      "state": "drive_verified",
+      "uploaded_utc": "2026-12-04T10:00:41.026173+00:00"
+    },
+    "Islamabad Tea": {
+      "state": "drive_verified",
+      "uploaded_utc": "2026-12-04T10:11:33.669782+00:00"
+    },
+    "Seran": {
+      "state": "drive_verified",
+      "uploaded_utc": "2026-12-04T10:13:44.141524+00:00"
+    },
+    "Shop Modest": {
+      "state": "drive_verified",
+      "uploaded_utc": "2026-12-04T10:03:49.008585+00:00"
+    },
+    "Adam Cheese": {
+      "state": "drive_verified",
+      "uploaded_utc": "2026-12-04T10:20:45.957396+00:00"
+    },
+    "Farda Foods": {
+      "state": "drive_verified",
+      "uploaded_utc": "2026-12-04T10:18:49.782601+00:00"
+    },
+    "Hemani Herbals": {
+      "state": "drive_verified",
+      "uploaded_utc": "2026-12-04T10:27:41.823712+00:00"
+    },
+    "Nisa Naturals": {
+      "state": "drive_verified",
+      "uploaded_utc": "2026-12-04T10:24:45.940773+00:00"
+    },
+    "Cool and Cool": {
+      "state": "drive_verified",
+      "uploaded_utc": "2026-12-04T10:29:40.805656+00:00"
+    },
+    "Denim Leftover": {
+      "state": "drive_verified",
+      "uploaded_utc": "2026-12-04T10:28:33.196695+00:00"
+    },
+    "Saeed Ghani": {
+      "state": "drive_verified",
+      "uploaded_utc": "2026-12-04T10:26:49.588982+00:00"
+    },
+    "Skin Factor": {
+      "state": "drive_verified",
+      "uploaded_utc": "2026-12-04T10:59:51.075765+00:00"
+    },
+    "Zero Lifestyle": {
+      "state": "drive_verified",
+      "uploaded_utc": "2026-12-04T11:03:43.123631+00:00"
+    },
+    "Rawayat": {
+      "state": "drive_verified",
+      "uploaded_utc": "2026-12-04T16:38:29.847550+00:00"
+    },
+    "Junaid Jamshed": {
+      "state": "drive_verified",
+      "uploaded_utc": "2026-12-04T23:34:39.122216+00:00"
+    },
+    "Outfitters": {
+      "state": "drive_verified",
+      "uploaded_utc": "2026-12-04T11:00:44.490403+00:00"
+    },
+    "Stylo": {
+      "state": "drive_verified",
+      "uploaded_utc": "2026-12-05T00:13:46.440020+00:00"
+    },
+    "Aerosoft Studio": {
+      "state": "drive_verified",
+      "uploaded_utc": "2026-12-04T11:09:50.283501+00:00"
+    },
+    "Servis": {
+      "state": "drive_verified",
+      "uploaded_utc": "2026-12-04T11:10:42.129772+00:00"
+    },
+    "Bata": {
+      "state": "drive_verified",
+      "uploaded_utc": "2026-12-04T11:07:32.058182+00:00"
+    },
+    "Hello Maali": {
+      "state": "drive_verified",
+      "uploaded_utc": "2026-12-04T11:12:47.402625+00:00"
+    },
+    "Hilm Chapals": {
+      "state": "drive_verified",
+      "uploaded_utc": "2026-12-04T11:15:31.035492+00:00"
+    },
+    "Golden Rose": {
+      "state": "drive_verified",
+      "uploaded_utc": "2026-12-04T11:20:36.564091+00:00"
+    },
+    "Zyren": {
+      "state": "drive_verified",
+      "uploaded_utc": "2026-12-04T11:23:48.041820+00:00"
+    },
+    "Pyari Walls": {
+      "state": "drive_verified",
+      "uploaded_utc": "2026-12-04T11:26:53.969851+00:00"
+    },
+    "Prime Ticks": {
+      "state": "drive_verified",
+      "uploaded_utc": "2026-12-04T11:13:48.238532+00:00"
+    },
+    "Design by DAS": {
+      "state": "drive_verified",
+      "uploaded_utc": "2026-12-04T11:17:47.631754+00:00"
+    },
+    "Beechtree": {
+      "state": "drive_verified",
+      "uploaded_utc": "2026-12-04T11:31:33.028684+00:00"
+    },
+    "Hush Puppies": {
+      "state": "drive_verified",
+      "uploaded_utc": "2026-12-04T15:04:29.219622+00:00"
+    },
+    "Habitt": {
+      "state": "drive_verified",
+      "uploaded_utc": "2026-12-04T15:09:44.722890+00:00"
+    },
+    "Beyond East": {
+      "state": "drive_verified",
+      "uploaded_utc": "2026-12-04T15:11:33.399011+00:00"
+    },
+    "Breakout": {
+      "state": "drive_verified",
+      "uploaded_utc": "2026-12-04T11:32:46.900446+00:00"
+    },
+    "Dairy Dream": {
+      "state": "drive_verified",
+      "uploaded_utc": "2026-12-04T15:31:50.069867+00:00"
+    },
+    "The Glossy Quill": {
+      "state": "drive_verified",
+      "uploaded_utc": "2026-12-04T15:24:49.205449+00:00"
+    },
+    "Bin Fahad": {
+      "state": "drive_verified",
+      "uploaded_utc": "2026-12-04T15:29:46.745677+00:00"
+    },
+    "G7 Leather": {
+      "state": "drive_verified",
+      "uploaded_utc": "2026-12-04T15:27:45.578315+00:00"
+    },
+    "House of Tools": {
+      "state": "drive_verified",
+      "uploaded_utc": "2026-12-04T15:17:46.955506+00:00"
+    },
+    "Fresh Basket": {
+      "state": "drive_verified",
+      "uploaded_utc": "2026-12-04T15:22:44.881136+00:00"
+    },
+    "Paklap": {
+      "state": "drive_verified",
+      "uploaded_utc": "2026-12-04T15:19:44.649028+00:00"
+    },
+    "Babysaurus": {
+      "state": "drive_verified",
+      "uploaded_utc": "2026-12-04T15:33:37.985658+00:00"
+    },
+    "Alfateh Garments": {
+      "state": "drive_verified",
+      "uploaded_utc": "2026-12-04T16:05:51.700051+00:00"
+    },
+    "Rizen Watches": {
+      "state": "drive_verified",
+      "uploaded_utc": "2026-12-04T16:06:50.651110+00:00"
+    },
+    "Blackbeiger": {
+      "state": "drive_verified",
+      "uploaded_utc": "2026-12-04T16:08:29.768672+00:00"
+    },
+    "Afrozeh": {
+      "state": "drive_verified",
+      "uploaded_utc": "2026-12-04T16:08:53.237218+00:00"
+    },
+    "Rung Rez": {
+      "state": "drive_verified",
+      "uploaded_utc": "2026-12-04T16:11:47.173826+00:00"
+    },
+    "Essence": {
+      "state": "drive_verified",
+      "uploaded_utc": "2026-12-04T16:14:52.592109+00:00"
+    },
+    "Shoe Planet": {
+      "state": "drive_verified",
+      "uploaded_utc": "2026-12-04T16:16:47.678366+00:00"
+    },
+    "The Paper Worm": {
+      "state": "drive_verified",
+      "uploaded_utc": "2026-12-04T16:20:46.201547+00:00"
+    },
+    "Makeup Gallery": {
+      "state": "drive_verified",
+      "uploaded_utc": "2026-12-04T16:09:51.170299+00:00"
+    },
+    "ChotuApp Meat House": {
+      "state": "drive_verified",
+      "uploaded_utc": "2026-12-04T16:22:29.855835+00:00"
+    },
+    "Skin Deep International": {
+      "state": "drive_verified",
+      "uploaded_utc": "2026-12-04T16:25:51.379116+00:00"
+    },
+    "Bin Ilyas": {
+      "state": "drive_verified",
+      "uploaded_utc": "2026-12-04T16:25:31.973304+00:00"
+    },
+    "Scents N Secrets": {
+      "state": "drive_verified",
+      "uploaded_utc": "2026-12-04T16:23:47.326351+00:00"
+    }
+  },
+  "drive": {
+    "current_campaign": "fresh804-20261026-5d42fe35",
+    "fresh_verified_files": 87,
+    "audit_progress_utc": "2026-12-05T00:18:07.159198+00:00",
+    "sync_status": "pending_source_artifacts",
+    "sync_error": null,
+    "last_scan_utc": "2026-12-06T02:15:22.148014+00:00",
+    "held": {
+      "39450775009": [],
+      "39450778729": [],
+      "39450782519": [],
+      "39450786298": [],
+      "39450789858": [],
+      "39450793299": [],
+      "39450796831": [],
+      "39450802086": [],
+      "39450806726": [],
+      "39494289423": [],
+      "39494295410": [],
+      "39494348075": [],
+      "39529042706": [
+        {
+          "store": "Stylo",
+          "error": "Unconfirmed shop code; held for review"
+        }
+      ],
+      "39529095851": []
+    },
+    "verified_files": 93,
+    "original_uploads": {},
+    "verified_utc": "2026-10-21T06:41:31.265056+00:00",
+    "folders": {
+      "ChotuApp 20-10-2026 Fresh": 20,
+      "ChotuApp 19-10-2026 11-36AM": 93
+    },
+    "latest_move": [
+      {
+        "source": "ChotuApp 20-10-2026 Fresh",
+        "destination": "ChotuApp 19-10-2026 11-36AM",
+        "verified_files": [
+          "Adam Cheese.xlsx",
+          "Bonanza Satrangi.xlsx",
+          "Computer Zone.xlsx",
+          "Cool and Cool.xlsx",
+          "Denim Leftover.xlsx",
+          "Elite Cosmetics.xlsx",
+          "Farda Foods.xlsx",
+          "Hemani Herbals.xlsx",
+          "Islamabad Tea.xlsx",
+          "Miss Rose.xlsx",
+          "Nisa Naturals.xlsx",
+          "Rivaj UK.xlsx",
+          "Saeed Ghani.xlsx",
+          "Seran.xlsx",
+          "Shop Modest.xlsx",
+          "Skin Factor.xlsx",
+          "Tawakkal Fabrics.xlsx",
+          "The Hanger Pakistan.xlsx",
+          "Vince Care.xlsx",
+          "Zero Lifestyle.xlsx"
+        ],
+        "destination_file_count": 24,
+        "preserved_other_files": 4,
+        "verified_utc": "2026-10-20T18:41:53.309795+00:00",
+        "source_removed": [
+          "Adam Cheese.xlsx",
+          "Bonanza Satrangi.xlsx",
+          "Computer Zone.xlsx",
+          "Cool and Cool.xlsx",
+          "Denim Leftover.xlsx",
+          "Elite Cosmetics.xlsx",
+          "Farda Foods.xlsx",
+          "Hemani Herbals.xlsx",
+          "Islamabad Tea.xlsx",
+          "Miss Rose.xlsx",
+          "Nisa Naturals.xlsx",
+          "Rivaj UK.xlsx",
+          "Saeed Ghani.xlsx",
+          "Seran.xlsx",
+          "Shop Modest.xlsx",
+          "Skin Factor.xlsx",
+          "Tawakkal Fabrics.xlsx",
+          "The Hanger Pakistan.xlsx",
+          "Vince Care.xlsx",
+          "Zero Lifestyle.xlsx"
+        ]
+      }
+    ]
+  },
+  "khaadi_devices": [
+    {
+      "store": "Khaadi",
+      "execution": "Windows local",
+      "observed_utc": "2026-10-20T19:22:58.769213+00:00",
+      "worker_active": true,
+      "status": "unknown_stale_heartbeat",
+      "worker_updated": "2026-10-21 00:22:57",
+      "last_event": "KHAADI LISTING PROGRESS: 622/626 categories; 1382 distinct product URLs",
+      "error": "",
+      "progress_age_seconds": 1,
+      "report_age_seconds": 4000576,
+      "status_confirmed": false
+    }
+  ],
+  "phone_heartbeat": {
+    "status": "not_connected_or_no_report",
+    "status_confirmed": false,
+    "message": "No Android heartbeat received. Connect GitHub in app Settings and start or resume fetching."
+  },
+  "monitoring": {
+    "phone_heartbeat_seconds": 30,
+    "phone_stale_after_seconds": 180,
+    "cloud_schedule_minutes": 5,
+    "note": "Scheduled cloud checks can be delayed. Query local-run-status directly for latest phone heartbeat."
+  },
+  "fresh_completed": 31
 }
