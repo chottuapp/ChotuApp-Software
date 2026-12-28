@@ -1,36 +1,37 @@
 {
   "schema_version": 1,
-  "generated_utc": "2026-12-28T15:17:34.682744+00:00",
-  "run_id": "52294724499",
+  "generated_utc": "2026-12-28T15:17:56.308574+00:00",
+  "run_id": "52294657769",
   "attempt": "1",
   "source_commit": "9393f7576d323b0b33f79038212500f97e06f150",
   "status": "incomplete",
   "checkpoint_saved": true,
   "python": "3.12.16",
-  "elapsed_seconds": 9931.4,
+  "elapsed_seconds": 10211.4,
   "stores": [
     {
-      "name": "Sana Safinaz",
+      "name": "Rivaj UK",
       "status": "done",
       "review_required": true,
       "issue_codes": [
-        "HTTP_403",
         "HTTP_429",
-        "RATE_LIMIT"
+        "RATE_LIMIT",
+        "WEBSITE_CATEGORY_UNVERIFIED",
+        "WEBSITE_ORDER_UNVERIFIED"
       ],
       "software_revision": "42cf2af89ac2ed12",
-      "products": 869,
-      "variants": 2628,
+      "products": 258,
+      "variants": 840,
       "http_statuses": {
-        "200": 3039,
-        "429": 5
+        "200": 626,
+        "429": 1
       },
-      "network_seconds": 6916.4,
-      "max_response_seconds": 2.8,
-      "cache_events": 12072
+      "network_seconds": 1326.0,
+      "max_response_seconds": 2.6,
+      "cache_events": 793
     },
     {
-      "name": "Edenrobe",
+      "name": "Junaid Jamshed",
       "status": "source_paused",
       "review_required": false,
       "issue_codes": [
@@ -40,12 +41,12 @@
       ],
       "software_revision": "42cf2af89ac2ed12",
       "http_statuses": {
-        "200": 2622,
+        "200": 2746,
         "429": 4
       },
-      "network_seconds": 5882.7,
-      "max_response_seconds": 4.2,
-      "cache_events": 8171
+      "network_seconds": 5750.0,
+      "max_response_seconds": 2.9,
+      "cache_events": 8959
     }
   ]
 }
