@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
-  "generated_utc": "2026-12-28T14:40:56.528955+00:00",
-  "run_id": "52294711664",
+  "generated_utc": "2026-12-28T14:47:17.986704+00:00",
+  "run_id": "52294774271",
   "attempt": "1",
   "source_commit": "9393f7576d323b0b33f79038212500f97e06f150",
   "status": "complete",
   "checkpoint_saved": true,
   "python": "3.12.16",
-  "elapsed_seconds": 8014.1,
+  "elapsed_seconds": 1668.2,
   "stores": [
     {
-      "name": "Hello Maali",
+      "name": "Blackbeiger",
       "status": "done",
       "review_required": true,
       "issue_codes": [
@@ -19,34 +19,33 @@
         "WEBSITE_ORDER_UNVERIFIED"
       ],
       "software_revision": "42cf2af89ac2ed12",
-      "products": 198,
-      "variants": 614,
+      "products": 323,
+      "variants": 2290,
       "http_statuses": {
-        "200": 203,
-        "429": 1
+        "200": 338
       },
-      "network_seconds": 459.7,
-      "max_response_seconds": 20.0,
-      "cache_events": 512
+      "network_seconds": 735.0,
+      "max_response_seconds": 2.6,
+      "cache_events": 706
     },
     {
-      "name": "Prime Ticks",
+      "name": "Afrozeh",
       "status": "done",
       "review_required": true,
       "issue_codes": [
         "HTTP_429",
-        "RATE_LIMIT"
+        "RATE_LIMIT",
+        "WEBSITE_ORDER_UNVERIFIED"
       ],
       "software_revision": "42cf2af89ac2ed12",
-      "products": 1590,
-      "variants": 1590,
+      "products": 150,
+      "variants": 869,
       "http_statuses": {
-        "200": 1623,
-        "429": 2
+        "200": 209
       },
-      "network_seconds": 3630.9,
-      "max_response_seconds": 2.9,
-      "cache_events": 8223
+      "network_seconds": 432.1,
+      "max_response_seconds": 2.5,
+      "cache_events": 415
     }
   ]
 }
