@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "generated_utc": "2026-12-28T15:47:17.732613+00:00",
+  "run_id": "52294742967",
+  "attempt": "1",
+  "source_commit": "9393f7576d323b0b33f79038212500f97e06f150",
+  "status": "incomplete",
+  "checkpoint_saved": true,
+  "python": "3.12.16",
+  "elapsed_seconds": 9926.3,
+  "stores": [
+    {
+      "name": "Rios",
+      "status": "source_paused",
+      "review_required": false,
+      "issue_codes": [
+        "HTTP_429",
+        "RATE_LIMIT",
+        "WEBSITE_ORDER_UNVERIFIED"
+      ],
+      "software_revision": "42cf2af89ac2ed12",
+      "http_statuses": {
+        "200": 2929,
+        "429": 3
+      },
+      "network_seconds": 6354.5,
+      "max_response_seconds": 2.8,
+      "cache_events": 8145
+    },
+    {
+      "name": "Mala",
+      "status": "done",
+      "review_required": true,
+      "issue_codes": [
+        "HTTP_429",
+        "RATE_LIMIT"
+      ],
+      "software_revision": "42cf2af89ac2ed12",
+      "products": 80,
+      "variants": 244,
+      "http_statuses": {
+        "200": 129,
+        "429": 1
+      },
+      "network_seconds": 213.4,
+      "max_response_seconds": 2.5,
+      "cache_events": 204
+    }
+  ]
+}
