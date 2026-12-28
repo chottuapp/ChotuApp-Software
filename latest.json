@@ -1,53 +1,46 @@
 {
   "schema_version": 1,
-  "generated_utc": "2026-12-28T14:38:19.533465+00:00",
-  "run_id": "52294739366",
+  "generated_utc": "2026-12-28T14:45:12.843585+00:00",
+  "run_id": "52294785655",
   "attempt": "1",
   "source_commit": "9393f7576d323b0b33f79038212500f97e06f150",
-  "status": "complete",
+  "status": "incomplete",
   "checkpoint_saved": true,
   "python": "3.12.16",
-  "elapsed_seconds": 5828.6,
+  "elapsed_seconds": 359.5,
   "stores": [
     {
-      "name": "Habitt",
+      "name": "Bela",
       "status": "done",
       "review_required": true,
       "issue_codes": [
-        "HTTP_404",
         "HTTP_429",
         "RATE_LIMIT"
       ],
       "software_revision": "42cf2af89ac2ed12",
-      "products": 399,
-      "variants": 492,
+      "products": 80,
+      "variants": 91,
       "http_statuses": {
-        "200": 414,
-        "404": 2
+        "200": 89
       },
-      "network_seconds": 885.6,
+      "network_seconds": 145.8,
       "max_response_seconds": 2.5,
-      "cache_events": 913
+      "cache_events": 225
     },
     {
-      "name": "Beyond East",
-      "status": "done",
-      "review_required": true,
+      "name": "Taminzo",
+      "status": "failed",
+      "review_required": false,
       "issue_codes": [
-        "HTTP_429",
-        "RATE_LIMIT",
-        "WEBSITE_CATEGORY_UNVERIFIED"
+        "WEBSITE_ORDER_UNVERIFIED"
       ],
       "software_revision": "42cf2af89ac2ed12",
-      "products": 470,
-      "variants": 1608,
       "http_statuses": {
-        "200": 1843,
-        "429": 2
+        "200": 6
       },
-      "network_seconds": 4248.7,
-      "max_response_seconds": 2.7,
-      "cache_events": 4697
+      "network_seconds": 2.5,
+      "max_response_seconds": 1.5,
+      "cache_events": 0
     }
   ]
 }
