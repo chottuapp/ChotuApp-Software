@@ -1,48 +1,42 @@
 {
   "schema_version": 1,
-  "generated_utc": "2026-12-28T17:28:07.487179+00:00",
-  "run_id": "52294654277",
+  "generated_utc": "2026-12-28T17:28:40.769399+00:00",
+  "run_id": "52294697598",
   "attempt": "1",
   "source_commit": "9393f7576d323b0b33f79038212500f97e06f150",
   "status": "incomplete",
   "checkpoint_saved": true,
   "python": "3.12.16",
-  "elapsed_seconds": 18000.4,
+  "elapsed_seconds": 18001.0,
   "stores": [
     {
-      "name": "Miss Rose",
-      "status": "done",
-      "review_required": true,
-      "issue_codes": [
-        "HTTP_429",
-        "RATE_LIMIT",
-        "WEBSITE_CATEGORY_UNVERIFIED"
-      ],
-      "software_revision": "42cf2af89ac2ed12",
-      "products": 177,
-      "variants": 1832,
-      "http_statuses": {
-        "200": 734,
-        "429": 2
-      },
-      "network_seconds": 1572.2,
-      "max_response_seconds": 3.1,
-      "cache_events": 1667
-    },
-    {
-      "name": "Rawayat",
+      "name": "Bonanza Satrangi",
       "status": "pending",
       "review_required": false,
       "issue_codes": [
-        "HTTP_404"
+        "WEBSITE_ORDER_UNVERIFIED"
       ],
       "software_revision": "42cf2af89ac2ed12",
       "http_statuses": {
-        "200": 3676,
-        "404": 9
+        "200": 5470
       },
-      "network_seconds": 8543.1,
-      "max_response_seconds": 3.3,
+      "network_seconds": 13492.9,
+      "max_response_seconds": 7.0,
+      "cache_events": 0
+    },
+    {
+      "name": "Zellbury",
+      "status": "pending",
+      "review_required": false,
+      "issue_codes": [
+        "WEBSITE_ORDER_UNVERIFIED"
+      ],
+      "software_revision": "42cf2af89ac2ed12",
+      "http_statuses": {
+        "200": 7787
+      },
+      "network_seconds": 23230.9,
+      "max_response_seconds": 49.3,
       "cache_events": 0
     }
   ]
