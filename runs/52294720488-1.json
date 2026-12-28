@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "generated_utc": "2026-12-28T12:57:56.158405+00:00",
+  "run_id": "52294720488",
+  "attempt": "1",
+  "source_commit": "9393f7576d323b0b33f79038212500f97e06f150",
+  "status": "complete",
+  "checkpoint_saved": true,
+  "python": "3.12.16",
+  "elapsed_seconds": 1778.7,
+  "stores": [
+    {
+      "name": "Zyren",
+      "status": "done",
+      "review_required": true,
+      "issue_codes": [
+        "HTTP_429",
+        "RATE_LIMIT"
+      ],
+      "software_revision": "42cf2af89ac2ed12",
+      "products": 188,
+      "variants": 1294,
+      "http_statuses": {
+        "200": 223
+      },
+      "network_seconds": 422.5,
+      "max_response_seconds": 2.5,
+      "cache_events": 419
+    },
+    {
+      "name": "Pyari Walls",
+      "status": "done",
+      "review_required": true,
+      "issue_codes": [
+        "HTTP_429",
+        "RATE_LIMIT"
+      ],
+      "software_revision": "42cf2af89ac2ed12",
+      "products": 317,
+      "variants": 791,
+      "http_statuses": {
+        "200": 384,
+        "429": 1
+      },
+      "network_seconds": 818.1,
+      "max_response_seconds": 3.4,
+      "cache_events": 664
+    }
+  ]
+}
