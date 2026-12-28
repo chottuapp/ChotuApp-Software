@@ -1,49 +1,51 @@
 {
   "schema_version": 1,
-  "generated_utc": "2026-12-28T14:53:39.241680+00:00",
-  "run_id": "52294664546",
+  "generated_utc": "2026-12-28T14:57:31.259302+00:00",
+  "run_id": "52294661015",
   "attempt": "1",
   "source_commit": "9393f7576d323b0b33f79038212500f97e06f150",
-  "status": "complete",
+  "status": "incomplete",
   "checkpoint_saved": true,
   "python": "3.12.16",
-  "elapsed_seconds": 8756.0,
+  "elapsed_seconds": 9025.6,
   "stores": [
     {
-      "name": "Vince Care",
-      "status": "done",
-      "review_required": true,
-      "issue_codes": [],
-      "software_revision": "42cf2af89ac2ed12",
-      "products": 211,
-      "variants": 355,
-      "http_statuses": {
-        "200": 326
-      },
-      "network_seconds": 744.6,
-      "max_response_seconds": 3.4,
-      "cache_events": 422
-    },
-    {
-      "name": "Elite Cosmetics",
+      "name": "Tawakkal Fabrics",
       "status": "done",
       "review_required": true,
       "issue_codes": [
         "HTTP_429",
         "RATE_LIMIT",
-        "WEBSITE_CATEGORY_UNVERIFIED",
         "WEBSITE_ORDER_UNVERIFIED"
       ],
       "software_revision": "42cf2af89ac2ed12",
-      "products": 1570,
-      "variants": 2404,
+      "products": 1753,
+      "variants": 4294,
       "http_statuses": {
-        "200": 1841,
-        "429": 2
+        "200": 1933,
+        "429": 4
       },
-      "network_seconds": 3779.9,
-      "max_response_seconds": 2.6,
-      "cache_events": 8846
+      "network_seconds": 3951.6,
+      "max_response_seconds": 5.9,
+      "cache_events": 12676
+    },
+    {
+      "name": "Stylo",
+      "status": "source_paused",
+      "review_required": false,
+      "issue_codes": [
+        "HTTP_429",
+        "RATE_LIMIT",
+        "WEBSITE_ORDER_UNVERIFIED"
+      ],
+      "software_revision": "42cf2af89ac2ed12",
+      "http_statuses": {
+        "200": 1102,
+        "429": 6
+      },
+      "network_seconds": 1655.3,
+      "max_response_seconds": 3.4,
+      "cache_events": 5110
     }
   ]
 }
