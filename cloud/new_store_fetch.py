@@ -12,7 +12,7 @@ REPO='chottuapp/ChotuApp-Software'
 def validate(request):
  if not re.fullmatch(r'new\d{8}',request.get('request_id','')):raise ValueError('Dated request identity required')
  stores=request.get('stores',[])
- if not 1<=len(stores)<=20:raise ValueError('Bounded store list required')
+ if not 1<=len(stores)<=24:raise ValueError('Bounded store list required')
  from locked_store_rules import owner_paused
  confirmed=json.loads((ROOT/'cloud/confirmed-shop-codes.json').read_text())
  names=set();hosts=set();result=[]
