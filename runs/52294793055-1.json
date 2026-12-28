@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "generated_utc": "2026-12-28T19:48:22.894554+00:00",
+  "run_id": "52294793055",
+  "attempt": "1",
+  "source_commit": "9393f7576d323b0b33f79038212500f97e06f150",
+  "status": "incomplete",
+  "checkpoint_saved": true,
+  "python": "3.12.16",
+  "elapsed_seconds": 18000.6,
+  "stores": [
+    {
+      "name": "The Paper Worm",
+      "status": "done",
+      "review_required": true,
+      "issue_codes": [
+        "HTTP_429",
+        "RATE_LIMIT",
+        "WEBSITE_CATEGORY_UNVERIFIED"
+      ],
+      "software_revision": "42cf2af89ac2ed12",
+      "products": 267,
+      "variants": 720,
+      "http_statuses": {
+        "200": 377,
+        "429": 1
+      },
+      "network_seconds": 791.3,
+      "max_response_seconds": 3.9,
+      "cache_events": 568
+    },
+    {
+      "name": "ChotuApp Groceries",
+      "status": "pending",
+      "review_required": false,
+      "issue_codes": [
+        "SCHEMA_CHECK",
+        "WEBSITE_ORDER_UNVERIFIED"
+      ],
+      "software_revision": "42cf2af89ac2ed12",
+      "http_statuses": {
+        "200": 10777
+      },
+      "network_seconds": 4049.6,
+      "max_response_seconds": 50.8,
+      "cache_events": 0
+    }
+  ]
+}
