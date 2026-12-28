@@ -1,34 +1,36 @@
 {
   "schema_version": 1,
-  "generated_utc": "2026-12-28T16:01:22.701615+00:00",
-  "run_id": "52294807518",
+  "generated_utc": "2026-12-28T16:03:31.002761+00:00",
+  "run_id": "52294810906",
   "attempt": "1",
   "source_commit": "9393f7576d323b0b33f79038212500f97e06f150",
-  "status": "incomplete",
+  "status": "complete",
   "checkpoint_saved": true,
   "python": "3.12.16",
-  "elapsed_seconds": 3187.1,
+  "elapsed_seconds": 2994.0,
   "stores": [
     {
-      "name": "OrderNation",
-      "status": "source_paused",
-      "review_required": false,
+      "name": "Bin Ilyas",
+      "status": "done",
+      "review_required": true,
       "issue_codes": [
         "HTTP_429",
         "RATE_LIMIT",
-        "WEBSITE_ORDER_UNVERIFIED"
+        "WEBSITE_CATEGORY_UNVERIFIED"
       ],
       "software_revision": "42cf2af89ac2ed12",
+      "products": 210,
+      "variants": 429,
       "http_statuses": {
-        "200": 1102,
-        "429": 6
+        "200": 1018,
+        "429": 2
       },
-      "network_seconds": 2720.8,
-      "max_response_seconds": 3.0,
-      "cache_events": 5110
+      "network_seconds": 2298.9,
+      "max_response_seconds": 3.5,
+      "cache_events": 2183
     },
     {
-      "name": "Scents N Secrets",
+      "name": "Skin Deep International",
       "status": "done",
       "review_required": true,
       "issue_codes": [
@@ -36,15 +38,14 @@
         "RATE_LIMIT"
       ],
       "software_revision": "42cf2af89ac2ed12",
-      "products": 124,
-      "variants": 163,
+      "products": 32,
+      "variants": 59,
       "http_statuses": {
-        "200": 184,
-        "429": 1
+        "200": 86
       },
-      "network_seconds": 364.4,
-      "max_response_seconds": 2.5,
-      "cache_events": 297
+      "network_seconds": 103.9,
+      "max_response_seconds": 2.4,
+      "cache_events": 106
     }
   ]
 }
