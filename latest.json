@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
-  "generated_utc": "2026-12-28T13:11:25.303950+00:00",
-  "run_id": "52294668625",
+  "generated_utc": "2026-12-28T13:17:38.589377+00:00",
+  "run_id": "52294694335",
   "attempt": "1",
   "source_commit": "9393f7576d323b0b33f79038212500f97e06f150",
   "status": "complete",
   "checkpoint_saved": true,
   "python": "3.12.16",
-  "elapsed_seconds": 2637.7,
+  "elapsed_seconds": 3014.0,
   "stores": [
     {
-      "name": "Shop Modest",
+      "name": "Skin Factor",
       "status": "done",
       "review_required": true,
       "issue_codes": [
@@ -18,33 +18,31 @@
         "RATE_LIMIT"
       ],
       "software_revision": "42cf2af89ac2ed12",
-      "products": 133,
-      "variants": 931,
+      "products": 25,
+      "variants": 25,
       "http_statuses": {
-        "200": 202
+        "200": 79
       },
-      "network_seconds": 429.6,
-      "max_response_seconds": 6.9,
-      "cache_events": 393
+      "network_seconds": 92.5,
+      "max_response_seconds": 2.4,
+      "cache_events": 84
     },
     {
-      "name": "The Hanger Pakistan",
+      "name": "Outfitters",
       "status": "done",
       "review_required": true,
       "issue_codes": [
-        "HTTP_429",
-        "RATE_LIMIT"
+        "WEBSITE_ORDER_UNVERIFIED"
       ],
       "software_revision": "42cf2af89ac2ed12",
-      "products": 477,
-      "variants": 2083,
+      "products": 772,
+      "variants": 3651,
       "http_statuses": {
-        "200": 596,
-        "429": 2
+        "200": 790
       },
-      "network_seconds": 1285.7,
-      "max_response_seconds": 2.6,
-      "cache_events": 1940
+      "network_seconds": 1949.0,
+      "max_response_seconds": 20.6,
+      "cache_events": 1544
     }
   ]
 }
