@@ -1,39 +1,36 @@
 {
   "schema_version": 1,
-  "generated_utc": "2026-12-28T16:15:40.581624+00:00",
-  "run_id": "52294814495",
+  "generated_utc": "2026-12-28T16:30:51.816243+00:00",
+  "run_id": "52294818222",
   "attempt": "1",
   "source_commit": "9393f7576d323b0b33f79038212500f97e06f150",
   "status": "complete",
   "checkpoint_saved": true,
   "python": "3.12.16",
-  "elapsed_seconds": 3374.4,
+  "elapsed_seconds": 4247.3,
   "stores": [
     {
-      "name": "Pehnawa Store",
+      "name": "Pets Park",
       "status": "done",
       "review_required": true,
       "issue_codes": [
-        "HTTP_404",
         "HTTP_429",
         "RATE_LIMIT",
-        "WEBSITE_CATEGORY_UNVERIFIED",
-        "WEBSITE_ORDER_UNVERIFIED"
+        "WEBSITE_CATEGORY_UNVERIFIED"
       ],
       "software_revision": "42cf2af89ac2ed12",
-      "products": 634,
-      "variants": 984,
+      "products": 531,
+      "variants": 2533,
       "http_statuses": {
-        "200": 711,
-        "404": 3,
+        "200": 1169,
         "429": 2
       },
-      "network_seconds": 1547.3,
-      "max_response_seconds": 4.4,
-      "cache_events": 2139
+      "network_seconds": 2601.7,
+      "max_response_seconds": 3.6,
+      "cache_events": 4216
     },
     {
-      "name": "Shahi Jora",
+      "name": "Tomatotes",
       "status": "done",
       "review_required": true,
       "issue_codes": [
@@ -41,15 +38,14 @@
         "RATE_LIMIT"
       ],
       "software_revision": "42cf2af89ac2ed12",
-      "products": 182,
-      "variants": 182,
+      "products": 175,
+      "variants": 250,
       "http_statuses": {
-        "200": 204,
-        "429": 1
+        "200": 210
       },
-      "network_seconds": 413.7,
-      "max_response_seconds": 3.6,
-      "cache_events": 418
+      "network_seconds": 422.2,
+      "max_response_seconds": 3.7,
+      "cache_events": 438
     }
   ]
 }
