@@ -19,8 +19,8 @@ def validate(request):
  for raw in stores:
   site=validate_site(raw,resolve=False);host=urlsplit(site['url']).hostname.removeprefix('www.')
   if not site['url'].startswith('https://') or raw.get('shop_code') not in (None,'',confirmed.get(site['name'])):raise ValueError('HTTPS stores with pending or owner-confirmed shop codes only')
-  if request.get('shop_codes_pending_owner') is False and (not raw.get('shop_code') or raw['shop_code']!=confirmed.get(site['name'])):raise ValueError('Owner-confirmed shop code missing or conflicting')
   if site['name'] in names or host in hosts or owner_paused(site['name'],site['url']):raise ValueError('Duplicate or owner-paused source')
+  if request.get('shop_codes_pending_owner') is False and (not raw.get('shop_code') or raw['shop_code']!=confirmed.get(site['name'])):raise ValueError('Owner-confirmed shop code missing or conflicting')
   names.add(site['name']);hosts.add(host);result.append(site)
  return result
 
