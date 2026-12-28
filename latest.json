@@ -1,39 +1,43 @@
 {
   "schema_version": 1,
-  "generated_utc": "2026-12-28T19:21:08.973302+00:00",
-  "run_id": "52362137271",
+  "generated_utc": "2026-12-28T19:33:10.445186+00:00",
+  "run_id": "52346405749",
   "attempt": "1",
   "source_commit": "0459b5a2614d3d9d0a39538224cc8e92ccb3deb5",
   "status": "complete",
   "checkpoint_saved": true,
   "python": "3.12.16",
-  "elapsed_seconds": 1706.3,
+  "elapsed_seconds": 7764.6,
   "stores": [
     {
-      "name": "Toyzone",
+      "name": "So Komal",
       "status": "done",
       "review_required": true,
       "issue_codes": [
-        "WEBSITE_ORDER_UNVERIFIED"
+        "HTTP_404",
+        "HTTP_429",
+        "RATE_LIMIT"
       ],
       "software_revision": "42cf2af89ac2ed12",
-      "products": 3607,
-      "variants": 4005,
+      "products": 802,
+      "variants": 1254,
       "http_statuses": {
-        "200": 170
+        "404": 15,
+        "200": 3106,
+        "429": 3
       },
-      "network_seconds": 387.2,
-      "max_response_seconds": 2.5,
-      "cache_events": 14887
+      "network_seconds": 7352.8,
+      "max_response_seconds": 2.7,
+      "cache_events": 28022
     },
     {
-      "name": "VNS Collection",
+      "name": "Mansab",
       "status": "done",
       "review_required": true,
       "issue_codes": [],
       "software_revision": "42cf2af89ac2ed12",
-      "products": 654,
-      "variants": 1907,
+      "products": 69,
+      "variants": 164,
       "http_statuses": {},
       "network_seconds": 0,
       "max_response_seconds": 0,
