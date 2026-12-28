@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "generated_utc": "2026-12-28T16:07:35.815062+00:00",
+  "run_id": "52323336404",
+  "attempt": "1",
+  "source_commit": "0459b5a2614d3d9d0a39538224cc8e92ccb3deb5",
+  "status": "complete",
+  "checkpoint_saved": true,
+  "python": "3.12.16",
+  "elapsed_seconds": 753.7,
+  "stores": [
+    {
+      "name": "Ndure",
+      "status": "done",
+      "review_required": true,
+      "issue_codes": [
+        "HTTP_429",
+        "RATE_LIMIT",
+        "WEBSITE_ORDER_UNVERIFIED"
+      ],
+      "software_revision": "42cf2af89ac2ed12",
+      "products": 1869,
+      "variants": 12449,
+      "http_statuses": {
+        "200": 138,
+        "429": 1
+      },
+      "network_seconds": 367.8,
+      "max_response_seconds": 16.2,
+      "cache_events": 12401
+    },
+    {
+      "name": "Astore Bags",
+      "status": "done",
+      "review_required": true,
+      "issue_codes": [],
+      "software_revision": "42cf2af89ac2ed12",
+      "products": 227,
+      "variants": 241,
+      "http_statuses": {},
+      "network_seconds": 0,
+      "max_response_seconds": 0,
+      "cache_events": 0
+    }
+  ]
+}
