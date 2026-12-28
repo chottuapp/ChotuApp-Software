@@ -1,50 +1,45 @@
 {
   "schema_version": 1,
-  "generated_utc": "2026-12-28T18:00:10.066441+00:00",
-  "run_id": "52294735767",
+  "generated_utc": "2026-12-28T18:08:31.133857+00:00",
+  "run_id": "52294778039",
   "attempt": "1",
   "source_commit": "9393f7576d323b0b33f79038212500f97e06f150",
-  "status": "incomplete",
+  "status": "complete",
   "checkpoint_saved": true,
   "python": "3.12.16",
-  "elapsed_seconds": 18001.1,
+  "elapsed_seconds": 13137.2,
   "stores": [
     {
-      "name": "Saya",
-      "status": "pending",
-      "review_required": false,
+      "name": "Makeup Gallery",
+      "status": "done",
+      "review_required": true,
+      "issue_codes": [],
+      "software_revision": "42cf2af89ac2ed12",
+      "products": 1617,
+      "variants": 1981,
+      "http_statuses": {
+        "200": 3525
+      },
+      "network_seconds": 8617.4,
+      "max_response_seconds": 2.9,
+      "cache_events": 5084
+    },
+    {
+      "name": "Rung Rez",
+      "status": "done",
+      "review_required": true,
       "issue_codes": [
         "WEBSITE_ORDER_UNVERIFIED"
       ],
       "software_revision": "42cf2af89ac2ed12",
+      "products": 5,
+      "variants": 13,
       "http_statuses": {
-        "200": 4480
+        "200": 2
       },
-      "network_seconds": 10787.9,
-      "max_response_seconds": 2.9,
-      "cache_events": 0
-    },
-    {
-      "name": "Hush Puppies",
-      "status": "done",
-      "review_required": true,
-      "issue_codes": [
-        "HTTP_404",
-        "HTTP_429",
-        "RATE_LIMIT",
-        "WEBSITE_CATEGORY_UNVERIFIED"
-      ],
-      "software_revision": "42cf2af89ac2ed12",
-      "products": 239,
-      "variants": 3257,
-      "http_statuses": {
-        "200": 338,
-        "429": 1,
-        "404": 2
-      },
-      "network_seconds": 696.1,
-      "max_response_seconds": 2.5,
-      "cache_events": 624
+      "network_seconds": 2.0,
+      "max_response_seconds": 1.7,
+      "cache_events": 1
     }
   ]
 }
