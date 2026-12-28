@@ -1,49 +1,41 @@
 {
   "schema_version": 1,
-  "generated_utc": "2026-12-28T13:48:19.800366+00:00",
-  "run_id": "52294763835",
+  "generated_utc": "2026-12-28T13:49:23.717026+00:00",
+  "run_id": "52294760509",
   "attempt": "1",
   "source_commit": "9393f7576d323b0b33f79038212500f97e06f150",
-  "status": "complete",
+  "status": "incomplete",
   "checkpoint_saved": true,
   "python": "3.12.16",
-  "elapsed_seconds": 249.7,
+  "elapsed_seconds": 337.0,
   "stores": [
     {
-      "name": "Babysaurus",
+      "name": "Dairy Dream",
       "status": "done",
       "review_required": true,
-      "issue_codes": [
-        "HTTP_429",
-        "RATE_LIMIT"
-      ],
+      "issue_codes": [],
       "software_revision": "42cf2af89ac2ed12",
-      "products": 40,
-      "variants": 184,
+      "products": 8,
+      "variants": 29,
       "http_statuses": {
-        "200": 54
+        "200": 23
       },
-      "network_seconds": 63.0,
-      "max_response_seconds": 2.5,
-      "cache_events": 132
+      "network_seconds": 15.8,
+      "max_response_seconds": 1.6,
+      "cache_events": 16
     },
     {
-      "name": "Deflexxi",
-      "status": "done",
-      "review_required": true,
+      "name": "Nayab Fashion",
+      "status": "failed",
+      "review_required": false,
       "issue_codes": [
-        "HTTP_429",
-        "RATE_LIMIT"
+        "WEBSITE_ORDER_UNVERIFIED"
       ],
       "software_revision": "42cf2af89ac2ed12",
-      "products": 50,
-      "variants": 192,
-      "http_statuses": {
-        "200": 61
-      },
-      "network_seconds": 74.4,
-      "max_response_seconds": 2.5,
-      "cache_events": 165
+      "http_statuses": {},
+      "network_seconds": 0,
+      "max_response_seconds": 0,
+      "cache_events": 0
     }
   ]
 }
