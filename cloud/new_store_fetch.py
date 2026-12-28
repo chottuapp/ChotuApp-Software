@@ -9,7 +9,7 @@ from source_research import publish
 ROOT=Path(__file__).resolve().parents[1]
 REPO='chottuapp/ChotuApp-Software'
 
-def validate(request):
+def validate(request, *, skip_paused=False):
  if not re.fullmatch(r'new\d{8}',request.get('request_id','')):raise ValueError('Dated request identity required')
  stores=request.get('stores',[])
  if not 1<=len(stores)<=24:raise ValueError('Bounded store list required')
@@ -17,6 +17,7 @@ def validate(request):
  confirmed=json.loads((ROOT/'cloud/confirmed-shop-codes.json').read_text())
  names=set();hosts=set();result=[]
  for raw in stores:
+  if skip_paused and owner_paused(raw.get('name'),raw.get('url')):continue
   site=validate_site(raw,resolve=False);host=urlsplit(site['url']).hostname.removeprefix('www.')
   if not site['url'].startswith('https://') or raw.get('shop_code') not in (None,'',confirmed.get(site['name'])):raise ValueError('HTTPS stores with pending or owner-confirmed shop codes only')
   if site['name'] in names or host in hosts or owner_paused(site['name'],site['url']):raise ValueError('Duplicate or owner-paused source')
@@ -148,10 +149,10 @@ def main():
  import argparse
  parser=argparse.ArgumentParser()
  parser.add_argument("--request",type=Path,default=ROOT/"cloud/new-store-fetch-request.json")
- request=json.loads(parser.parse_args().request.read_text());stores=validate(request)
+ request=json.loads(parser.parse_args().request.read_text());stores=validate(request,skip_paused=True)
  if 'dispatch_stores' in request:
   names=request['dispatch_stores']
-  if not isinstance(names,list) or not names or len(set(names))!=len(names) or not set(names)<={site['name'] for site in stores}:raise ValueError('Dispatch requires unique registered additive stores')
+  if not isinstance(names,list) or not names or len(set(names))!=len(names) or not set(names)<={site['name'] for site in request['stores']}:raise ValueError('Dispatch requires unique registered additive stores')
   stores=[site for site in stores if site['name'] in names]
  report=dict(run_id=os.environ['GITHUB_RUN_ID'],request_id=request['request_id'],checked_utc=datetime.now(timezone.utc).isoformat(),shop_codes='Pending owner; blank in exports' if request.get('shop_codes_pending_owner',True) else 'Owner confirmed; applied by Rule804 delivery',stores=[],groups=[],status='checking')
  def save():

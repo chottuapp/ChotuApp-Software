@@ -26,7 +26,7 @@ class RequestedStoreTests(unittest.TestCase):
  def test_paired_plan_dispatches_only_requested_supported_stores(self):
   from locked_store_rules import owner_paused
   ready={s['name'] for s in self.request['stores'] if not owner_paused(s['name'],s['url'])};plan,_,_=dispatch_plan(self.request,[],ready)
-  self.assertEqual(len(plan),5);self.assertTrue(all(1<=len(g['stores'])<=2 for g in plan))
+  self.assertEqual(len(plan),4);self.assertTrue(all(1<=len(g['stores'])<=2 for g in plan))
   self.assertEqual({s['name'] for g in plan for s in g['stores']},ready)
  def test_active_original_lane_and_continuation_are_preserved(self):
   lane=next(k for k,v in self.request['existing_lanes'].items() if 'Limelight' in v)
@@ -101,31 +101,31 @@ class HomepageProviderTests(unittest.TestCase):
 class RequestedResumeTests(unittest.TestCase):
  setUp=RequestedStoreTests.setUp
  def fixtures(self):
-  lane='audit804-'+self.request['campaign_id']+'-'+self.request['refresh_generation']+'-'+self.request['request_id']+'-2-SE10058'
+  lane='audit804-'+self.request['campaign_id']+'-'+self.request['refresh_generation']+'-'+self.request['request_id']+'-1-SE10055'
   run=dict(id=123,event='workflow_dispatch',head_branch='main',head_repository=dict(full_name='chottuapp/ChotuApp-Software'),display_title='Cloud group '+lane,status='completed',conclusion='failure')
-  summary=dict(runner_group=lane,stores=[dict(name='Paklap')],status='incomplete',checkpoint='saved',stop_reason='source_failure',auto_continue_limit=48,continuation_index=0)
+  summary=dict(runner_group=lane,stores=[dict(name='Limelight')],status='incomplete',checkpoint='saved',stop_reason='source_failure',auto_continue_limit=48,continuation_index=0)
   return run,summary,[dict(name='chotuapp-checkpoint',expired=False)]
  def test_only_exact_failed_checkpoint_can_resume_once(self):
   from requested_stores import resume_allowed
   run,summary,artifacts=self.fixtures()
-  self.assertTrue(resume_allowed(self.request,'Paklap','123',[],run,summary,artifacts))
+  self.assertTrue(resume_allowed(self.request,'Limelight','123',[],run,summary,artifacts))
   runs=[dict(databaseId=124,displayTitle='Automatic continuation of 123',status='in_progress')]
-  self.assertFalse(resume_allowed(self.request,'Paklap','123',runs,run,summary,artifacts))
-  with self.assertRaises(ValueError):resume_allowed(self.request,'Paklap','123',[],run,summary,[])
+  self.assertFalse(resume_allowed(self.request,'Limelight','123',runs,run,summary,artifacts))
+  with self.assertRaises(ValueError):resume_allowed(self.request,'Limelight','123',[],run,summary,[])
   summary['stores']=[dict(name='Other Store')]
-  with self.assertRaises(ValueError):resume_allowed(self.request,'Paklap','123',[],run,summary,artifacts)
+  with self.assertRaises(ValueError):resume_allowed(self.request,'Limelight','123',[],run,summary,artifacts)
  def test_completed_leaf_resume_requires_verified_requested_ancestry(self):
   from requested_stores import resume_allowed
   root,summary,artifacts=self.fixtures();leaf=dict(root,id=124,display_title='Automatic continuation of 123')
   runs=[dict(databaseId=123,displayTitle=root['display_title'],status='completed'),dict(databaseId=124,displayTitle=leaf['display_title'],status='completed')]
-  self.assertTrue(resume_allowed(self.request,'Paklap','124',runs,leaf,summary,artifacts))
-  with self.assertRaises(ValueError):resume_allowed(self.request,'Paklap','124',[],leaf,summary,artifacts)
+  self.assertTrue(resume_allowed(self.request,'Limelight','124',runs,leaf,summary,artifacts))
+  with self.assertRaises(ValueError):resume_allowed(self.request,'Limelight','124',[],leaf,summary,artifacts)
   runs.append(dict(databaseId=125,displayTitle='Automatic continuation of 124',status='in_progress'))
-  self.assertFalse(resume_allowed(self.request,'Paklap','124',runs,leaf,summary,artifacts))
+  self.assertFalse(resume_allowed(self.request,'Limelight','124',runs,leaf,summary,artifacts))
  def test_success_manual_stop_and_active_parent_are_preserved(self):
   from requested_stores import resume_allowed
   run,summary,artifacts=self.fixtures()
-  for change in ({'status':'in_progress'},{'conclusion':'success'}):self.assertFalse(resume_allowed(self.request,'Paklap','123',[],dict(run,**change),summary,artifacts))
-  self.assertFalse(resume_allowed(self.request,'Paklap','123',[],run,dict(summary,stop_reason='stop_requested'),artifacts))
+  for change in ({'status':'in_progress'},{'conclusion':'success'}):self.assertFalse(resume_allowed(self.request,'Limelight','123',[],dict(run,**change),summary,artifacts))
+  self.assertFalse(resume_allowed(self.request,'Limelight','123',[],run,dict(summary,stop_reason='stop_requested'),artifacts))
 
 if __name__=='__main__':unittest.main()

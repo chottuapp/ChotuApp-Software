@@ -34,7 +34,7 @@ def campaign_sites(root,request):
  sites=selected_sites(registry,request)
  if request.get('include_pending_store_batch'):
   from new_store_fetch import validate
-  additive=validate(json.loads((root/'cloud/pending-store-fetch-request.json').read_text()))
+  additive=validate(json.loads((root/'cloud/pending-store-fetch-request.json').read_text()),skip_paused=True)
   if {site['name'] for site in registry}&{site['name'] for site in additive}:
    raise ValueError('Fresh and additive storefront registries overlap')
   sites.extend(additive)
