@@ -1,43 +1,46 @@
 {
   "schema_version": 1,
-  "generated_utc": "2026-12-28T14:34:41.308913+00:00",
-  "run_id": "52294687359",
+  "generated_utc": "2026-12-28T14:36:19.052956+00:00",
+  "run_id": "52294750023",
   "attempt": "1",
   "source_commit": "9393f7576d323b0b33f79038212500f97e06f150",
-  "status": "complete",
+  "status": "incomplete",
   "checkpoint_saved": true,
   "python": "3.12.16",
-  "elapsed_seconds": 7629.6,
+  "elapsed_seconds": 4690.6,
   "stores": [
     {
-      "name": "Saeed Ghani",
-      "status": "done",
-      "review_required": true,
-      "issue_codes": [],
+      "name": "Paklap",
+      "status": "failed",
+      "review_required": false,
+      "issue_codes": [
+        "HTTP_403",
+        "WEBSITE_ORDER_UNVERIFIED"
+      ],
       "software_revision": "42cf2af89ac2ed12",
-      "products": 397,
-      "variants": 565,
       "http_statuses": {
-        "200": 546
+        "403": 1
       },
-      "network_seconds": 1304.4,
-      "max_response_seconds": 2.7,
-      "cache_events": 902
+      "network_seconds": 0.1,
+      "max_response_seconds": 0.1,
+      "cache_events": 0
     },
     {
-      "name": "Hemani Herbals",
+      "name": "House of Tools",
       "status": "done",
       "review_required": true,
-      "issue_codes": [],
+      "issue_codes": [
+        "WEBSITE_ORDER_UNVERIFIED"
+      ],
       "software_revision": "42cf2af89ac2ed12",
-      "products": 986,
-      "variants": 986,
+      "products": 1220,
+      "variants": 1220,
       "http_statuses": {
-        "200": 1956
+        "200": 1239
       },
-      "network_seconds": 4673.6,
-      "max_response_seconds": 3.0,
-      "cache_events": 2824
+      "network_seconds": 1100.5,
+      "max_response_seconds": 5.8,
+      "cache_events": 0
     }
   ]
 }
