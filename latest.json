@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
-  "generated_utc": "2026-12-28T15:17:56.308574+00:00",
-  "run_id": "52294657769",
+  "generated_utc": "2026-12-28T15:19:16.732726+00:00",
+  "run_id": "52294728327",
   "attempt": "1",
   "source_commit": "9393f7576d323b0b33f79038212500f97e06f150",
-  "status": "incomplete",
+  "status": "complete",
   "checkpoint_saved": true,
   "python": "3.12.16",
-  "elapsed_seconds": 10211.4,
+  "elapsed_seconds": 9442.3,
   "stores": [
     {
-      "name": "Rivaj UK",
+      "name": "Beechtree",
       "status": "done",
       "review_required": true,
       "issue_codes": [
@@ -20,33 +20,36 @@
         "WEBSITE_ORDER_UNVERIFIED"
       ],
       "software_revision": "42cf2af89ac2ed12",
-      "products": 258,
-      "variants": 840,
+      "products": 753,
+      "variants": 3224,
       "http_statuses": {
-        "200": 626,
+        "200": 1511,
         "429": 1
       },
-      "network_seconds": 1326.0,
-      "max_response_seconds": 2.6,
-      "cache_events": 793
+      "network_seconds": 3424.6,
+      "max_response_seconds": 3.5,
+      "cache_events": 4743
     },
     {
-      "name": "Junaid Jamshed",
-      "status": "source_paused",
-      "review_required": false,
+      "name": "Breakout",
+      "status": "done",
+      "review_required": true,
       "issue_codes": [
         "HTTP_429",
         "RATE_LIMIT",
+        "WEBSITE_CATEGORY_UNVERIFIED",
         "WEBSITE_ORDER_UNVERIFIED"
       ],
       "software_revision": "42cf2af89ac2ed12",
+      "products": 1714,
+      "variants": 8976,
       "http_statuses": {
-        "200": 2746,
-        "429": 4
+        "200": 2002,
+        "429": 3
       },
-      "network_seconds": 5750.0,
-      "max_response_seconds": 2.9,
-      "cache_events": 8959
+      "network_seconds": 4369.4,
+      "max_response_seconds": 3.4,
+      "cache_events": 11704
     }
   ]
 }
