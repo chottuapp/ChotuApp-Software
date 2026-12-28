@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "generated_utc": "2026-12-28T22:31:54.452290+00:00",
+  "run_id": "52347809559",
+  "attempt": "1",
+  "source_commit": "0459b5a2614d3d9d0a39538224cc8e92ccb3deb5",
+  "status": "incomplete",
+  "checkpoint_saved": true,
+  "python": "3.12.16",
+  "elapsed_seconds": 18000.7,
+  "stores": [
+    {
+      "name": "Bonanza Satrangi",
+      "status": "done",
+      "review_required": true,
+      "issue_codes": [
+        "HTTP_503",
+        "WEBSITE_ORDER_UNVERIFIED"
+      ],
+      "software_revision": "42cf2af89ac2ed12",
+      "products": 1761,
+      "variants": 5176,
+      "http_statuses": {
+        "200": 5533
+      },
+      "network_seconds": 13824.6,
+      "max_response_seconds": 3.0,
+      "cache_events": 19914
+    },
+    {
+      "name": "Zellbury",
+      "status": "pending",
+      "review_required": false,
+      "issue_codes": [
+        "WEBSITE_ORDER_UNVERIFIED"
+      ],
+      "software_revision": "42cf2af89ac2ed12",
+      "http_statuses": {
+        "200": 9667
+      },
+      "network_seconds": 28390.5,
+      "max_response_seconds": 49.6,
+      "cache_events": 11917
+    }
+  ]
+}
