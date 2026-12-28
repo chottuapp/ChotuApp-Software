@@ -1,42 +1,48 @@
 {
   "schema_version": 1,
-  "generated_utc": "2026-12-28T17:27:38.708221+00:00",
-  "run_id": "52294683513",
+  "generated_utc": "2026-12-28T17:28:07.487179+00:00",
+  "run_id": "52294654277",
   "attempt": "1",
   "source_commit": "9393f7576d323b0b33f79038212500f97e06f150",
   "status": "incomplete",
   "checkpoint_saved": true,
   "python": "3.12.16",
-  "elapsed_seconds": 18000.5,
+  "elapsed_seconds": 18000.4,
   "stores": [
     {
-      "name": "Gul Ahmed",
+      "name": "Miss Rose",
+      "status": "done",
+      "review_required": true,
+      "issue_codes": [
+        "HTTP_429",
+        "RATE_LIMIT",
+        "WEBSITE_CATEGORY_UNVERIFIED"
+      ],
+      "software_revision": "42cf2af89ac2ed12",
+      "products": 177,
+      "variants": 1832,
+      "http_statuses": {
+        "200": 734,
+        "429": 2
+      },
+      "network_seconds": 1572.2,
+      "max_response_seconds": 3.1,
+      "cache_events": 1667
+    },
+    {
+      "name": "Rawayat",
       "status": "pending",
       "review_required": false,
       "issue_codes": [
-        "WEBSITE_ORDER_UNVERIFIED"
+        "HTTP_404"
       ],
       "software_revision": "42cf2af89ac2ed12",
       "http_statuses": {
-        "200": 3704
+        "200": 3676,
+        "404": 9
       },
-      "network_seconds": 8667.5,
-      "max_response_seconds": 3.0,
-      "cache_events": 0
-    },
-    {
-      "name": "Sapphire",
-      "status": "failed",
-      "review_required": false,
-      "issue_codes": [
-        "ADAPTER_ERROR"
-      ],
-      "software_revision": "42cf2af89ac2ed12",
-      "http_statuses": {
-        "200": 542
-      },
-      "network_seconds": 772.5,
-      "max_response_seconds": 2.1,
+      "network_seconds": 8543.1,
+      "max_response_seconds": 3.3,
       "cache_events": 0
     }
   ]
