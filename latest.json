@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
-  "generated_utc": "2026-12-28T12:30:58.481712+00:00",
-  "run_id": "52294676350",
+  "generated_utc": "2026-12-28T12:36:53.387882+00:00",
+  "run_id": "52294701195",
   "attempt": "1",
   "source_commit": "9393f7576d323b0b33f79038212500f97e06f150",
   "status": "complete",
   "checkpoint_saved": true,
   "python": "3.12.16",
-  "elapsed_seconds": 234.8,
+  "elapsed_seconds": 583.5,
   "stores": [
     {
-      "name": "Farda Foods",
+      "name": "Zero Lifestyle",
       "status": "done",
       "review_required": true,
       "issue_codes": [
@@ -18,34 +18,33 @@
         "RATE_LIMIT"
       ],
       "software_revision": "42cf2af89ac2ed12",
-      "products": 51,
-      "variants": 53,
+      "products": 65,
+      "variants": 271,
       "http_statuses": {
-        "200": 64,
-        "429": 1
+        "200": 136
       },
-      "network_seconds": 96.1,
-      "max_response_seconds": 5.4,
-      "cache_events": 161
+      "network_seconds": 241.4,
+      "max_response_seconds": 2.6,
+      "cache_events": 203
     },
     {
-      "name": "Adam Cheese",
+      "name": "Bata",
       "status": "done",
       "review_required": true,
       "issue_codes": [
         "HTTP_429",
-        "RATE_LIMIT"
+        "RATE_LIMIT",
+        "WEBSITE_ORDER_UNVERIFIED"
       ],
       "software_revision": "42cf2af89ac2ed12",
-      "products": 57,
-      "variants": 57,
+      "products": 109,
+      "variants": 600,
       "http_statuses": {
-        "200": 62,
-        "429": 1
+        "200": 138
       },
-      "network_seconds": 82.7,
+      "network_seconds": 252.7,
       "max_response_seconds": 2.5,
-      "cache_events": 175
+      "cache_events": 295
     }
   ]
 }
