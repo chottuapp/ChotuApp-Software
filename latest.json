@@ -1,12 +1,41 @@
 {
   "schema_version": 1,
-  "generated_utc": "2026-12-28T22:33:03.775672+00:00",
-  "run_id": "52399845586",
+  "generated_utc": "2026-12-28T23:03:43.304778+00:00",
+  "run_id": "52353309103",
   "attempt": "1",
-  "source_commit": "60986f41a696f66f7918329ab429b0ad37cd3014",
-  "status": "no_saved_state",
-  "checkpoint_saved": false,
+  "source_commit": "0459b5a2614d3d9d0a39538224cc8e92ccb3deb5",
+  "status": "incomplete",
+  "checkpoint_saved": true,
   "python": "3.12.16",
-  "elapsed_seconds": 0,
-  "stores": []
+  "elapsed_seconds": 18000.5,
+  "stores": [
+    {
+      "name": "Saya",
+      "status": "pending",
+      "review_required": false,
+      "issue_codes": [
+        "WEBSITE_ORDER_UNVERIFIED"
+      ],
+      "software_revision": "42cf2af89ac2ed12",
+      "http_statuses": {
+        "200": 6249
+      },
+      "network_seconds": 15454.9,
+      "max_response_seconds": 2.7,
+      "cache_events": 7195
+    },
+    {
+      "name": "Hush Puppies",
+      "status": "done",
+      "review_required": true,
+      "issue_codes": [],
+      "software_revision": "42cf2af89ac2ed12",
+      "products": 239,
+      "variants": 3257,
+      "http_statuses": {},
+      "network_seconds": 0,
+      "max_response_seconds": 0,
+      "cache_events": 0
+    }
+  ]
 }
