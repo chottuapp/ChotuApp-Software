@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "generated_utc": "2026-12-28T12:30:58.481712+00:00",
+  "run_id": "52294676350",
+  "attempt": "1",
+  "source_commit": "9393f7576d323b0b33f79038212500f97e06f150",
+  "status": "complete",
+  "checkpoint_saved": true,
+  "python": "3.12.16",
+  "elapsed_seconds": 234.8,
+  "stores": [
+    {
+      "name": "Farda Foods",
+      "status": "done",
+      "review_required": true,
+      "issue_codes": [
+        "HTTP_429",
+        "RATE_LIMIT"
+      ],
+      "software_revision": "42cf2af89ac2ed12",
+      "products": 51,
+      "variants": 53,
+      "http_statuses": {
+        "200": 64,
+        "429": 1
+      },
+      "network_seconds": 96.1,
+      "max_response_seconds": 5.4,
+      "cache_events": 161
+    },
+    {
+      "name": "Adam Cheese",
+      "status": "done",
+      "review_required": true,
+      "issue_codes": [
+        "HTTP_429",
+        "RATE_LIMIT"
+      ],
+      "software_revision": "42cf2af89ac2ed12",
+      "products": 57,
+      "variants": 57,
+      "http_statuses": {
+        "200": 62,
+        "429": 1
+      },
+      "network_seconds": 82.7,
+      "max_response_seconds": 2.5,
+      "cache_events": 175
+    }
+  ]
+}
