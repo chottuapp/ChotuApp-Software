@@ -1,16 +1,36 @@
 {
   "schema_version": 1,
-  "generated_utc": "2026-12-28T14:45:12.843585+00:00",
-  "run_id": "52294785655",
+  "generated_utc": "2026-12-28T14:40:56.528955+00:00",
+  "run_id": "52294711664",
   "attempt": "1",
   "source_commit": "9393f7576d323b0b33f79038212500f97e06f150",
-  "status": "incomplete",
+  "status": "complete",
   "checkpoint_saved": true,
   "python": "3.12.16",
-  "elapsed_seconds": 359.5,
+  "elapsed_seconds": 8014.1,
   "stores": [
     {
-      "name": "Bela",
+      "name": "Hello Maali",
+      "status": "done",
+      "review_required": true,
+      "issue_codes": [
+        "HTTP_429",
+        "RATE_LIMIT",
+        "WEBSITE_ORDER_UNVERIFIED"
+      ],
+      "software_revision": "42cf2af89ac2ed12",
+      "products": 198,
+      "variants": 614,
+      "http_statuses": {
+        "200": 203,
+        "429": 1
+      },
+      "network_seconds": 459.7,
+      "max_response_seconds": 20.0,
+      "cache_events": 512
+    },
+    {
+      "name": "Prime Ticks",
       "status": "done",
       "review_required": true,
       "issue_codes": [
@@ -18,29 +38,15 @@
         "RATE_LIMIT"
       ],
       "software_revision": "42cf2af89ac2ed12",
-      "products": 80,
-      "variants": 91,
+      "products": 1590,
+      "variants": 1590,
       "http_statuses": {
-        "200": 89
+        "200": 1623,
+        "429": 2
       },
-      "network_seconds": 145.8,
-      "max_response_seconds": 2.5,
-      "cache_events": 225
-    },
-    {
-      "name": "Taminzo",
-      "status": "failed",
-      "review_required": false,
-      "issue_codes": [
-        "WEBSITE_ORDER_UNVERIFIED"
-      ],
-      "software_revision": "42cf2af89ac2ed12",
-      "http_statuses": {
-        "200": 6
-      },
-      "network_seconds": 2.5,
-      "max_response_seconds": 1.5,
-      "cache_events": 0
+      "network_seconds": 3630.9,
+      "max_response_seconds": 2.9,
+      "cache_events": 8223
     }
   ]
 }
