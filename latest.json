@@ -1,45 +1,49 @@
 {
   "schema_version": 1,
-  "generated_utc": "2026-12-28T13:42:49.418143+00:00",
-  "run_id": "52294757277",
+  "generated_utc": "2026-12-28T13:48:19.800366+00:00",
+  "run_id": "52294763835",
   "attempt": "1",
   "source_commit": "9393f7576d323b0b33f79038212500f97e06f150",
   "status": "complete",
   "checkpoint_saved": true,
   "python": "3.12.16",
-  "elapsed_seconds": 21.5,
+  "elapsed_seconds": 249.7,
   "stores": [
     {
-      "name": "G7 Leather",
+      "name": "Babysaurus",
       "status": "done",
       "review_required": true,
       "issue_codes": [
-        "WEBSITE_ORDER_UNVERIFIED"
+        "HTTP_429",
+        "RATE_LIMIT"
       ],
       "software_revision": "42cf2af89ac2ed12",
-      "products": 7,
-      "variants": 49,
+      "products": 40,
+      "variants": 184,
       "http_statuses": {
-        "200": 16
+        "200": 54
       },
-      "network_seconds": 9.9,
-      "max_response_seconds": 1.5,
-      "cache_events": 0
+      "network_seconds": 63.0,
+      "max_response_seconds": 2.5,
+      "cache_events": 132
     },
     {
-      "name": "Bin Fahad",
+      "name": "Deflexxi",
       "status": "done",
       "review_required": true,
-      "issue_codes": [],
+      "issue_codes": [
+        "HTTP_429",
+        "RATE_LIMIT"
+      ],
       "software_revision": "42cf2af89ac2ed12",
-      "products": 28,
-      "variants": 73,
+      "products": 50,
+      "variants": 192,
       "http_statuses": {
-        "200": 33
+        "200": 61
       },
-      "network_seconds": 15.6,
-      "max_response_seconds": 2.2,
-      "cache_events": 56
+      "network_seconds": 74.4,
+      "max_response_seconds": 2.5,
+      "cache_events": 165
     }
   ]
 }
