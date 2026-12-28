@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "generated_utc": "2026-12-28T13:56:21.889073+00:00",
+  "run_id": "52294704589",
+  "attempt": "1",
+  "source_commit": "9393f7576d323b0b33f79038212500f97e06f150",
+  "status": "complete",
+  "checkpoint_saved": true,
+  "python": "3.12.16",
+  "elapsed_seconds": 5343.4,
+  "stores": [
+    {
+      "name": "Aerosoft Studio",
+      "status": "done",
+      "review_required": true,
+      "issue_codes": [
+        "HTTP_429",
+        "RATE_LIMIT"
+      ],
+      "software_revision": "42cf2af89ac2ed12",
+      "products": 223,
+      "variants": 1326,
+      "http_statuses": {
+        "200": 303,
+        "429": 1
+      },
+      "network_seconds": 644.3,
+      "max_response_seconds": 2.6,
+      "cache_events": 577
+    },
+    {
+      "name": "Servis",
+      "status": "done",
+      "review_required": true,
+      "issue_codes": [
+        "HTTP_429",
+        "RATE_LIMIT"
+      ],
+      "software_revision": "42cf2af89ac2ed12",
+      "products": 1005,
+      "variants": 5496,
+      "http_statuses": {
+        "200": 1078,
+        "429": 3
+      },
+      "network_seconds": 2386.0,
+      "max_response_seconds": 4.5,
+      "cache_events": 4553
+    }
+  ]
+}
