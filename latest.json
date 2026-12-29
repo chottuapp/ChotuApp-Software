@@ -1,6 +1,6 @@
 {
-  "run_id": "52452613020",
-  "checked_utc": "2026-12-29T04:57:19.970964+00:00",
+  "run_id": "52471694943",
+  "checked_utc": "2026-12-29T07:19:14.733479+00:00",
   "active_queued": 0,
   "runs": [
     {
@@ -11,41 +11,7 @@
       "updatedAt": "2026-12-29T02:00:44Z",
       "url": "https://github.com/chottuapp/ChotuApp-Software/actions/runs/52429473724",
       "lane": "audit804-fresh804-20261026-5d42fe35-refresh20261228-dda0f69b-3",
-      "snapshot_unavailable": true,
-      "failure_details": [
-        "fetch\tUNKNOWN STEP\t2026-12-29T02:00:19.5762297Z   File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/tests/test_magento_source.py\", line 105, in test_custom_addon_workbook_retains_prices_and_one_real_sku",
-        "fetch\tUNKNOWN STEP\t2026-12-29T02:00:19.5763725Z     export(g,BASE,'Paklap',Path(__file__).resolve().parents[1]/'importer-files/Chotu_Products_Import_Template_Discount_Tags.xlsx',lambda _:None,provider=PublicCatalog(g,BASE,lambda _:None))",
-        "fetch\tUNKNOWN STEP\t2026-12-29T02:00:19.5764947Z   File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/woocommerce_source_support.py\", line 246, in export",
-        "fetch\tUNKNOWN STEP\t2026-12-29T02:00:19.5766105Z     if owner_paused(name,base):raise ValueError('OWNER PAUSED: '+name+'; explicit owner instruction required to enable.')",
-        "fetch\tUNKNOWN STEP\t2026-12-29T02:00:19.5766830Z                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^",
-        "fetch\tUNKNOWN STEP\t2026-12-29T02:00:19.5767397Z ValueError: OWNER PAUSED: Paklap; explicit owner instruction required to enable.",
-        "fetch\tUNKNOWN STEP\t2026-12-29T02:00:19.5768060Z ",
-        "fetch\tUNKNOWN STEP\t2026-12-29T02:00:19.5768229Z ======================================================================",
-        "fetch\tUNKNOWN STEP\t2026-12-29T02:00:19.5772369Z   File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/tests/test_magento_source.py\", line 65, in test_real_workbook_export_uses_verified_detail_and_preserves_specifications",
-        "fetch\tUNKNOWN STEP\t2026-12-29T02:00:19.5774413Z     export(g,BASE,'Paklap',Path(__file__).resolve().parents[1]/'importer-files/Chotu_Products_Import_Template_Discount_Tags.xlsx',lambda _:None,provider=provider)",
-        "fetch\tUNKNOWN STEP\t2026-12-29T02:00:19.5775505Z   File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/woocommerce_source_support.py\", line 246, in export",
-        "fetch\tUNKNOWN STEP\t2026-12-29T02:00:19.5776347Z     if owner_paused(name,base):raise ValueError('OWNER PAUSED: '+name+'; explicit owner instruction required to enable.')",
-        "fetch\tUNKNOWN STEP\t2026-12-29T02:00:19.5776988Z                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^",
-        "fetch\tUNKNOWN STEP\t2026-12-29T02:00:19.5777602Z ValueError: OWNER PAUSED: Paklap; explicit owner instruction required to enable.",
-        "fetch\tUNKNOWN STEP\t2026-12-29T02:00:19.5778365Z ",
-        "fetch\tUNKNOWN STEP\t2026-12-29T02:00:19.5778504Z ======================================================================",
-        "fetch\tUNKNOWN STEP\t2026-12-29T02:00:19.5781555Z   File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/tests/test_magento_option_page.py\", line 65, in test_verified_options_reach_real_excel_without_invented_variant_skus",
-        "fetch\tUNKNOWN STEP\t2026-12-29T02:00:19.5782784Z     export(g,BASE,'Paklap',Path(__file__).resolve().parents[1]/'importer-files/Chotu_Products_Import_Template_Discount_Tags.xlsx',lambda _:None,provider=provider)",
-        "fetch\tUNKNOWN STEP\t2026-12-29T02:00:19.5783770Z   File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/woocommerce_source_support.py\", line 246, in export",
-        "fetch\tUNKNOWN STEP\t2026-12-29T02:00:19.5784616Z     if owner_paused(name,base):raise ValueError('OWNER PAUSED: '+name+'; explicit owner instruction required to enable.')",
-        "fetch\tUNKNOWN STEP\t2026-12-29T02:00:19.5785441Z                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^",
-        "fetch\tUNKNOWN STEP\t2026-12-29T02:00:19.5785967Z ValueError: OWNER PAUSED: Paklap; explicit owner instruction required to enable.",
-        "fetch\tUNKNOWN STEP\t2026-12-29T02:00:19.5786307Z ",
-        "fetch\tUNKNOWN STEP\t2026-12-29T02:00:19.5786468Z ----------------------------------------------------------------------",
-        "fetch\tUNKNOWN STEP\t2026-12-29T02:00:19.5786834Z Ran 238 tests in 5.514s",
-        "fetch\tUNKNOWN STEP\t2026-12-29T02:00:19.5786994Z ",
-        "fetch\tUNKNOWN STEP\t2026-12-29T02:00:19.5787094Z FAILED (errors=3)",
-        "fetch\tUNKNOWN STEP\t2026-12-29T02:00:19.5787525Z Submitted continuation 1/1 of 38970499270; checkpoint and progress guards remain enabled.",
-        "fetch\tUNKNOWN STEP\t2026-12-29T02:00:19.5788304Z Continuation already exists; duplicate dispatch skipped.",
-        "fetch\tUNKNOWN STEP\t2026-12-29T02:00:19.6357496Z ##[error]Process completed with exit code 1.",
-        "fetch\tUNKNOWN STEP\t2026-12-29T02:00:19.6472624Z ##[group]Run python cloud/diagnostics.py --data .cloud-data --output .cloud-data/diagnostics",
-        "fetch\tUNKNOWN STEP\t2026-12-29T02:00:19.6473356Z ^[[36;1mpython cloud/diagnostics.py --data .cloud-data --output .cloud-data/diagnostics^[[0m"
-      ]
+      "snapshot_pending": true
     },
     {
       "conclusion": "failure",
@@ -55,41 +21,7 @@
       "updatedAt": "2026-12-29T00:13:12Z",
       "url": "https://github.com/chottuapp/ChotuApp-Software/actions/runs/52414803575",
       "lane": "audit804-fresh804-20261026-5d42fe35-refresh20261228-dda0f69b-42",
-      "snapshot_unavailable": true,
-      "failure_details": [
-        "fetch\tUNKNOWN STEP\t2026-12-29T00:12:53.0473029Z   File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/tests/test_magento_source.py\", line 105, in test_custom_addon_workbook_retains_prices_and_one_real_sku",
-        "fetch\tUNKNOWN STEP\t2026-12-29T00:12:53.0475028Z     export(g,BASE,'Paklap',Path(__file__).resolve().parents[1]/'importer-files/Chotu_Products_Import_Template_Discount_Tags.xlsx',lambda _:None,provider=PublicCatalog(g,BASE,lambda _:None))",
-        "fetch\tUNKNOWN STEP\t2026-12-29T00:12:53.0476846Z   File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/woocommerce_source_support.py\", line 246, in export",
-        "fetch\tUNKNOWN STEP\t2026-12-29T00:12:53.0478562Z     if owner_paused(name,base):raise ValueError('OWNER PAUSED: '+name+'; explicit owner instruction required to enable.')",
-        "fetch\tUNKNOWN STEP\t2026-12-29T00:12:53.0479526Z                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^",
-        "fetch\tUNKNOWN STEP\t2026-12-29T00:12:53.0480477Z ValueError: OWNER PAUSED: Paklap; explicit owner instruction required to enable.",
-        "fetch\tUNKNOWN STEP\t2026-12-29T00:12:53.0481013Z ",
-        "fetch\tUNKNOWN STEP\t2026-12-29T00:12:53.0481269Z ======================================================================",
-        "fetch\tUNKNOWN STEP\t2026-12-29T00:12:53.0487480Z   File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/tests/test_magento_source.py\", line 65, in test_real_workbook_export_uses_verified_detail_and_preserves_specifications",
-        "fetch\tUNKNOWN STEP\t2026-12-29T00:12:53.0490430Z     export(g,BASE,'Paklap',Path(__file__).resolve().parents[1]/'importer-files/Chotu_Products_Import_Template_Discount_Tags.xlsx',lambda _:None,provider=provider)",
-        "fetch\tUNKNOWN STEP\t2026-12-29T00:12:53.0492775Z   File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/woocommerce_source_support.py\", line 246, in export",
-        "fetch\tUNKNOWN STEP\t2026-12-29T00:12:53.0494782Z     if owner_paused(name,base):raise ValueError('OWNER PAUSED: '+name+'; explicit owner instruction required to enable.')",
-        "fetch\tUNKNOWN STEP\t2026-12-29T00:12:53.0496449Z                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^",
-        "fetch\tUNKNOWN STEP\t2026-12-29T00:12:53.0497811Z ValueError: OWNER PAUSED: Paklap; explicit owner instruction required to enable.",
-        "fetch\tUNKNOWN STEP\t2026-12-29T00:12:53.0498646Z ",
-        "fetch\tUNKNOWN STEP\t2026-12-29T00:12:53.0498987Z ======================================================================",
-        "fetch\tUNKNOWN STEP\t2026-12-29T00:12:53.0506555Z   File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/tests/test_magento_option_page.py\", line 65, in test_verified_options_reach_real_excel_without_invented_variant_skus",
-        "fetch\tUNKNOWN STEP\t2026-12-29T00:12:53.0509459Z     export(g,BASE,'Paklap',Path(__file__).resolve().parents[1]/'importer-files/Chotu_Products_Import_Template_Discount_Tags.xlsx',lambda _:None,provider=provider)",
-        "fetch\tUNKNOWN STEP\t2026-12-29T00:12:53.0511880Z   File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/woocommerce_source_support.py\", line 246, in export",
-        "fetch\tUNKNOWN STEP\t2026-12-29T00:12:53.0514223Z     if owner_paused(name,base):raise ValueError('OWNER PAUSED: '+name+'; explicit owner instruction required to enable.')",
-        "fetch\tUNKNOWN STEP\t2026-12-29T00:12:53.0515908Z                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^",
-        "fetch\tUNKNOWN STEP\t2026-12-29T00:12:53.0517266Z ValueError: OWNER PAUSED: Paklap; explicit owner instruction required to enable.",
-        "fetch\tUNKNOWN STEP\t2026-12-29T00:12:53.0518126Z ",
-        "fetch\tUNKNOWN STEP\t2026-12-29T00:12:53.0518592Z ----------------------------------------------------------------------",
-        "fetch\tUNKNOWN STEP\t2026-12-29T00:12:53.0519573Z Ran 238 tests in 5.269s",
-        "fetch\tUNKNOWN STEP\t2026-12-29T00:12:53.0519992Z ",
-        "fetch\tUNKNOWN STEP\t2026-12-29T00:12:53.0520291Z FAILED (errors=3)",
-        "fetch\tUNKNOWN STEP\t2026-12-29T00:12:53.0521378Z Submitted continuation 1/1 of 38970499270; checkpoint and progress guards remain enabled.",
-        "fetch\tUNKNOWN STEP\t2026-12-29T00:12:53.0522666Z Continuation already exists; duplicate dispatch skipped.",
-        "fetch\tUNKNOWN STEP\t2026-12-29T00:12:53.1188287Z ##[error]Process completed with exit code 1.",
-        "fetch\tUNKNOWN STEP\t2026-12-29T00:12:53.1315043Z ##[group]Run python cloud/diagnostics.py --data .cloud-data --output .cloud-data/diagnostics",
-        "fetch\tUNKNOWN STEP\t2026-12-29T00:12:53.1315964Z ^[[36;1mpython cloud/diagnostics.py --data .cloud-data --output .cloud-data/diagnostics^[[0m"
-      ]
+      "snapshot_pending": true
     },
     {
       "conclusion": "failure",
@@ -99,41 +31,7 @@
       "updatedAt": "2026-12-29T00:10:58Z",
       "url": "https://github.com/chottuapp/ChotuApp-Software/actions/runs/52414475575",
       "lane": "audit804-fresh804-20261026-5d42fe35-refresh20261228-dda0f69b-41",
-      "snapshot_unavailable": true,
-      "failure_details": [
-        "fetch\tUNKNOWN STEP\t2026-12-29T00:10:37.8148041Z   File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/tests/test_magento_source.py\", line 105, in test_custom_addon_workbook_retains_prices_and_one_real_sku",
-        "fetch\tUNKNOWN STEP\t2026-12-29T00:10:37.8148755Z     export(g,BASE,'Paklap',Path(__file__).resolve().parents[1]/'importer-files/Chotu_Products_Import_Template_Discount_Tags.xlsx',lambda _:None,provider=PublicCatalog(g,BASE,lambda _:None))",
-        "fetch\tUNKNOWN STEP\t2026-12-29T00:10:37.8149432Z   File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/woocommerce_source_support.py\", line 246, in export",
-        "fetch\tUNKNOWN STEP\t2026-12-29T00:10:37.8150455Z     if owner_paused(name,base):raise ValueError('OWNER PAUSED: '+name+'; explicit owner instruction required to enable.')",
-        "fetch\tUNKNOWN STEP\t2026-12-29T00:10:37.8150817Z                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^",
-        "fetch\tUNKNOWN STEP\t2026-12-29T00:10:37.8151120Z ValueError: OWNER PAUSED: Paklap; explicit owner instruction required to enable.",
-        "fetch\tUNKNOWN STEP\t2026-12-29T00:10:37.8151323Z ",
-        "fetch\tUNKNOWN STEP\t2026-12-29T00:10:37.8151404Z ======================================================================",
-        "fetch\tUNKNOWN STEP\t2026-12-29T00:10:37.8153057Z   File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/tests/test_magento_source.py\", line 65, in test_real_workbook_export_uses_verified_detail_and_preserves_specifications",
-        "fetch\tUNKNOWN STEP\t2026-12-29T00:10:37.8153690Z     export(g,BASE,'Paklap',Path(__file__).resolve().parents[1]/'importer-files/Chotu_Products_Import_Template_Discount_Tags.xlsx',lambda _:None,provider=provider)",
-        "fetch\tUNKNOWN STEP\t2026-12-29T00:10:37.8154217Z   File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/woocommerce_source_support.py\", line 246, in export",
-        "fetch\tUNKNOWN STEP\t2026-12-29T00:10:37.8154662Z     if owner_paused(name,base):raise ValueError('OWNER PAUSED: '+name+'; explicit owner instruction required to enable.')",
-        "fetch\tUNKNOWN STEP\t2026-12-29T00:10:37.8155011Z                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^",
-        "fetch\tUNKNOWN STEP\t2026-12-29T00:10:37.8155361Z ValueError: OWNER PAUSED: Paklap; explicit owner instruction required to enable.",
-        "fetch\tUNKNOWN STEP\t2026-12-29T00:10:37.8155653Z ",
-        "fetch\tUNKNOWN STEP\t2026-12-29T00:10:37.8155771Z ======================================================================",
-        "fetch\tUNKNOWN STEP\t2026-12-29T00:10:37.8157830Z   File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/tests/test_magento_option_page.py\", line 65, in test_verified_options_reach_real_excel_without_invented_variant_skus",
-        "fetch\tUNKNOWN STEP\t2026-12-29T00:10:37.8158610Z     export(g,BASE,'Paklap',Path(__file__).resolve().parents[1]/'importer-files/Chotu_Products_Import_Template_Discount_Tags.xlsx',lambda _:None,provider=provider)",
-        "fetch\tUNKNOWN STEP\t2026-12-29T00:10:37.8159135Z   File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/woocommerce_source_support.py\", line 246, in export",
-        "fetch\tUNKNOWN STEP\t2026-12-29T00:10:37.8159577Z     if owner_paused(name,base):raise ValueError('OWNER PAUSED: '+name+'; explicit owner instruction required to enable.')",
-        "fetch\tUNKNOWN STEP\t2026-12-29T00:10:37.8160199Z                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^",
-        "fetch\tUNKNOWN STEP\t2026-12-29T00:10:37.8160494Z ValueError: OWNER PAUSED: Paklap; explicit owner instruction required to enable.",
-        "fetch\tUNKNOWN STEP\t2026-12-29T00:10:37.8160679Z ",
-        "fetch\tUNKNOWN STEP\t2026-12-29T00:10:37.8160772Z ----------------------------------------------------------------------",
-        "fetch\tUNKNOWN STEP\t2026-12-29T00:10:37.8160990Z Ran 238 tests in 4.899s",
-        "fetch\tUNKNOWN STEP\t2026-12-29T00:10:37.8161084Z ",
-        "fetch\tUNKNOWN STEP\t2026-12-29T00:10:37.8161148Z FAILED (errors=3)",
-        "fetch\tUNKNOWN STEP\t2026-12-29T00:10:37.8161407Z Submitted continuation 1/1 of 38970499270; checkpoint and progress guards remain enabled.",
-        "fetch\tUNKNOWN STEP\t2026-12-29T00:10:37.8161707Z Continuation already exists; duplicate dispatch skipped.",
-        "fetch\tUNKNOWN STEP\t2026-12-29T00:10:37.8852584Z ##[error]Process completed with exit code 1.",
-        "fetch\tUNKNOWN STEP\t2026-12-29T00:10:37.8922252Z ##[group]Run python cloud/diagnostics.py --data .cloud-data --output .cloud-data/diagnostics",
-        "fetch\tUNKNOWN STEP\t2026-12-29T00:10:37.8922644Z ^[[36;1mpython cloud/diagnostics.py --data .cloud-data --output .cloud-data/diagnostics^[[0m"
-      ]
+      "snapshot_pending": true
     },
     {
       "conclusion": "failure",
@@ -143,41 +41,7 @@
       "updatedAt": "2026-12-28T23:05:43Z",
       "url": "https://github.com/chottuapp/ChotuApp-Software/actions/runs/52404776872",
       "lane": "audit804-fresh804-20261026-5d42fe35-refresh20261228-dda0f69b-24",
-      "snapshot_unavailable": true,
-      "failure_details": [
-        "fetch\tUNKNOWN STEP\t2026-12-28T23:05:02.6466789Z   File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/tests/test_magento_source.py\", line 105, in test_custom_addon_workbook_retains_prices_and_one_real_sku",
-        "fetch\tUNKNOWN STEP\t2026-12-28T23:05:02.6468901Z     export(g,BASE,'Paklap',Path(__file__).resolve().parents[1]/'importer-files/Chotu_Products_Import_Template_Discount_Tags.xlsx',lambda _:None,provider=PublicCatalog(g,BASE,lambda _:None))",
-        "fetch\tUNKNOWN STEP\t2026-12-28T23:05:02.6470671Z   File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/woocommerce_source_support.py\", line 246, in export",
-        "fetch\tUNKNOWN STEP\t2026-12-28T23:05:02.6472308Z     if owner_paused(name,base):raise ValueError('OWNER PAUSED: '+name+'; explicit owner instruction required to enable.')",
-        "fetch\tUNKNOWN STEP\t2026-12-28T23:05:02.6473389Z                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^",
-        "fetch\tUNKNOWN STEP\t2026-12-28T23:05:02.6474273Z ValueError: OWNER PAUSED: Paklap; explicit owner instruction required to enable.",
-        "fetch\tUNKNOWN STEP\t2026-12-28T23:05:02.6475048Z ",
-        "fetch\tUNKNOWN STEP\t2026-12-28T23:05:02.6475268Z ======================================================================",
-        "fetch\tUNKNOWN STEP\t2026-12-28T23:05:02.6480243Z   File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/tests/test_magento_source.py\", line 65, in test_real_workbook_export_uses_verified_detail_and_preserves_specifications",
-        "fetch\tUNKNOWN STEP\t2026-12-28T23:05:02.6482135Z     export(g,BASE,'Paklap',Path(__file__).resolve().parents[1]/'importer-files/Chotu_Products_Import_Template_Discount_Tags.xlsx',lambda _:None,provider=provider)",
-        "fetch\tUNKNOWN STEP\t2026-12-28T23:05:02.6483677Z   File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/woocommerce_source_support.py\", line 246, in export",
-        "fetch\tUNKNOWN STEP\t2026-12-28T23:05:02.6485191Z     if owner_paused(name,base):raise ValueError('OWNER PAUSED: '+name+'; explicit owner instruction required to enable.')",
-        "fetch\tUNKNOWN STEP\t2026-12-28T23:05:02.6486163Z                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^",
-        "fetch\tUNKNOWN STEP\t2026-12-28T23:05:02.6486978Z ValueError: OWNER PAUSED: Paklap; explicit owner instruction required to enable.",
-        "fetch\tUNKNOWN STEP\t2026-12-28T23:05:02.6487507Z ",
-        "fetch\tUNKNOWN STEP\t2026-12-28T23:05:02.6487712Z ======================================================================",
-        "fetch\tUNKNOWN STEP\t2026-12-28T23:05:02.6492299Z   File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/tests/test_magento_option_page.py\", line 65, in test_verified_options_reach_real_excel_without_invented_variant_skus",
-        "fetch\tUNKNOWN STEP\t2026-12-28T23:05:02.6494104Z     export(g,BASE,'Paklap',Path(__file__).resolve().parents[1]/'importer-files/Chotu_Products_Import_Template_Discount_Tags.xlsx',lambda _:None,provider=provider)",
-        "fetch\tUNKNOWN STEP\t2026-12-28T23:05:02.6495791Z   File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/woocommerce_source_support.py\", line 246, in export",
-        "fetch\tUNKNOWN STEP\t2026-12-28T23:05:02.6497060Z     if owner_paused(name,base):raise ValueError('OWNER PAUSED: '+name+'; explicit owner instruction required to enable.')",
-        "fetch\tUNKNOWN STEP\t2026-12-28T23:05:02.6498344Z                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^",
-        "fetch\tUNKNOWN STEP\t2026-12-28T23:05:02.6499161Z ValueError: OWNER PAUSED: Paklap; explicit owner instruction required to enable.",
-        "fetch\tUNKNOWN STEP\t2026-12-28T23:05:02.6499663Z ",
-        "fetch\tUNKNOWN STEP\t2026-12-28T23:05:02.6499898Z ----------------------------------------------------------------------",
-        "fetch\tUNKNOWN STEP\t2026-12-28T23:05:02.6500444Z Ran 238 tests in 5.271s",
-        "fetch\tUNKNOWN STEP\t2026-12-28T23:05:02.6500667Z ",
-        "fetch\tUNKNOWN STEP\t2026-12-28T23:05:02.6500817Z FAILED (errors=3)",
-        "fetch\tUNKNOWN STEP\t2026-12-28T23:05:02.6501432Z Submitted continuation 1/1 of 38970499270; checkpoint and progress guards remain enabled.",
-        "fetch\tUNKNOWN STEP\t2026-12-28T23:05:02.6502191Z Continuation already exists; duplicate dispatch skipped.",
-        "fetch\tUNKNOWN STEP\t2026-12-28T23:05:02.7110133Z ##[error]Process completed with exit code 1.",
-        "fetch\tUNKNOWN STEP\t2026-12-28T23:05:02.7229801Z ##[group]Run python cloud/diagnostics.py --data .cloud-data --output .cloud-data/diagnostics",
-        "fetch\tUNKNOWN STEP\t2026-12-28T23:05:02.7230599Z ^[[36;1mpython cloud/diagnostics.py --data .cloud-data --output .cloud-data/diagnostics^[[0m"
-      ]
+      "snapshot_pending": true
     },
     {
       "conclusion": "failure",
@@ -187,41 +51,7 @@
       "updatedAt": "2026-12-28T22:33:47Z",
       "url": "https://github.com/chottuapp/ChotuApp-Software/actions/runs/52399845586",
       "lane": "audit804-fresh804-20261026-5d42fe35-refresh20261228-dda0f69b-13",
-      "snapshot_unavailable": true,
-      "failure_details": [
-        "fetch\tUNKNOWN STEP\t2026-12-28T22:33:03.6535969Z   File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/tests/test_magento_source.py\", line 105, in test_custom_addon_workbook_retains_prices_and_one_real_sku",
-        "fetch\tUNKNOWN STEP\t2026-12-28T22:33:03.6538112Z     export(g,BASE,'Paklap',Path(__file__).resolve().parents[1]/'importer-files/Chotu_Products_Import_Template_Discount_Tags.xlsx',lambda _:None,provider=PublicCatalog(g,BASE,lambda _:None))",
-        "fetch\tUNKNOWN STEP\t2026-12-28T22:33:03.6539931Z   File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/woocommerce_source_support.py\", line 246, in export",
-        "fetch\tUNKNOWN STEP\t2026-12-28T22:33:03.6541609Z     if owner_paused(name,base):raise ValueError('OWNER PAUSED: '+name+'; explicit owner instruction required to enable.')",
-        "fetch\tUNKNOWN STEP\t2026-12-28T22:33:03.6542715Z                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^",
-        "fetch\tUNKNOWN STEP\t2026-12-28T22:33:03.6543620Z ValueError: OWNER PAUSED: Paklap; explicit owner instruction required to enable.",
-        "fetch\tUNKNOWN STEP\t2026-12-28T22:33:03.6544274Z ",
-        "fetch\tUNKNOWN STEP\t2026-12-28T22:33:03.6544762Z ======================================================================",
-        "fetch\tUNKNOWN STEP\t2026-12-28T22:33:03.6549476Z   File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/tests/test_magento_source.py\", line 65, in test_real_workbook_export_uses_verified_detail_and_preserves_specifications",
-        "fetch\tUNKNOWN STEP\t2026-12-28T22:33:03.6551393Z     export(g,BASE,'Paklap',Path(__file__).resolve().parents[1]/'importer-files/Chotu_Products_Import_Template_Discount_Tags.xlsx',lambda _:None,provider=provider)",
-        "fetch\tUNKNOWN STEP\t2026-12-28T22:33:03.6553043Z   File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/woocommerce_source_support.py\", line 246, in export",
-        "fetch\tUNKNOWN STEP\t2026-12-28T22:33:03.6554653Z     if owner_paused(name,base):raise ValueError('OWNER PAUSED: '+name+'; explicit owner instruction required to enable.')",
-        "fetch\tUNKNOWN STEP\t2026-12-28T22:33:03.6555681Z                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^",
-        "fetch\tUNKNOWN STEP\t2026-12-28T22:33:03.6556496Z ValueError: OWNER PAUSED: Paklap; explicit owner instruction required to enable.",
-        "fetch\tUNKNOWN STEP\t2026-12-28T22:33:03.6557027Z ",
-        "fetch\tUNKNOWN STEP\t2026-12-28T22:33:03.6557229Z ======================================================================",
-        "fetch\tUNKNOWN STEP\t2026-12-28T22:33:03.6562027Z   File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/tests/test_magento_option_page.py\", line 65, in test_verified_options_reach_real_excel_without_invented_variant_skus",
-        "fetch\tUNKNOWN STEP\t2026-12-28T22:33:03.6563910Z     export(g,BASE,'Paklap',Path(__file__).resolve().parents[1]/'importer-files/Chotu_Products_Import_Template_Discount_Tags.xlsx',lambda _:None,provider=provider)",
-        "fetch\tUNKNOWN STEP\t2026-12-28T22:33:03.6565603Z   File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/woocommerce_source_support.py\", line 246, in export",
-        "fetch\tUNKNOWN STEP\t2026-12-28T22:33:03.6566894Z     if owner_paused(name,base):raise ValueError('OWNER PAUSED: '+name+'; explicit owner instruction required to enable.')",
-        "fetch\tUNKNOWN STEP\t2026-12-28T22:33:03.6568142Z                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^",
-        "fetch\tUNKNOWN STEP\t2026-12-28T22:33:03.6568966Z ValueError: OWNER PAUSED: Paklap; explicit owner instruction required to enable.",
-        "fetch\tUNKNOWN STEP\t2026-12-28T22:33:03.6569492Z ",
-        "fetch\tUNKNOWN STEP\t2026-12-28T22:33:03.6569732Z ----------------------------------------------------------------------",
-        "fetch\tUNKNOWN STEP\t2026-12-28T22:33:03.6570298Z Ran 238 tests in 5.752s",
-        "fetch\tUNKNOWN STEP\t2026-12-28T22:33:03.6570528Z ",
-        "fetch\tUNKNOWN STEP\t2026-12-28T22:33:03.6570673Z FAILED (errors=3)",
-        "fetch\tUNKNOWN STEP\t2026-12-28T22:33:03.6571330Z Submitted continuation 1/1 of 38970499270; checkpoint and progress guards remain enabled.",
-        "fetch\tUNKNOWN STEP\t2026-12-28T22:33:03.6572147Z Continuation already exists; duplicate dispatch skipped.",
-        "fetch\tUNKNOWN STEP\t2026-12-28T22:33:03.7177325Z ##[error]Process completed with exit code 1.",
-        "fetch\tUNKNOWN STEP\t2026-12-28T22:33:03.7288659Z ##[group]Run python cloud/diagnostics.py --data .cloud-data --output .cloud-data/diagnostics",
-        "fetch\tUNKNOWN STEP\t2026-12-28T22:33:03.7289364Z ^[[36;1mpython cloud/diagnostics.py --data .cloud-data --output .cloud-data/diagnostics^[[0m"
-      ]
+      "snapshot_pending": true
     },
     {
       "conclusion": "failure",
@@ -231,41 +61,7 @@
       "updatedAt": "2026-12-28T22:31:42Z",
       "url": "https://github.com/chottuapp/ChotuApp-Software/actions/runs/52399523187",
       "lane": "audit804-fresh804-20261026-5d42fe35-refresh20261228-dda0f69b-9",
-      "snapshot_unavailable": true,
-      "failure_details": [
-        "fetch\tUNKNOWN STEP\t2026-12-28T22:31:15.2554150Z   File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/tests/test_magento_source.py\", line 105, in test_custom_addon_workbook_retains_prices_and_one_real_sku",
-        "fetch\tUNKNOWN STEP\t2026-12-28T22:31:15.2555703Z     export(g,BASE,'Paklap',Path(__file__).resolve().parents[1]/'importer-files/Chotu_Products_Import_Template_Discount_Tags.xlsx',lambda _:None,provider=PublicCatalog(g,BASE,lambda _:None))",
-        "fetch\tUNKNOWN STEP\t2026-12-28T22:31:15.2556975Z   File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/woocommerce_source_support.py\", line 246, in export",
-        "fetch\tUNKNOWN STEP\t2026-12-28T22:31:15.2558414Z     if owner_paused(name,base):raise ValueError('OWNER PAUSED: '+name+'; explicit owner instruction required to enable.')",
-        "fetch\tUNKNOWN STEP\t2026-12-28T22:31:15.2559262Z                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^",
-        "fetch\tUNKNOWN STEP\t2026-12-28T22:31:15.2559967Z ValueError: OWNER PAUSED: Paklap; explicit owner instruction required to enable.",
-        "fetch\tUNKNOWN STEP\t2026-12-28T22:31:15.2560427Z ",
-        "fetch\tUNKNOWN STEP\t2026-12-28T22:31:15.2560603Z ======================================================================",
-        "fetch\tUNKNOWN STEP\t2026-12-28T22:31:15.2564207Z   File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/tests/test_magento_source.py\", line 65, in test_real_workbook_export_uses_verified_detail_and_preserves_specifications",
-        "fetch\tUNKNOWN STEP\t2026-12-28T22:31:15.2565626Z     export(g,BASE,'Paklap',Path(__file__).resolve().parents[1]/'importer-files/Chotu_Products_Import_Template_Discount_Tags.xlsx',lambda _:None,provider=provider)",
-        "fetch\tUNKNOWN STEP\t2026-12-28T22:31:15.2566759Z   File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/woocommerce_source_support.py\", line 246, in export",
-        "fetch\tUNKNOWN STEP\t2026-12-28T22:31:15.2567688Z     if owner_paused(name,base):raise ValueError('OWNER PAUSED: '+name+'; explicit owner instruction required to enable.')",
-        "fetch\tUNKNOWN STEP\t2026-12-28T22:31:15.2568622Z                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^",
-        "fetch\tUNKNOWN STEP\t2026-12-28T22:31:15.2569290Z ValueError: OWNER PAUSED: Paklap; explicit owner instruction required to enable.",
-        "fetch\tUNKNOWN STEP\t2026-12-28T22:31:15.2569687Z ",
-        "fetch\tUNKNOWN STEP\t2026-12-28T22:31:15.2569834Z ======================================================================",
-        "fetch\tUNKNOWN STEP\t2026-12-28T22:31:15.2573386Z   File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/tests/test_magento_option_page.py\", line 65, in test_verified_options_reach_real_excel_without_invented_variant_skus",
-        "fetch\tUNKNOWN STEP\t2026-12-28T22:31:15.2574998Z     export(g,BASE,'Paklap',Path(__file__).resolve().parents[1]/'importer-files/Chotu_Products_Import_Template_Discount_Tags.xlsx',lambda _:None,provider=provider)",
-        "fetch\tUNKNOWN STEP\t2026-12-28T22:31:15.2576141Z   File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/woocommerce_source_support.py\", line 246, in export",
-        "fetch\tUNKNOWN STEP\t2026-12-28T22:31:15.2577080Z     if owner_paused(name,base):raise ValueError('OWNER PAUSED: '+name+'; explicit owner instruction required to enable.')",
-        "fetch\tUNKNOWN STEP\t2026-12-28T22:31:15.2577935Z                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^",
-        "fetch\tUNKNOWN STEP\t2026-12-28T22:31:15.2578543Z ValueError: OWNER PAUSED: Paklap; explicit owner instruction required to enable.",
-        "fetch\tUNKNOWN STEP\t2026-12-28T22:31:15.2578951Z ",
-        "fetch\tUNKNOWN STEP\t2026-12-28T22:31:15.2579141Z ----------------------------------------------------------------------",
-        "fetch\tUNKNOWN STEP\t2026-12-28T22:31:15.2579573Z Ran 238 tests in 6.396s",
-        "fetch\tUNKNOWN STEP\t2026-12-28T22:31:15.2579751Z ",
-        "fetch\tUNKNOWN STEP\t2026-12-28T22:31:15.2579869Z FAILED (errors=3)",
-        "fetch\tUNKNOWN STEP\t2026-12-28T22:31:15.2580380Z Submitted continuation 1/1 of 38970499270; checkpoint and progress guards remain enabled.",
-        "fetch\tUNKNOWN STEP\t2026-12-28T22:31:15.2580993Z Continuation already exists; duplicate dispatch skipped.",
-        "fetch\tUNKNOWN STEP\t2026-12-28T22:31:15.3322200Z ##[error]Process completed with exit code 1.",
-        "fetch\tUNKNOWN STEP\t2026-12-28T22:31:15.3414569Z ##[group]Run python cloud/diagnostics.py --data .cloud-data --output .cloud-data/diagnostics",
-        "fetch\tUNKNOWN STEP\t2026-12-28T22:31:15.3415161Z ^[[36;1mpython cloud/diagnostics.py --data .cloud-data --output .cloud-data/diagnostics^[[0m"
-      ]
+      "snapshot_pending": true
     },
     {
       "conclusion": "failure",
@@ -275,41 +71,7 @@
       "updatedAt": "2026-12-28T22:21:02Z",
       "url": "https://github.com/chottuapp/ChotuApp-Software/actions/runs/52397760024",
       "lane": "audit804-fresh804-20261026-5d42fe35-refresh20261228-dda0f69b-2",
-      "snapshot_unavailable": true,
-      "failure_details": [
-        "fetch\tUNKNOWN STEP\t2026-12-28T22:20:36.3715375Z   File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/tests/test_magento_source.py\", line 105, in test_custom_addon_workbook_retains_prices_and_one_real_sku",
-        "fetch\tUNKNOWN STEP\t2026-12-28T22:20:36.3716425Z     export(g,BASE,'Paklap',Path(__file__).resolve().parents[1]/'importer-files/Chotu_Products_Import_Template_Discount_Tags.xlsx',lambda _:None,provider=PublicCatalog(g,BASE,lambda _:None))",
-        "fetch\tUNKNOWN STEP\t2026-12-28T22:20:36.3717357Z   File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/woocommerce_source_support.py\", line 246, in export",
-        "fetch\tUNKNOWN STEP\t2026-12-28T22:20:36.3718242Z     if owner_paused(name,base):raise ValueError('OWNER PAUSED: '+name+'; explicit owner instruction required to enable.')",
-        "fetch\tUNKNOWN STEP\t2026-12-28T22:20:36.3718800Z                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^",
-        "fetch\tUNKNOWN STEP\t2026-12-28T22:20:36.3719483Z ValueError: OWNER PAUSED: Paklap; explicit owner instruction required to enable.",
-        "fetch\tUNKNOWN STEP\t2026-12-28T22:20:36.3719808Z ",
-        "fetch\tUNKNOWN STEP\t2026-12-28T22:20:36.3719988Z ======================================================================",
-        "fetch\tUNKNOWN STEP\t2026-12-28T22:20:36.3722496Z   File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/tests/test_magento_source.py\", line 65, in test_real_workbook_export_uses_verified_detail_and_preserves_specifications",
-        "fetch\tUNKNOWN STEP\t2026-12-28T22:20:36.3723431Z     export(g,BASE,'Paklap',Path(__file__).resolve().parents[1]/'importer-files/Chotu_Products_Import_Template_Discount_Tags.xlsx',lambda _:None,provider=provider)",
-        "fetch\tUNKNOWN STEP\t2026-12-28T22:20:36.3724320Z   File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/woocommerce_source_support.py\", line 246, in export",
-        "fetch\tUNKNOWN STEP\t2026-12-28T22:20:36.3724994Z     if owner_paused(name,base):raise ValueError('OWNER PAUSED: '+name+'; explicit owner instruction required to enable.')",
-        "fetch\tUNKNOWN STEP\t2026-12-28T22:20:36.3725513Z                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^",
-        "fetch\tUNKNOWN STEP\t2026-12-28T22:20:36.3725983Z ValueError: OWNER PAUSED: Paklap; explicit owner instruction required to enable.",
-        "fetch\tUNKNOWN STEP\t2026-12-28T22:20:36.3726262Z ",
-        "fetch\tUNKNOWN STEP\t2026-12-28T22:20:36.3726413Z ======================================================================",
-        "fetch\tUNKNOWN STEP\t2026-12-28T22:20:36.3728837Z   File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/tests/test_magento_option_page.py\", line 65, in test_verified_options_reach_real_excel_without_invented_variant_skus",
-        "fetch\tUNKNOWN STEP\t2026-12-28T22:20:36.3729898Z     export(g,BASE,'Paklap',Path(__file__).resolve().parents[1]/'importer-files/Chotu_Products_Import_Template_Discount_Tags.xlsx',lambda _:None,provider=provider)",
-        "fetch\tUNKNOWN STEP\t2026-12-28T22:20:36.3730690Z   File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/woocommerce_source_support.py\", line 246, in export",
-        "fetch\tUNKNOWN STEP\t2026-12-28T22:20:36.3731361Z     if owner_paused(name,base):raise ValueError('OWNER PAUSED: '+name+'; explicit owner instruction required to enable.')",
-        "fetch\tUNKNOWN STEP\t2026-12-28T22:20:36.3731997Z                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^",
-        "fetch\tUNKNOWN STEP\t2026-12-28T22:20:36.3732449Z ValueError: OWNER PAUSED: Paklap; explicit owner instruction required to enable.",
-        "fetch\tUNKNOWN STEP\t2026-12-28T22:20:36.3732715Z ",
-        "fetch\tUNKNOWN STEP\t2026-12-28T22:20:36.3732901Z ----------------------------------------------------------------------",
-        "fetch\tUNKNOWN STEP\t2026-12-28T22:20:36.3733270Z Ran 238 tests in 28.122s",
-        "fetch\tUNKNOWN STEP\t2026-12-28T22:20:36.3733421Z ",
-        "fetch\tUNKNOWN STEP\t2026-12-28T22:20:36.3733568Z FAILED (errors=3)",
-        "fetch\tUNKNOWN STEP\t2026-12-28T22:20:36.3733966Z Submitted continuation 1/1 of 38970499270; checkpoint and progress guards remain enabled.",
-        "fetch\tUNKNOWN STEP\t2026-12-28T22:20:36.3734875Z Continuation already exists; duplicate dispatch skipped.",
-        "fetch\tUNKNOWN STEP\t2026-12-28T22:20:36.4274548Z ##[error]Process completed with exit code 1.",
-        "fetch\tUNKNOWN STEP\t2026-12-28T22:20:36.4365526Z ##[group]Run python cloud/diagnostics.py --data .cloud-data --output .cloud-data/diagnostics",
-        "fetch\tUNKNOWN STEP\t2026-12-28T22:20:36.4366115Z ^[[36;1mpython cloud/diagnostics.py --data .cloud-data --output .cloud-data/diagnostics^[[0m"
-      ]
+      "snapshot_pending": true
     },
     {
       "conclusion": "success",
@@ -319,14 +81,7 @@
       "updatedAt": "2026-12-29T00:08:36Z",
       "url": "https://github.com/chottuapp/ChotuApp-Software/actions/runs/52372291061",
       "lane": "audit804-fresh804-20261026-5d42fe35-refresh20261228-dda0f69b-40",
-      "snapshot": "Updated (UTC): 2026-12-29T00:08:01.191775+00:00\nSaved Excel files: 2\nSaved means exported; review/audit warnings must still be checked.\n\nSAVED FILES\n1. The Paper Worm.xlsx\n2. ChotuApp Groceries.xlsx\n\nSTORE STATUS\nThe Paper Worm: done\nChotuApp Groceries: done\n  Last successful HTTP response (UTC): 2026-12-28T23:17:58.935395+00:00\n",
-      "snapshot_utc": "2026-12-29T00:08:01.191775+00:00",
-      "stores": {
-        "The Paper Worm": "done",
-        "ChotuApp Groceries": "done"
-      },
-      "snapshot_age_seconds": 17359,
-      "snapshot_stale": true
+      "snapshot_pending": true
     },
     {
       "conclusion": "success",
@@ -336,14 +91,7 @@
       "updatedAt": "2026-12-28T22:17:56Z",
       "url": "https://github.com/chottuapp/ChotuApp-Software/actions/runs/52364425124",
       "lane": "audit804-fresh804-20261026-5d42fe35-refresh20261228-dda0f69b-26",
-      "snapshot": "Updated (UTC): 2026-12-28T22:17:12.330105+00:00\nSaved Excel files: 2\nSaved means exported; review/audit warnings must still be checked.\n\nSAVED FILES\n1. Rios.xlsx\n2. Mala.xlsx\n\nSTORE STATUS\nRios: done\n  Last successful HTTP response (UTC): 2026-12-28T22:05:37.972000+00:00\nMala: done\n",
-      "snapshot_utc": "2026-12-28T22:17:12.330105+00:00",
-      "stores": {
-        "Rios": "done",
-        "Mala": "done"
-      },
-      "snapshot_age_seconds": 24008,
-      "snapshot_stale": true
+      "snapshot_pending": true
     },
     {
       "conclusion": "success",
@@ -353,14 +101,7 @@
       "updatedAt": "2026-12-28T19:21:40Z",
       "url": "https://github.com/chottuapp/ChotuApp-Software/actions/runs/52362137271",
       "lane": "audit804-fresh804-20261026-5d42fe35-refresh20261228-dda0f69b-33",
-      "snapshot": "Updated (UTC): 2026-12-28T19:21:03.727168+00:00\nSaved Excel files: 2\nSaved means exported; review/audit warnings must still be checked.\n\nSAVED FILES\n1. Toyzone.xlsx\n2. VNS Collection.xlsx\n\nSTORE STATUS\nToyzone: done\n  Last successful HTTP response (UTC): 2026-12-28T19:05:40.105833+00:00\nVNS Collection: done\n",
-      "snapshot_utc": "2026-12-28T19:21:03.727168+00:00",
-      "stores": {
-        "Toyzone": "done",
-        "VNS Collection": "done"
-      },
-      "snapshot_age_seconds": 34576,
-      "snapshot_stale": true
+      "snapshot_pending": true
     },
     {
       "conclusion": "success",
@@ -370,14 +111,7 @@
       "updatedAt": "2026-12-28T18:32:25Z",
       "url": "https://github.com/chottuapp/ChotuApp-Software/actions/runs/52350519083",
       "lane": "audit804-fresh804-20261026-5d42fe35-refresh20261228-dda0f69b-43",
-      "snapshot": "Updated (UTC): 2026-12-28T18:31:52.096223+00:00\nSaved Excel files: 2\nSaved means exported; review/audit warnings must still be checked.\n\nSAVED FILES\n1. Insignia.xlsx\n2. Lulusar.xlsx\n\nSTORE STATUS\nInsignia: done\nLulusar: done\n  Last successful HTTP response (UTC): 2026-12-28T18:24:31.468023+00:00\n",
-      "snapshot_utc": "2026-12-28T18:31:52.096223+00:00",
-      "stores": {
-        "Insignia": "done",
-        "Lulusar": "done"
-      },
-      "snapshot_age_seconds": 37528,
-      "snapshot_stale": true
+      "snapshot_pending": true
     },
     {
       "conclusion": "success",
@@ -387,14 +121,7 @@
       "updatedAt": "2026-12-28T18:23:09Z",
       "url": "https://github.com/chottuapp/ChotuApp-Software/actions/runs/52347713616",
       "lane": "audit804-fresh804-20261026-5d42fe35-refresh20261228-dda0f69b-1",
-      "snapshot": "Updated (UTC): 2026-12-28T18:22:24.144276+00:00\nSaved Excel files: 2\nSaved means exported; review/audit warnings must still be checked.\n\nSAVED FILES\n1. Miss Rose.xlsx\n2. Rawayat.xlsx\n\nSTORE STATUS\nMiss Rose: done\nRawayat: done\n  Last successful HTTP response (UTC): 2026-12-28T17:54:41.796014+00:00\n",
-      "snapshot_utc": "2026-12-28T18:22:24.144276+00:00",
-      "stores": {
-        "Miss Rose": "done",
-        "Rawayat": "done"
-      },
-      "snapshot_age_seconds": 38096,
-      "snapshot_stale": true
+      "snapshot_pending": true
     },
     {
       "conclusion": "success",
@@ -404,14 +131,7 @@
       "updatedAt": "2026-12-28T19:33:43Z",
       "url": "https://github.com/chottuapp/ChotuApp-Software/actions/runs/52346405749",
       "lane": "audit804-fresh804-20261026-5d42fe35-refresh20261228-dda0f69b-37",
-      "snapshot": "Updated (UTC): 2026-12-28T19:33:03.153258+00:00\nSaved Excel files: 2\nSaved means exported; review/audit warnings must still be checked.\n\nSAVED FILES\n1. So Komal.xlsx\n2. Mansab.xlsx\n\nSTORE STATUS\nSo Komal: done\n  Last successful HTTP response (UTC): 2026-12-28T19:30:15.507256+00:00\nMansab: done\n",
-      "snapshot_utc": "2026-12-28T19:33:03.153258+00:00",
-      "stores": {
-        "So Komal": "done",
-        "Mansab": "done"
-      },
-      "snapshot_age_seconds": 33857,
-      "snapshot_stale": true
+      "snapshot_pending": true
     },
     {
       "conclusion": "failure",
@@ -421,24 +141,7 @@
       "updatedAt": "2026-12-28T17:39:17Z",
       "url": "https://github.com/chottuapp/ChotuApp-Software/actions/runs/52332055038",
       "lane": "audit804-fresh804-20261026-5d42fe35-refresh20261228-dda0f69b-44",
-      "snapshot": "Updated (UTC): 2026-12-28T17:38:42.247498+00:00\nSaved Excel files: 1\nSaved means exported; review/audit warnings must still be checked.\n\nSAVED FILES\n1. Scents N Secrets.xlsx\n\nSTORE STATUS\nOrderNation: source_paused\n  Stage: Idle\n  Last successful HTTP response (UTC): 2026-12-28T17:30:31.026131+00:00\nScents N Secrets: done\n",
-      "snapshot_utc": "2026-12-28T17:38:42.247498+00:00",
-      "stores": {
-        "OrderNation": "source_paused",
-        "Scents N Secrets": "done"
-      },
-      "snapshot_age_seconds": 40718,
-      "snapshot_stale": true,
-      "failure_details": [
-        "fetch\tUNKNOWN STEP\t2026-12-28T17:38:43.6474165Z RUN SUMMARY:",
-        "fetch\tUNKNOWN STEP\t2026-12-28T17:38:43.6474902Z OrderNation: SOURCE_PAUSED \u2014 Website cooldown \u2014 FAILED: OrderNation: SOURCE PAUSED: website rate limit; retry this saved store after at least 60s. Checkpoint retained; other stores can proceed.",
-        "fetch\tUNKNOWN STEP\t2026-12-28T17:38:43.6475808Z Scents N Secrets: DONE \u2014 124 products, 163 variants; Scents N Secrets.xlsx (REVIEW)",
-        "fetch\tUNKNOWN STEP\t2026-12-28T17:38:43.6476223Z Checkpoint: saved",
-        "fetch\tUNKNOWN STEP\t2026-12-28T17:38:43.6476685Z Run finished. Excel files: /home/runner/work/ChotuApp-Software/ChotuApp-Software/.cloud-data/ANAS_DATA_FETCH",
-        "fetch\tUNKNOWN STEP\t2026-12-28T17:38:43.6484604Z ##[error]Process completed with exit code 2.",
-        "fetch\tUNKNOWN STEP\t2026-12-28T17:38:43.6520057Z ##[group]Run python cloud/diagnostics.py --data .cloud-data --output .cloud-data/diagnostics",
-        "fetch\tUNKNOWN STEP\t2026-12-28T17:38:43.6520655Z ^[[36;1mpython cloud/diagnostics.py --data .cloud-data --output .cloud-data/diagnostics^[[0m"
-      ]
+      "snapshot_pending": true
     },
     {
       "conclusion": "failure",
@@ -448,24 +151,7 @@
       "updatedAt": "2026-12-28T18:53:42Z",
       "url": "https://github.com/chottuapp/ChotuApp-Software/actions/runs/52327781199",
       "lane": "audit804-fresh804-20261026-5d42fe35-refresh20261228-dda0f69b-23",
-      "snapshot": "Updated (UTC): 2026-12-28T18:53:07.261580+00:00\nSaved Excel files: 1\nSaved means exported; review/audit warnings must still be checked.\n\nSAVED FILES\n1. ChenOne.xlsx\n\nSTORE STATUS\nChenOne: done\nGeneration: source_paused\n  Stage: Idle\n  Last successful HTTP response (UTC): 2026-12-28T18:52:55.367528+00:00\n",
-      "snapshot_utc": "2026-12-28T18:53:07.261580+00:00",
-      "stores": {
-        "ChenOne": "done",
-        "Generation": "source_paused"
-      },
-      "snapshot_age_seconds": 36253,
-      "snapshot_stale": true,
-      "failure_details": [
-        "fetch\tUNKNOWN STEP\t2026-12-28T18:53:09.5925380Z             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^",
-        "fetch\tUNKNOWN STEP\t2026-12-28T18:53:09.5926055Z   File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/zipfile/__init__.py\", line 573, in from_file",
-        "fetch\tUNKNOWN STEP\t2026-12-28T18:53:09.5926697Z     st = os.stat(filename)",
-        "fetch\tUNKNOWN STEP\t2026-12-28T18:53:09.5927413Z          ^^^^^^^^^^^^^^^^^",
-        "fetch\tUNKNOWN STEP\t2026-12-28T18:53:09.5928292Z FileNotFoundError: [Errno 2] No such file or directory: '/home/runner/work/ChotuApp-Software/ChotuApp-Software/.cloud-data/saved_runs/1326e53d23814e98a5ee7203b1a1f21f/1/pages.sqlite3-wal'",
-        "fetch\tUNKNOWN STEP\t2026-12-28T18:53:09.5953525Z ##[error]Process completed with exit code 1.",
-        "fetch\tUNKNOWN STEP\t2026-12-28T18:53:09.5992956Z ##[group]Run python cloud/diagnostics.py --data .cloud-data --output .cloud-data/diagnostics",
-        "fetch\tUNKNOWN STEP\t2026-12-28T18:53:09.5993494Z ^[[36;1mpython cloud/diagnostics.py --data .cloud-data --output .cloud-data/diagnostics^[[0m"
-      ]
+      "snapshot_pending": true
     },
     {
       "conclusion": "failure",
@@ -475,32 +161,7 @@
       "updatedAt": "2026-12-28T18:46:07Z",
       "url": "https://github.com/chottuapp/ChotuApp-Software/actions/runs/52324195524",
       "lane": "audit804-fresh804-20261026-5d42fe35-refresh20261228-dda0f69b-21",
-      "snapshot": "Updated (UTC): 2026-12-28T18:45:35.577508+00:00\nSaved Excel files: 1\nSaved means exported; review/audit warnings must still be checked.\n\nSAVED FILES\n1. Sana Safinaz.xlsx\n\nSTORE STATUS\nSana Safinaz: done\nEdenrobe: source_paused\n  Stage: Idle\n  Last successful HTTP response (UTC): 2026-12-28T18:45:11.406845+00:00\n",
-      "snapshot_utc": "2026-12-28T18:45:35.577508+00:00",
-      "stores": {
-        "Sana Safinaz": "done",
-        "Edenrobe": "source_paused"
-      },
-      "snapshot_age_seconds": 36704,
-      "snapshot_stale": true,
-      "failure_details": [
-        "fetch\tUNKNOWN STEP\t2026-12-28T18:45:37.2510733Z [Edenrobe] [18:45:11] HTTP END status=429 elapsed=0.5s bytes=13523 https://edenrobe.com/products/unstitched-plum-printed-lawn-2-piece-ewu5a1-35602st.js",
-        "fetch\tUNKNOWN STEP\t2026-12-28T18:45:37.2512713Z [Edenrobe] [18:45:11] ADAPTIVE SPEED: HTTP 429; pace=2.5s; cooldown=12s",
-        "fetch\tUNKNOWN STEP\t2026-12-28T18:45:37.2514934Z [Edenrobe] [18:45:11] FAST FETCH: preload deferred to canonical retry: SOURCE PAUSED: website rate limit; retry this saved store after at least 60s. Checkpoint retained; other stores can proceed.",
-        "fetch\tUNKNOWN STEP\t2026-12-28T18:45:37.2517501Z [Edenrobe] FAST FETCH: product prices and pages preload finished; successful tasks=5619, deferred=1; canonical pass follows",
-        "fetch\tUNKNOWN STEP\t2026-12-28T18:45:37.2519081Z __CHOTU_PROGRESS__|62|Active: Edenrobe",
-        "fetch\tUNKNOWN STEP\t2026-12-28T18:45:37.2521165Z [Edenrobe] [18:45:11] EXCEPTION: ChotuRateLimited('SOURCE PAUSED: website rate limit; retry this saved store after at least 60s. Checkpoint retained; other stores can proceed.')",
-        "fetch\tUNKNOWN STEP\t2026-12-28T18:45:37.2523132Z [Edenrobe] [18:45:11] Traceback (most recent call last):",
-        "fetch\tUNKNOWN STEP\t2026-12-28T18:45:37.2538131Z   File \"/home/runner/work/ChotuApp-Software/ChotuApp-Software/.cloud-data/runtime/main.py\", line 2064, in _run_checked",
-        "fetch\tUNKNOWN STEP\t2026-12-28T18:45:37.2632591Z RUN SUMMARY:",
-        "fetch\tUNKNOWN STEP\t2026-12-28T18:45:37.2633393Z Sana Safinaz: DONE \u2014 869 products, 2628 variants; Sana Safinaz.xlsx (REVIEW)",
-        "fetch\tUNKNOWN STEP\t2026-12-28T18:45:37.2634741Z Edenrobe: SOURCE_PAUSED \u2014 Website cooldown \u2014 FAILED: Edenrobe: SOURCE PAUSED: website rate limit; retry this saved store after at least 60s. Checkpoint retained; other stores can proceed.",
-        "fetch\tUNKNOWN STEP\t2026-12-28T18:45:37.2635802Z Checkpoint: saved",
-        "fetch\tUNKNOWN STEP\t2026-12-28T18:45:37.2636526Z Run finished. Excel files: /home/runner/work/ChotuApp-Software/ChotuApp-Software/.cloud-data/ANAS_DATA_FETCH",
-        "fetch\tUNKNOWN STEP\t2026-12-28T18:45:37.2647421Z ##[error]Process completed with exit code 2.",
-        "fetch\tUNKNOWN STEP\t2026-12-28T18:45:37.2728471Z ##[group]Run python cloud/diagnostics.py --data .cloud-data --output .cloud-data/diagnostics",
-        "fetch\tUNKNOWN STEP\t2026-12-28T18:45:37.2729517Z ^[[36;1mpython cloud/diagnostics.py --data .cloud-data --output .cloud-data/diagnostics^[[0m"
-      ]
+      "snapshot_pending": true
     },
     {
       "conclusion": "success",
@@ -510,14 +171,7 @@
       "updatedAt": "2026-12-28T16:19:26Z",
       "url": "https://github.com/chottuapp/ChotuApp-Software/actions/runs/52323336404",
       "lane": "audit804-fresh804-20261026-5d42fe35-refresh20261228-dda0f69b-16",
-      "snapshot": "Updated (UTC): 2026-12-28T16:07:28.831916+00:00\nSaved Excel files: 2\nSaved means exported; review/audit warnings must still be checked.\n\nSAVED FILES\n1. Ndure.xlsx\n2. Astore Bags.xlsx\n\nSTORE STATUS\nNdure: done\n  Last successful HTTP response (UTC): 2026-12-28T16:02:21.744564+00:00\nAstore Bags: done\n",
-      "snapshot_utc": "2026-12-28T16:07:28.831916+00:00",
-      "stores": {
-        "Ndure": "done",
-        "Astore Bags": "done"
-      },
-      "snapshot_age_seconds": 46191,
-      "snapshot_stale": true
+      "snapshot_pending": true
     },
     {
       "conclusion": "success",
@@ -527,13 +181,7 @@
       "updatedAt": "2026-12-28T15:52:56Z",
       "url": "https://github.com/chottuapp/ChotuApp-Software/actions/runs/52294825582",
       "lane": "audit804-fresh804-20261026-5d42fe35-refresh20261228-dda0f69b-49",
-      "snapshot": "Updated (UTC): 2026-12-28T15:38:25.075438+00:00\nSaved Excel files: 1\nSaved means exported; review/audit warnings must still be checked.\n\nSAVED FILES\n1. Ahmed Watchs.xlsx\n\nSTORE STATUS\nAhmed Watchs: done\n  Last successful HTTP response (UTC): 2026-12-28T15:38:20.846735+00:00\n",
-      "snapshot_utc": "2026-12-28T15:38:25.075438+00:00",
-      "stores": {
-        "Ahmed Watchs": "done"
-      },
-      "snapshot_age_seconds": 47935,
-      "snapshot_stale": true
+      "snapshot_pending": true
     },
     {
       "conclusion": "success",
@@ -543,14 +191,7 @@
       "updatedAt": "2026-12-28T17:20:08Z",
       "url": "https://github.com/chottuapp/ChotuApp-Software/actions/runs/52294821938",
       "lane": "audit804-fresh804-20261026-5d42fe35-refresh20261228-dda0f69b-48",
-      "snapshot": "Updated (UTC): 2026-12-28T17:19:35.568215+00:00\nSaved Excel files: 2\nSaved means exported; review/audit warnings must still be checked.\n\nSAVED FILES\n1. Musk Al Mahal Pakistan.xlsx\n2. Royal Tag.xlsx\n\nSTORE STATUS\nMusk Al Mahal Pakistan: done\n  Last successful HTTP response (UTC): 2026-12-28T15:46:57.178419+00:00\nRoyal Tag: done\n  Last successful HTTP response (UTC): 2026-12-28T17:14:05.580849+00:00\n",
-      "snapshot_utc": "2026-12-28T17:19:35.568215+00:00",
-      "stores": {
-        "Musk Al Mahal Pakistan": "done",
-        "Royal Tag": "done"
-      },
-      "snapshot_age_seconds": 41864,
-      "snapshot_stale": true
+      "snapshot_pending": true
     },
     {
       "conclusion": "success",
@@ -560,584 +201,9 @@
       "updatedAt": "2026-12-28T16:31:18Z",
       "url": "https://github.com/chottuapp/ChotuApp-Software/actions/runs/52294818222",
       "lane": "audit804-fresh804-20261026-5d42fe35-refresh20261228-dda0f69b-47",
-      "snapshot": "Updated (UTC): 2026-12-28T16:30:47.539334+00:00\nSaved Excel files: 2\nSaved means exported; review/audit warnings must still be checked.\n\nSAVED FILES\n1. Pets Park.xlsx\n2. Tomatotes.xlsx\n\nSTORE STATUS\nPets Park: done\n  Last successful HTTP response (UTC): 2026-12-28T16:28:14.811349+00:00\nTomatotes: done\n  Last successful HTTP response (UTC): 2026-12-28T15:34:24.381589+00:00\n",
-      "snapshot_utc": "2026-12-28T16:30:47.539334+00:00",
-      "stores": {
-        "Pets Park": "done",
-        "Tomatotes": "done"
-      },
-      "snapshot_age_seconds": 44792,
-      "snapshot_stale": true
+      "snapshot_pending": true
     }
   ],
-  "fresh_stores": {
-    "The Paper Worm": "done",
-    "ChotuApp Groceries": "done",
-    "Rios": "done",
-    "Mala": "done",
-    "Toyzone": "done",
-    "VNS Collection": "done",
-    "Insignia": "done",
-    "Lulusar": "done",
-    "Miss Rose": "done",
-    "Rawayat": "done",
-    "So Komal": "done",
-    "Mansab": "done",
-    "OrderNation": "source_paused",
-    "Scents N Secrets": "done",
-    "ChenOne": "done",
-    "Generation": "source_paused",
-    "Sana Safinaz": "done",
-    "Edenrobe": "source_paused",
-    "Ndure": "done",
-    "Astore Bags": "done",
-    "Ahmed Watchs": "done",
-    "Musk Al Mahal Pakistan": "done",
-    "Royal Tag": "done",
-    "Pets Park": "done",
-    "Tomatotes": "done"
-  },
-  "local_khaadi": {
-    "store": "Khaadi",
-    "execution": "Windows local",
-    "observed_utc": "2026-10-20T19:22:58.769213+00:00",
-    "worker_active": true,
-    "status": "unknown_stale_heartbeat",
-    "worker_updated": "2026-10-21 00:22:57",
-    "last_event": "KHAADI LISTING PROGRESS: 622/626 categories; 1382 distinct product URLs",
-    "error": "",
-    "progress_age_seconds": 1,
-    "report_age_seconds": 5996074,
-    "status_confirmed": false
-  },
-  "collection_completed_utc": "2026-12-29T04:57:31.968442+00:00",
-  "collection_seconds": 12,
-  "store_overview": {
-    "The Paper Worm": {
-      "state": "drive_verified",
-      "run_id": "52372291061",
-      "snapshot_utc": "2026-12-29T00:08:01.191775+00:00",
-      "uploaded_utc": "2026-12-28T15:37:58.772154+00:00"
-    },
-    "ChotuApp Groceries": {
-      "state": "correction_queue",
-      "run_id": "52372291061",
-      "snapshot_utc": "2026-12-29T00:08:01.191775+00:00",
-      "issues_count": 10505,
-      "issues": [
-        "Grocery source coverage unresolved; complete-catalog approval held"
-      ],
-      "audit_checked_utc": "2026-12-05T00:18:04.399709+00:00",
-      "recovery": {
-        "stage": "correction_pending_source_recheck",
-        "unfinished": true,
-        "owner": "804 automated recovery",
-        "opened_utc": "2026-11-30T08:33:36.556175+00:00",
-        "updated_utc": "2026-12-05T00:18:04.431101+00:00",
-        "next_source_check_due_utc": "2026-12-05T00:33:04.431101+00:00",
-        "actions": [
-          "Refresh exact public product facts",
-          "Apply supported description and category repairs",
-          "Rerun independent all-row audit",
-          "Upload and verify only after audit passes"
-        ],
-        "issues": [
-          "Grocery source coverage unresolved; complete-catalog approval held"
-        ],
-        "adapter_or_missing_fact_exception": "Report explicitly if public facts cannot resolve the issue; never invent facts or mark the file complete."
-      }
-    },
-    "Rios": {
-      "state": "awaiting_804_audit",
-      "run_id": "52364425124",
-      "snapshot_utc": "2026-12-28T22:17:12.330105+00:00"
-    },
-    "Mala": {
-      "state": "drive_verified",
-      "run_id": "52364425124",
-      "snapshot_utc": "2026-12-28T22:17:12.330105+00:00",
-      "uploaded_utc": "2026-12-28T13:15:02.931022+00:00"
-    },
-    "Toyzone": {
-      "state": "drive_verified",
-      "run_id": "52362137271",
-      "snapshot_utc": "2026-12-28T19:21:03.727168+00:00",
-      "uploaded_utc": "2026-12-28T19:32:54.718545+00:00"
-    },
-    "VNS Collection": {
-      "state": "drive_verified",
-      "run_id": "52362137271",
-      "snapshot_utc": "2026-12-28T19:21:03.727168+00:00",
-      "uploaded_utc": "2026-12-28T14:52:46.308928+00:00"
-    },
-    "Insignia": {
-      "state": "drive_verified",
-      "run_id": "52350519083",
-      "snapshot_utc": "2026-12-28T18:31:52.096223+00:00",
-      "uploaded_utc": "2026-12-28T17:18:45.304108+00:00"
-    },
-    "Lulusar": {
-      "state": "drive_verified",
-      "run_id": "52350519083",
-      "snapshot_utc": "2026-12-28T18:31:52.096223+00:00",
-      "uploaded_utc": "2026-12-28T18:52:49.661811+00:00"
-    },
-    "Miss Rose": {
-      "state": "drive_verified",
-      "run_id": "52347713616",
-      "snapshot_utc": "2026-12-28T18:22:24.144276+00:00",
-      "uploaded_utc": "2026-12-28T21:03:00.077843+00:00"
-    },
-    "Rawayat": {
-      "state": "drive_verified",
-      "run_id": "52347713616",
-      "snapshot_utc": "2026-12-28T18:22:24.144276+00:00",
-      "uploaded_utc": "2026-12-28T18:30:54.349444+00:00"
-    },
-    "So Komal": {
-      "state": "drive_verified",
-      "run_id": "52346405749",
-      "snapshot_utc": "2026-12-28T19:33:03.153258+00:00",
-      "uploaded_utc": "2026-12-28T19:40:56.134421+00:00"
-    },
-    "Mansab": {
-      "state": "drive_verified",
-      "run_id": "52346405749",
-      "snapshot_utc": "2026-12-28T19:33:03.153258+00:00",
-      "uploaded_utc": "2026-12-28T15:00:03.354640+00:00"
-    },
-    "OrderNation": {
-      "state": "source_paused",
-      "run_id": "52332055038",
-      "snapshot_utc": "2026-12-28T17:38:42.247498+00:00"
-    },
-    "Scents N Secrets": {
-      "state": "drive_verified",
-      "run_id": "52332055038",
-      "snapshot_utc": "2026-12-28T17:38:42.247498+00:00",
-      "uploaded_utc": "2026-12-28T15:41:40.252321+00:00"
-    },
-    "ChenOne": {
-      "state": "drive_verified",
-      "run_id": "52327781199",
-      "snapshot_utc": "2026-12-28T18:53:07.261580+00:00",
-      "uploaded_utc": "2026-12-28T13:56:57.608072+00:00"
-    },
-    "Generation": {
-      "state": "source_paused",
-      "run_id": "52327781199",
-      "snapshot_utc": "2026-12-28T18:53:07.261580+00:00"
-    },
-    "Sana Safinaz": {
-      "state": "drive_verified",
-      "run_id": "52324195524",
-      "snapshot_utc": "2026-12-28T18:45:35.577508+00:00",
-      "uploaded_utc": "2026-12-28T15:34:03.357812+00:00"
-    },
-    "Edenrobe": {
-      "state": "source_paused",
-      "run_id": "52324195524",
-      "snapshot_utc": "2026-12-28T18:45:35.577508+00:00"
-    },
-    "Ndure": {
-      "state": "drive_verified",
-      "run_id": "52323336404",
-      "snapshot_utc": "2026-12-28T16:07:28.831916+00:00",
-      "uploaded_utc": "2026-12-28T16:19:07.345501+00:00"
-    },
-    "Astore Bags": {
-      "state": "drive_verified",
-      "run_id": "52323336404",
-      "snapshot_utc": "2026-12-28T16:07:28.831916+00:00",
-      "uploaded_utc": "2026-12-28T13:02:00.288197+00:00"
-    },
-    "Ahmed Watchs": {
-      "state": "awaiting_804_audit",
-      "run_id": "52294825582",
-      "snapshot_utc": "2026-12-28T15:38:25.075438+00:00"
-    },
-    "Musk Al Mahal Pakistan": {
-      "state": "drive_verified",
-      "run_id": "52294821938",
-      "snapshot_utc": "2026-12-28T17:19:35.568215+00:00",
-      "uploaded_utc": "2026-12-28T15:58:45.141763+00:00"
-    },
-    "Royal Tag": {
-      "state": "awaiting_804_audit",
-      "run_id": "52294821938",
-      "snapshot_utc": "2026-12-28T17:19:35.568215+00:00"
-    },
-    "Pets Park": {
-      "state": "drive_verified",
-      "run_id": "52294818222",
-      "snapshot_utc": "2026-12-28T16:30:47.539334+00:00",
-      "uploaded_utc": "2026-12-28T16:39:58.290769+00:00"
-    },
-    "Tomatotes": {
-      "state": "drive_verified",
-      "run_id": "52294818222",
-      "snapshot_utc": "2026-12-28T16:30:47.539334+00:00",
-      "uploaded_utc": "2026-12-28T15:45:01.563490+00:00"
-    },
-    "Rivaj UK": {
-      "state": "drive_verified",
-      "uploaded_utc": "2026-12-28T21:04:00.038262+00:00"
-    },
-    "Tawakkal Fabrics": {
-      "state": "drive_verified",
-      "uploaded_utc": "2026-12-28T21:05:47.530179+00:00"
-    },
-    "Elite Cosmetics": {
-      "state": "drive_verified",
-      "uploaded_utc": "2026-12-28T21:09:49.293011+00:00"
-    },
-    "The Hanger Pakistan": {
-      "state": "drive_verified",
-      "uploaded_utc": "2026-12-28T21:11:57.448363+00:00"
-    },
-    "Vince Care": {
-      "state": "drive_verified",
-      "uploaded_utc": "2026-12-28T21:07:56.302854+00:00"
-    },
-    "Islamabad Tea": {
-      "state": "drive_verified",
-      "uploaded_utc": "2026-12-28T21:13:02.385146+00:00"
-    },
-    "Seran": {
-      "state": "drive_verified",
-      "uploaded_utc": "2026-12-28T21:13:52.320265+00:00"
-    },
-    "Shop Modest": {
-      "state": "drive_verified",
-      "uploaded_utc": "2026-12-28T21:10:52.156499+00:00"
-    },
-    "Adam Cheese": {
-      "state": "drive_verified",
-      "uploaded_utc": "2026-12-28T21:15:49.990406+00:00"
-    },
-    "Computer Zone": {
-      "state": "drive_verified",
-      "uploaded_utc": "2026-12-28T21:18:46.333894+00:00"
-    },
-    "Farda Foods": {
-      "state": "drive_verified",
-      "uploaded_utc": "2026-12-28T21:14:52.254502+00:00"
-    },
-    "Hemani Herbals": {
-      "state": "drive_verified",
-      "uploaded_utc": "2026-12-28T21:22:02.444835+00:00"
-    },
-    "Nisa Naturals": {
-      "state": "drive_verified",
-      "uploaded_utc": "2026-12-28T21:16:57.197677+00:00"
-    },
-    "Cool and Cool": {
-      "state": "drive_verified",
-      "uploaded_utc": "2026-12-28T21:25:56.140729+00:00"
-    },
-    "Denim Leftover": {
-      "state": "drive_verified",
-      "uploaded_utc": "2026-12-28T21:22:58.566031+00:00"
-    },
-    "Saeed Ghani": {
-      "state": "drive_verified",
-      "uploaded_utc": "2026-12-28T21:20:03.049948+00:00"
-    },
-    "Skin Factor": {
-      "state": "drive_verified",
-      "uploaded_utc": "2026-12-28T21:27:03.265360+00:00"
-    },
-    "Zero Lifestyle": {
-      "state": "drive_verified",
-      "uploaded_utc": "2026-12-28T21:30:00.990091+00:00"
-    },
-    "Outfitters": {
-      "state": "drive_verified",
-      "uploaded_utc": "2026-12-28T21:28:01.129275+00:00"
-    },
-    "Aerosoft Studio": {
-      "state": "drive_verified",
-      "uploaded_utc": "2026-12-28T13:00:03.630336+00:00"
-    },
-    "Servis": {
-      "state": "drive_verified",
-      "uploaded_utc": "2026-12-28T14:25:59.907686+00:00"
-    },
-    "Bata": {
-      "state": "drive_verified",
-      "uploaded_utc": "2026-12-28T12:59:05.034312+00:00"
-    },
-    "Hello Maali": {
-      "state": "drive_verified",
-      "uploaded_utc": "2026-12-28T13:03:00.382031+00:00"
-    },
-    "Hilm Chapals": {
-      "state": "drive_verified",
-      "uploaded_utc": "2026-12-28T13:05:53.262433+00:00"
-    },
-    "Golden Rose": {
-      "state": "drive_verified",
-      "uploaded_utc": "2026-12-28T13:09:03.392609+00:00"
-    },
-    "Zyren": {
-      "state": "drive_verified",
-      "uploaded_utc": "2026-12-28T13:10:59.469445+00:00"
-    },
-    "Pyari Walls": {
-      "state": "drive_verified",
-      "uploaded_utc": "2026-12-28T13:12:58.000998+00:00"
-    },
-    "Prime Ticks": {
-      "state": "drive_verified",
-      "uploaded_utc": "2026-12-28T14:48:59.207388+00:00"
-    },
-    "Design by DAS": {
-      "state": "drive_verified",
-      "uploaded_utc": "2026-12-28T13:08:01.298351+00:00"
-    },
-    "Beechtree": {
-      "state": "drive_verified",
-      "uploaded_utc": "2026-12-28T14:27:01.731641+00:00"
-    },
-    "Hush Puppies": {
-      "state": "drive_verified",
-      "uploaded_utc": "2026-12-28T13:40:56.953295+00:00"
-    },
-    "Habitt": {
-      "state": "drive_verified",
-      "uploaded_utc": "2026-12-28T13:57:49.050803+00:00"
-    },
-    "Beyond East": {
-      "state": "drive_verified",
-      "uploaded_utc": "2026-12-28T14:50:51.071891+00:00"
-    },
-    "Alkaram Studio": {
-      "state": "drive_verified",
-      "uploaded_utc": "2026-12-28T16:15:52.996952+00:00"
-    },
-    "Breakout": {
-      "state": "drive_verified",
-      "uploaded_utc": "2026-12-28T15:35:59.823136+00:00"
-    },
-    "Dairy Dream": {
-      "state": "drive_verified",
-      "uploaded_utc": "2026-12-28T14:08:36.921313+00:00"
-    },
-    "The Glossy Quill": {
-      "state": "drive_verified",
-      "uploaded_utc": "2026-12-28T13:42:44.291488+00:00"
-    },
-    "Bin Fahad": {
-      "state": "drive_verified",
-      "uploaded_utc": "2026-12-28T14:05:56.065359+00:00"
-    },
-    "G7 Leather": {
-      "state": "drive_verified",
-      "uploaded_utc": "2026-12-28T14:01:56.068069+00:00"
-    },
-    "House of Tools": {
-      "state": "drive_verified",
-      "uploaded_utc": "2026-12-28T14:51:56.237490+00:00"
-    },
-    "Fresh Basket": {
-      "state": "drive_verified",
-      "uploaded_utc": "2026-12-28T13:59:47.222687+00:00"
-    },
-    "Babysaurus": {
-      "state": "drive_verified",
-      "uploaded_utc": "2026-12-28T14:11:00.607387+00:00"
-    },
-    "Deflexxi": {
-      "state": "drive_verified",
-      "uploaded_utc": "2026-12-28T14:09:00.830415+00:00"
-    },
-    "Alfateh Garments": {
-      "state": "drive_verified",
-      "uploaded_utc": "2026-12-28T14:14:01.767370+00:00"
-    },
-    "Rizen Watches": {
-      "state": "drive_verified",
-      "uploaded_utc": "2026-12-28T14:27:51.421069+00:00"
-    },
-    "Blackbeiger": {
-      "state": "drive_verified",
-      "uploaded_utc": "2026-12-28T14:53:57.662780+00:00"
-    },
-    "Afrozeh": {
-      "state": "drive_verified",
-      "uploaded_utc": "2026-12-28T14:56:40.936244+00:00"
-    },
-    "Rung Rez": {
-      "state": "drive_verified",
-      "uploaded_utc": "2026-12-28T14:57:04.878750+00:00"
-    },
-    "Bela": {
-      "state": "drive_verified",
-      "uploaded_utc": "2026-12-28T15:04:42.004495+00:00"
-    },
-    "Essence": {
-      "state": "drive_verified",
-      "uploaded_utc": "2026-12-28T15:06:01.148894+00:00"
-    },
-    "Shoe Planet": {
-      "state": "drive_verified",
-      "uploaded_utc": "2026-12-28T15:57:06.079579+00:00"
-    },
-    "Makeup Gallery": {
-      "state": "drive_verified",
-      "uploaded_utc": "2026-12-28T18:17:02.628405+00:00"
-    },
-    "Skin Deep International": {
-      "state": "drive_verified",
-      "uploaded_utc": "2026-12-28T15:42:03.330609+00:00"
-    },
-    "Bin Ilyas": {
-      "state": "drive_verified",
-      "uploaded_utc": "2026-12-28T16:17:01.395432+00:00"
-    },
-    "Shahi Jora": {
-      "state": "drive_verified",
-      "uploaded_utc": "2026-12-28T15:44:02.830892+00:00"
-    },
-    "Pehnawa Store": {
-      "state": "drive_verified",
-      "uploaded_utc": "2026-12-28T16:17:44.594659+00:00"
-    },
-    "Street Slippers": {
-      "state": "drive_verified",
-      "uploaded_utc": "2026-12-28T20:55:58.666282+00:00"
-    },
-    "Zurban": {
-      "state": "drive_verified",
-      "uploaded_utc": "2026-12-28T20:57:00.633490+00:00"
-    },
-    "Maaz Safder Store": {
-      "state": "drive_verified",
-      "uploaded_utc": "2026-12-28T20:59:03.522285+00:00"
-    },
-    "Faiza Beauty Cream": {
-      "state": "drive_verified",
-      "uploaded_utc": "2026-12-28T20:59:58.210868+00:00"
-    },
-    "Demure Organics": {
-      "state": "drive_verified",
-      "uploaded_utc": "2026-12-28T21:01:53.224018+00:00"
-    }
-  },
-  "drive": {
-    "current_campaign": "fresh804-20261026-5d42fe35",
-    "fresh_verified_files": 79,
-    "audit_progress_utc": "2026-12-28T21:30:00.990405+00:00",
-    "sync_status": "scanning",
-    "sync_error": null,
-    "last_scan_utc": "2026-12-28T20:46:34.226021+00:00",
-    "held": {
-      "39450775009": [],
-      "39450778729": [],
-      "39450782519": [],
-      "39450786298": [],
-      "39450789858": [],
-      "39450793299": [],
-      "39450796831": [],
-      "39450802086": [],
-      "39450806726": [],
-      "39494289423": [],
-      "39494295410": [],
-      "39494348075": [],
-      "39529042706": [
-        {
-          "store": "Stylo",
-          "error": "Unconfirmed shop code; held for review"
-        }
-      ],
-      "39529095851": []
-    },
-    "verified_files": 98,
-    "original_uploads": {},
-    "verified_utc": "2026-10-21T06:41:31.265056+00:00",
-    "folders": {
-      "ChotuApp 20-10-2026 Fresh": 20,
-      "ChotuApp 19-10-2026 11-36AM": 98
-    },
-    "latest_move": [
-      {
-        "source": "ChotuApp 20-10-2026 Fresh",
-        "destination": "ChotuApp 19-10-2026 11-36AM",
-        "verified_files": [
-          "Adam Cheese.xlsx",
-          "Bonanza Satrangi.xlsx",
-          "Computer Zone.xlsx",
-          "Cool and Cool.xlsx",
-          "Denim Leftover.xlsx",
-          "Elite Cosmetics.xlsx",
-          "Farda Foods.xlsx",
-          "Hemani Herbals.xlsx",
-          "Islamabad Tea.xlsx",
-          "Miss Rose.xlsx",
-          "Nisa Naturals.xlsx",
-          "Rivaj UK.xlsx",
-          "Saeed Ghani.xlsx",
-          "Seran.xlsx",
-          "Shop Modest.xlsx",
-          "Skin Factor.xlsx",
-          "Tawakkal Fabrics.xlsx",
-          "The Hanger Pakistan.xlsx",
-          "Vince Care.xlsx",
-          "Zero Lifestyle.xlsx"
-        ],
-        "destination_file_count": 24,
-        "preserved_other_files": 4,
-        "verified_utc": "2026-10-20T18:41:53.309795+00:00",
-        "source_removed": [
-          "Adam Cheese.xlsx",
-          "Bonanza Satrangi.xlsx",
-          "Computer Zone.xlsx",
-          "Cool and Cool.xlsx",
-          "Denim Leftover.xlsx",
-          "Elite Cosmetics.xlsx",
-          "Farda Foods.xlsx",
-          "Hemani Herbals.xlsx",
-          "Islamabad Tea.xlsx",
-          "Miss Rose.xlsx",
-          "Nisa Naturals.xlsx",
-          "Rivaj UK.xlsx",
-          "Saeed Ghani.xlsx",
-          "Seran.xlsx",
-          "Shop Modest.xlsx",
-          "Skin Factor.xlsx",
-          "Tawakkal Fabrics.xlsx",
-          "The Hanger Pakistan.xlsx",
-          "Vince Care.xlsx",
-          "Zero Lifestyle.xlsx"
-        ]
-      }
-    ]
-  },
-  "khaadi_devices": [
-    {
-      "store": "Khaadi",
-      "execution": "Windows local",
-      "observed_utc": "2026-10-20T19:22:58.769213+00:00",
-      "worker_active": true,
-      "status": "unknown_stale_heartbeat",
-      "worker_updated": "2026-10-21 00:22:57",
-      "last_event": "KHAADI LISTING PROGRESS: 622/626 categories; 1382 distinct product URLs",
-      "error": "",
-      "progress_age_seconds": 1,
-      "report_age_seconds": 5996074,
-      "status_confirmed": false
-    }
-  ],
-  "phone_heartbeat": {
-    "status": "not_connected_or_no_report",
-    "status_confirmed": false,
-    "message": "No Android heartbeat received. Connect GitHub in app Settings and start or resume fetching."
-  },
-  "monitoring": {
-    "phone_heartbeat_seconds": 30,
-    "phone_stale_after_seconds": 180,
-    "cloud_schedule_minutes": 5,
-    "note": "Scheduled cloud checks can be delayed. Query local-run-status directly for latest phone heartbeat."
-  },
-  "fresh_completed": 22
+  "fresh_stores": {},
+  "local_khaadi": "Not visible to cloud monitoring; no local activity claimed"
 }
