@@ -4,7 +4,7 @@ import tempfile
 import unittest
 from pathlib import Path
 from types import SimpleNamespace
-from unittest.mock import Mock
+from unittest.mock import Mock, patch
 from openpyxl import load_workbook
 import test_magento_source as fixtures
 from magento_source_support import BASE,PublicCatalog,normalize,verified_page_options
@@ -62,7 +62,8 @@ class MissingOptionPriceTests(unittest.TestCase):
   provider=SimpleNamespace(label='verified page fixture',supports=lambda _:True,catalog=lambda:[product],read=lambda _:product)
   with tempfile.TemporaryDirectory() as tmp:
    g=dict(vars(main),OUT=Path(tmp),_chotu_wait=lambda:None)
-   export(g,BASE,'Paklap',Path(__file__).resolve().parents[1]/'importer-files/Chotu_Products_Import_Template_Discount_Tags.xlsx',lambda _:None,provider=provider)
+   with patch('locked_store_rules.owner_paused', return_value=False):
+    export(g,BASE,'Paklap',Path(__file__).resolve().parents[1]/'importer-files/Chotu_Products_Import_Template_Discount_Tags.xlsx',lambda _:None,provider=provider)
    book=load_workbook(Path(tmp)/'Paklap - REFRESH REVIEW.xlsx',read_only=True)
    iterator=book['Options'].iter_rows(values_only=True);headers=next(iterator);rows=[dict(zip(headers,row)) for row in iterator]
    self.assertEqual([r['extra_price (PKR)'] for r in rows],[0,500]);self.assertEqual(book['Variant Combinations'].max_row,2);book.close()

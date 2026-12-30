@@ -20,13 +20,13 @@ class MagentoTests(unittest.TestCase):
    raw=self.product();raw['__typename']=kind
    with self.subTest(kind=kind),self.assertRaisesRegex(ValueError,'Unsupported Magento type'):normalize(raw)
  def test_missing_sku_index_uses_exact_url_key_and_keeps_offer_identity(self):
-  from unittest.mock import Mock
+  from unittest.mock import Mock, patch
   raw=self.product();reader=PublicCatalog({},BASE,lambda _:None);reader.byid[10]=copy.deepcopy(raw);reader.robot=SimpleNamespace(can_fetch=lambda *a:False)
   reader.query=Mock(side_effect=[{'items':[]},{'items':[raw]}])
   product=reader.read('/wp-json/wc/store/v1/products/10')
   self.assertEqual(product['id'],10);self.assertEqual(product['sku'],'USED-1');self.assertEqual(offer(product)[1],58500);self.assertIn('url_key:{eq:"lenovo-used-laptop"}',reader.query.call_args_list[1].args[0])
  def test_url_key_fallback_cannot_accept_different_sku_or_product(self):
-  from unittest.mock import Mock
+  from unittest.mock import Mock, patch
   for field,value in [('id',11),('sku','OTHER'),('url_key','other')]:
    raw=self.product();reader=PublicCatalog({},BASE,lambda _:None);reader.byid[10]=copy.deepcopy(raw);reader.robot=SimpleNamespace(can_fetch=lambda *a:False);wrong=dict(raw,**{field:value});reader.query=Mock(side_effect=[{'items':[]},{'items':[wrong]}])
    with self.subTest(field=field),self.assertRaisesRegex(ValueError,'identity mismatch'):reader.read('/wp-json/wc/store/v1/products/10')
@@ -62,7 +62,8 @@ class MagentoTests(unittest.TestCase):
   with tempfile.TemporaryDirectory() as tmp:
    g=dict(vars(main),OUT=Path(tmp),S=session,get_json=read,_chotu_wait=lambda:None)
    provider=PublicCatalog(g,BASE,lambda _:None)
-   export(g,BASE,'Paklap',Path(__file__).resolve().parents[1]/'importer-files/Chotu_Products_Import_Template_Discount_Tags.xlsx',lambda _:None,provider=provider)
+   with patch('locked_store_rules.owner_paused', return_value=False):
+    export(g,BASE,'Paklap',Path(__file__).resolve().parents[1]/'importer-files/Chotu_Products_Import_Template_Discount_Tags.xlsx',lambda _:None,provider=provider)
    book=load_workbook(Path(tmp)/'Paklap - REFRESH REVIEW.xlsx',read_only=True)
    try:
     it=book['Products'].iter_rows(values_only=True);headers=next(it);row=dict(zip(headers,next(it)))
@@ -102,7 +103,8 @@ class CustomAddOnTests(unittest.TestCase):
   session=SimpleNamespace(get=lambda *a,**k:robots)
   with tempfile.TemporaryDirectory() as tmp:
    g=dict(vars(main),OUT=Path(tmp),S=session,get_json=read,_chotu_wait=lambda:None)
-   export(g,BASE,'Paklap',Path(__file__).resolve().parents[1]/'importer-files/Chotu_Products_Import_Template_Discount_Tags.xlsx',lambda _:None,provider=PublicCatalog(g,BASE,lambda _:None))
+   with patch('locked_store_rules.owner_paused', return_value=False):
+    export(g,BASE,'Paklap',Path(__file__).resolve().parents[1]/'importer-files/Chotu_Products_Import_Template_Discount_Tags.xlsx',lambda _:None,provider=PublicCatalog(g,BASE,lambda _:None))
    file=Path(tmp)/'Paklap - REFRESH REVIEW.xlsx';book=load_workbook(file,read_only=True)
    try:
     it=book['Options'].iter_rows(values_only=True);headers=next(it);choices=[dict(zip(headers,r)) for r in it]
