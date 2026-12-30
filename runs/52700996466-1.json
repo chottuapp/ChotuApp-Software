@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "generated_utc": "2026-12-30T10:49:57.804857+00:00",
+  "run_id": "52700996466",
+  "attempt": "1",
+  "source_commit": "391341acf37ee432975f924abc8841a5b39d300e",
+  "status": "complete",
+  "checkpoint_saved": true,
+  "python": "3.12.16",
+  "elapsed_seconds": 12951.9,
+  "stores": [
+    {
+      "name": "ChotuApp Meat House",
+      "status": "done",
+      "review_required": true,
+      "issue_codes": [
+        "WEBSITE_ORDER_UNVERIFIED"
+      ],
+      "software_revision": "ee4bfe00f257c6a0",
+      "products": 37,
+      "variants": 148,
+      "http_statuses": {},
+      "network_seconds": 0,
+      "max_response_seconds": 0,
+      "cache_events": 0
+    },
+    {
+      "name": "Asim Jofa",
+      "status": "done",
+      "review_required": true,
+      "issue_codes": [
+        "HTTP_404",
+        "HTTP_429",
+        "RATE_LIMIT"
+      ],
+      "software_revision": "ee4bfe00f257c6a0",
+      "products": 1111,
+      "variants": 2321,
+      "http_statuses": {
+        "404": 3003,
+        "200": 1243,
+        "429": 3
+      },
+      "network_seconds": 11232.5,
+      "max_response_seconds": 37.5,
+      "cache_events": 52137
+    }
+  ]
+}
