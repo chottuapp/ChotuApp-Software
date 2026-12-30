@@ -1,44 +1,45 @@
 {
   "schema_version": 1,
-  "generated_utc": "2026-12-30T08:00:57.433460+00:00",
-  "run_id": "52700991412",
+  "generated_utc": "2026-12-30T08:17:16.387904+00:00",
+  "run_id": "52701011431",
   "attempt": "1",
   "source_commit": "391341acf37ee432975f924abc8841a5b39d300e",
-  "status": "complete",
+  "status": "incomplete",
   "checkpoint_saved": true,
   "python": "3.12.16",
-  "elapsed_seconds": 2758.6,
+  "elapsed_seconds": 3723.3,
   "stores": [
     {
-      "name": "Jenpharm",
-      "status": "done",
-      "review_required": true,
-      "issue_codes": [],
-      "software_revision": "42cf2af89ac2ed12",
-      "products": 55,
-      "variants": 55,
-      "http_statuses": {},
-      "network_seconds": 0,
-      "max_response_seconds": 0,
-      "cache_events": 0
-    },
-    {
-      "name": "Baby Planet",
+      "name": "Gul Ahmed",
       "status": "done",
       "review_required": true,
       "issue_codes": [
-        "HTTP_429",
-        "RATE_LIMIT"
+        "WEBSITE_ORDER_UNVERIFIED"
       ],
       "software_revision": "ee4bfe00f257c6a0",
-      "products": 6461,
-      "variants": 15606,
+      "products": 7303,
+      "variants": 30028,
       "http_statuses": {
-        "200": 144
+        "200": 225
       },
-      "network_seconds": 354.6,
-      "max_response_seconds": 15.5,
-      "cache_events": 41360
+      "network_seconds": 527.3,
+      "max_response_seconds": 2.5,
+      "cache_events": 29206
+    },
+    {
+      "name": "Sapphire",
+      "status": "failed",
+      "review_required": false,
+      "issue_codes": [
+        "ADAPTER_ERROR"
+      ],
+      "software_revision": "ee4bfe00f257c6a0",
+      "http_statuses": {
+        "200": 887
+      },
+      "network_seconds": 1282.4,
+      "max_response_seconds": 4.6,
+      "cache_events": 0
     }
   ]
 }
