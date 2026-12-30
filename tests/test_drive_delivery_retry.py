@@ -15,11 +15,11 @@ class DriveErrors(unittest.TestCase):
 
  def test_failed_delivery_is_retried_same_revision_and_keeps_verified_receipt(self):
   config=json.loads((delivery.ROOT/'cloud/drive-sync-release.json').read_text());config.pop('refresh_generation',None)
-  store='Paklap';campaign=config['dispatcher'];receipt={'sha256':'previous-verified','shop_code':'old'}
+  store='Limelight';campaign=config['dispatcher'];receipt={'sha256':'previous-verified','shop_code':'old'}
   with tempfile.TemporaryDirectory() as tmp:
    source=Path(tmp)/'original.xlsx';source.write_bytes(b'original immutable input');sha=hashlib.sha256(source.read_bytes()).hexdigest()
    state={'audit804_campaign':campaign,'uploaded':{store:receipt},'audit804_results':{store:{'status':'hold','source_sha256':sha,'source_run':'1','held_input':'marker'}}}
-   identity=MagicMock();identity.replace.side_effect=[DriveOperationError('copy','storageQuotaExceeded'),{'file_name':'Paklap.xlsx'}]
+   identity=MagicMock();identity.replace.side_effect=[DriveOperationError('copy','storageQuotaExceeded'),{'file_name':f'{store}.xlsx'}]
    def process(src,out,*args,**kwargs):out.parent.mkdir(parents=True,exist_ok=True);out.write_bytes(b'checked');return {}
    with patch('audit804_automation.refresh',return_value=('',0,[])),patch.object(delivery,'restore_source',return_value=source),patch.object(delivery,'normalize',return_value=(source,False)),patch('image_provenance_repair.repair',return_value=(source,[])),patch('owner_product_exclusions.apply',return_value=(source,[])),patch.object(delivery,'process',side_effect=process),patch.object(delivery,'audit',side_effect=lambda *a,**k:{'status':'pass','checked_utc':'now','products_checked':1,'workbook_sha256':'new','findings_count':0}),patch.object(delivery,'DriveIdentity',return_value=identity),patch.object(delivery,'save_held',return_value='marker'):
     delivery.run_campaign(state,config,[],lambda *a:'',lambda *a:'')
