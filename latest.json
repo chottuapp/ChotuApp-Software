@@ -1,43 +1,44 @@
 {
   "schema_version": 1,
-  "generated_utc": "2026-12-30T09:28:43.989464+00:00",
-  "run_id": "52701001750",
+  "generated_utc": "2026-12-30T10:09:28.686217+00:00",
+  "run_id": "52701016169",
   "attempt": "1",
   "source_commit": "391341acf37ee432975f924abc8841a5b39d300e",
-  "status": "complete",
+  "status": "incomplete",
   "checkpoint_saved": true,
   "python": "3.12.16",
-  "elapsed_seconds": 8038.2,
+  "elapsed_seconds": 10447.8,
   "stores": [
     {
-      "name": "Saya",
-      "status": "done",
-      "review_required": true,
-      "issue_codes": [
-        "WEBSITE_ORDER_UNVERIFIED"
-      ],
-      "software_revision": "ee4bfe00f257c6a0",
-      "products": 3793,
-      "variants": 14203,
-      "http_statuses": {
-        "200": 2670
-      },
-      "network_seconds": 6651.6,
-      "max_response_seconds": 2.8,
-      "cache_events": 31524
-    },
-    {
-      "name": "Hush Puppies",
+      "name": "Rivaj UK",
       "status": "done",
       "review_required": true,
       "issue_codes": [],
       "software_revision": "42cf2af89ac2ed12",
-      "products": 239,
-      "variants": 3257,
+      "products": 258,
+      "variants": 840,
       "http_statuses": {},
       "network_seconds": 0,
       "max_response_seconds": 0,
       "cache_events": 0
+    },
+    {
+      "name": "Junaid Jamshed",
+      "status": "source_paused",
+      "review_required": false,
+      "issue_codes": [
+        "HTTP_429",
+        "RATE_LIMIT",
+        "WEBSITE_ORDER_UNVERIFIED"
+      ],
+      "software_revision": "ee4bfe00f257c6a0",
+      "http_statuses": {
+        "200": 3955,
+        "429": 5
+      },
+      "network_seconds": 8806.1,
+      "max_response_seconds": 12.6,
+      "cache_events": 94082
     }
   ]
 }
